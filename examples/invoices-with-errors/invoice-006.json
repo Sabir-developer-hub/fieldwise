@@ -36,5 +36,8 @@
   "discount": null,
   "tax": 4510.62,
   "total": 22850.75,
-  "_printed_error": "total_typo"
+  "_printed_error": "total_typo",
+  "_expected_violations": [
+    "subtotal - discount + tax = total"
+  ]
 }

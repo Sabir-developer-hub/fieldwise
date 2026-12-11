@@ -1,0 +1,370 @@
+{
+ "document": "invoice-003.pdf",
+ "data": {
+  "invoice_number": "BL300746",
+  "invoice_date": "2026-02-28",
+  "due_date": "2026-03-30",
+  "vendor_name": "Bluegate Logistics Ltd",
+  "vendor_address": "Unit 9, Harbour Park, Felixstowe IP11 3QR, United Kingdom",
+  "customer_name": "Tamarind Health Clinic",
+  "currency": "GBP",
+  "line_items": [
+   {
+    "description": "Container drayage",
+    "quantity": 5.0,
+    "unit_price": 731.76,
+    "amount": 3658.8
+   }
+  ],
+  "subtotal": 3758.8,
+  "discount": null,
+  "tax": 751.76,
+  "total": 4510.56
+ },
+ "fields": [
+  {
+   "path": "invoice_number",
+   "value": "BL300746",
+   "page": 1,
+   "quote": "Reference: BL300746",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "invoice_date",
+   "value": "2026-02-28",
+   "page": 1,
+   "quote": "Billing date: February 28, 2026",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "due_date",
+   "value": "2026-03-30",
+   "page": 1,
+   "quote": "Please pay by March 30, 2026",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "vendor_name",
+   "value": "Bluegate Logistics Ltd",
+   "page": 1,
+   "quote": "Bluegate Logistics Ltd",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "vendor_address",
+   "value": "Unit 9, Harbour Park, Felixstowe IP11 3QR, United Kingdom",
+   "page": 1,
+   "quote": "Unit 9, Harbour Park\nFelixstowe IP11 3QR\nUnited Kingdom",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "customer_name",
+   "value": "Tamarind Health Clinic",
+   "page": 1,
+   "quote": "Customer: Tamarind Health Clinic",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "currency",
+   "value": "GBP",
+   "page": 1,
+   "quote": "Amounts in GBP",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].description",
+   "value": "Container drayage",
+   "page": 1,
+   "quote": "5 x Container drayage @ £731.76 = £3,658.80",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].quantity",
+   "value": 5.0,
+   "page": 1,
+   "quote": "5 x Container drayage @ £731.76 = £3,658.80",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].unit_price",
+   "value": 731.76,
+   "page": 1,
+   "quote": "5 x Container drayage @ £731.76 = £3,658.80",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].amount",
+   "value": 3658.8,
+   "page": 1,
+   "quote": "5 x Container drayage @ £731.76 = £3,658.80",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "subtotal",
+   "value": 3758.8,
+   "page": 1,
+   "quote": "Sum of charges: £3,758.80",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "discount",
+   "value": null,
+   "page": null,
+   "quote": null,
+   "status": "empty",
+   "detail": ""
+  },
+  {
+   "path": "tax",
+   "value": 751.76,
+   "page": 1,
+   "quote": "Sales tax (20%): £751.76",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "total",
+   "value": 4510.56,
+   "page": 1,
+   "quote": "Amount due: £4,510.56",
+   "status": "ok",
+   "detail": ""
+  }
+ ],
+ "problems": [],
+ "rules": {
+  "checked": 4,
+  "violations": [
+   {
+    "rule": "line items add up to the subtotal",
+    "message": "line items add up to the subtotal: the parts add up to 3,658.80 but subtotal is 3,758.80",
+    "paths": [
+     "line_items[0].amount",
+     "subtotal"
+    ],
+    "as_printed": true
+   }
+  ]
+ },
+ "repair": {
+  "rounds": 1,
+  "accepted": false,
+  "first_data": null,
+  "issues_before": 1,
+  "issues_after": 1
+ },
+ "stats": {
+  "model": "gemini-3.1-flash-lite",
+  "calls": 2,
+  "input_tokens": 1686,
+  "output_tokens": 1588,
+  "cost_usd": 0.0028035,
+  "seconds": 5.41,
+  "pages": 1,
+  "fields_filled": 14,
+  "fields_grounded": 14,
+  "needs_review": 2
+ },
+ "review": [
+  "line_items[0].amount",
+  "subtotal"
+ ],
+ "recording": [
+  {
+   "data": {
+    "invoice_number": {
+     "value": "BL300746",
+     "page": 1,
+     "quote": "Reference: BL300746"
+    },
+    "invoice_date": {
+     "value": "2026-02-28",
+     "page": 1,
+     "quote": "Billing date: February 28, 2026"
+    },
+    "due_date": {
+     "value": "2026-03-30",
+     "page": 1,
+     "quote": "Please pay by March 30, 2026"
+    },
+    "vendor_name": {
+     "value": "Bluegate Logistics Ltd",
+     "page": 1,
+     "quote": "Bluegate Logistics Ltd"
+    },
+    "vendor_address": {
+     "value": "Unit 9, Harbour Park, Felixstowe IP11 3QR, United Kingdom",
+     "page": 1,
+     "quote": "Unit 9, Harbour Park\nFelixstowe IP11 3QR\nUnited Kingdom"
+    },
+    "customer_name": {
+     "value": "Tamarind Health Clinic",
+     "page": 1,
+     "quote": "Customer: Tamarind Health Clinic"
+    },
+    "currency": {
+     "value": "GBP",
+     "page": 1,
+     "quote": "Amounts in GBP"
+    },
+    "line_items": [
+     {
+      "description": {
+       "value": "Container drayage",
+       "page": 1,
+       "quote": "5 x Container drayage @ £731.76 = £3,658.80"
+      },
+      "quantity": {
+       "value": 5,
+       "page": 1,
+       "quote": "5 x Container drayage @ £731.76 = £3,658.80"
+      },
+      "unit_price": {
+       "value": 731.76,
+       "page": 1,
+       "quote": "5 x Container drayage @ £731.76 = £3,658.80"
+      },
+      "amount": {
+       "value": 3658.8,
+       "page": 1,
+       "quote": "5 x Container drayage @ £731.76 = £3,658.80"
+      }
+     }
+    ],
+    "subtotal": {
+     "value": 3758.8,
+     "page": 1,
+     "quote": "Sum of charges: £3,758.80"
+    },
+    "discount": {
+     "value": null,
+     "page": null,
+     "quote": null
+    },
+    "tax": {
+     "value": 751.76,
+     "page": 1,
+     "quote": "Sales tax (20%): £751.76"
+    },
+    "total": {
+     "value": 4510.56,
+     "page": 1,
+     "quote": "Amount due: £4,510.56"
+    }
+   },
+   "text": null,
+   "model": "gemini-3.1-flash-lite",
+   "usage": {
+    "input_tokens": 361,
+    "output_tokens": 794,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "seconds": 3.063
+  },
+  {
+   "data": {
+    "invoice_number": {
+     "value": "BL300746",
+     "page": 1,
+     "quote": "Reference: BL300746"
+    },
+    "invoice_date": {
+     "value": "2026-02-28",
+     "page": 1,
+     "quote": "Billing date: February 28, 2026"
+    },
+    "due_date": {
+     "value": "2026-03-30",
+     "page": 1,
+     "quote": "Please pay by March 30, 2026"
+    },
+    "vendor_name": {
+     "value": "Bluegate Logistics Ltd",
+     "page": 1,
+     "quote": "Bluegate Logistics Ltd"
+    },
+    "vendor_address": {
+     "value": "Unit 9, Harbour Park, Felixstowe IP11 3QR, United Kingdom",
+     "page": 1,
+     "quote": "Unit 9, Harbour Park\nFelixstowe IP11 3QR\nUnited Kingdom"
+    },
+    "customer_name": {
+     "value": "Tamarind Health Clinic",
+     "page": 1,
+     "quote": "Customer: Tamarind Health Clinic"
+    },
+    "currency": {
+     "value": "GBP",
+     "page": 1,
+     "quote": "Amounts in GBP"
+    },
+    "line_items": [
+     {
+      "description": {
+       "value": "Container drayage",
+       "page": 1,
+       "quote": "5 x Container drayage @ £731.76 = £3,658.80"
+      },
+      "quantity": {
+       "value": 5,
+       "page": 1,
+       "quote": "5 x Container drayage @ £731.76 = £3,658.80"
+      },
+      "unit_price": {
+       "value": 731.76,
+       "page": 1,
+       "quote": "5 x Container drayage @ £731.76 = £3,658.80"
+      },
+      "amount": {
+       "value": 3658.8,
+       "page": 1,
+       "quote": "5 x Container drayage @ £731.76 = £3,658.80"
+      }
+     }
+    ],
+    "subtotal": {
+     "value": 3758.8,
+     "page": 1,
+     "quote": "Sum of charges: £3,758.80"
+    },
+    "discount": {
+     "value": null,
+     "page": null,
+     "quote": null
+    },
+    "tax": {
+     "value": 751.76,
+     "page": 1,
+     "quote": "Sales tax (20%): £751.76"
+    },
+    "total": {
+     "value": 4510.56,
+     "page": 1,
+     "quote": "Amount due: £4,510.56"
+    }
+   },
+   "text": null,
+   "model": "gemini-3.1-flash-lite",
+   "usage": {
+    "input_tokens": 1325,
+    "output_tokens": 794,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "seconds": 2.343
+  }
+ ]
+}

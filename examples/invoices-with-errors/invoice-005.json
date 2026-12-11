@@ -24,5 +24,8 @@
   "discount": null,
   "tax": 999.69,
   "total": 13117.13,
-  "_printed_error": "line_math"
+  "_printed_error": "line_math",
+  "_expected_violations": [
+    "quantity x unit price = amount"
+  ]
 }

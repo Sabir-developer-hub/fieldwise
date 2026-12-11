@@ -6,11 +6,13 @@ import argparse
 import json
 import os
 import sys
+from datetime import date
 from pathlib import Path
 
 from fieldwise.document import DocumentError, load_document
 from fieldwise.extract import Extraction, ExtractionError, extract
 from fieldwise.providers import PROVIDERS, get_provider
+from fieldwise.providers.replay import ReplayError
 from fieldwise.schema import SchemaError, builtin_names, load_schema
 
 MARK = {"ok": "ok", "empty": "--", "no_quote": "??", "quote_not_found": "XX",
@@ -75,6 +77,97 @@ def cmd_extract(args) -> int:
     return 0
 
 
+def cmd_eval(args) -> int:
+    from fieldwise import evals
+
+    schema = load_schema(args.schema)
+    cases = evals.find_cases(args.paths)[: args.limit or None]
+    replay = Path(args.replay) if args.replay else None
+    out = Path(args.out) if args.out else None
+    recorded = {}
+    if replay:
+        scores = replay / "scores.json"
+        recorded = json.loads(scores.read_text(encoding="utf-8")).get("run", {}) \
+            if scores.is_file() else {}
+        provider = None
+    else:
+        provider = get_provider(args.provider, args.model)
+    repairs = args.repairs if args.repairs is not None else recorded.get("repairs", 1)
+
+    docs = []
+    for case, doc_path, key_path in cases:
+        truth = json.loads(key_path.read_text(encoding="utf-8"))
+        saved = out / "results" / f"{case}.json" if out else None
+        if saved and saved.is_file() and not args.fresh and not replay:
+            result = json.loads(saved.read_text(encoding="utf-8"))  # resume an interrupted run
+        else:
+            result = _run_case(case, doc_path, schema, repairs, provider, replay, out)
+            if saved:
+                saved.parent.mkdir(parents=True, exist_ok=True)
+                saved.write_text(json.dumps(result, indent=1, ensure_ascii=False) + "\n",
+                                 encoding="utf-8")
+        d = (evals.score_failure(case, schema, truth, result["error"]) if result.get("error")
+             else evals.score_result(case, schema, result, truth))
+        docs.append(d)
+        rules = ", ".join(d.violations) or "none"
+        status = f"FAILED ({d.error})" if d.error else f"{d.correct}/{len(d.fields)} correct"
+        cost = f"${d.cost:.5f}" if d.cost is not None else "cost unknown"
+        print(f"  {case}: {status}, rules failed: {rules}, {cost}, {d.seconds:.1f}s",
+              file=sys.stderr)
+
+    summary = evals.summarize(docs)
+    run = {"schema": args.schema,
+           "provider": recorded.get("provider", "replay") if replay else args.provider,
+           "model": recorded.get("model", "replay") if replay else provider.model,
+           "repairs": repairs, "documents": [c for c, _, _ in cases],
+           "date": recorded.get("date") if replay else date.today().isoformat()}
+    title = f"fieldwise eval: {run['model']}, {len(docs)} documents"
+    text = evals.report(summary, docs, title)
+    print(text.split("\n## By field")[0].rstrip())
+    if out:
+        out.mkdir(parents=True, exist_ok=True)
+        (out / "scores.json").write_text(json.dumps({"run": run, "summary": summary}, indent=2)
+                                         + "\n", encoding="utf-8")
+        (out / "report.md").write_text(text, encoding="utf-8")
+        print(f"\nwrote {out / 'report.md'} and {out / 'scores.json'}", file=sys.stderr)
+
+    failures = []
+    if args.min_accuracy is not None and (summary["accuracy"] or 0) < args.min_accuracy:
+        failures.append(f"accuracy {summary['accuracy']:.2%} is below the minimum "
+                        f"{args.min_accuracy:.2%}")
+    if args.baseline:
+        base = json.loads(Path(args.baseline).read_text(encoding="utf-8"))
+        failures += evals.regressions(summary, base.get("summary", base), args.max_drop)
+    if failures:
+        print("\nREGRESSION:\n" + "\n".join(f"  - {f}" for f in failures), file=sys.stderr)
+        return 3
+    if args.baseline or args.min_accuracy is not None:
+        print("\nno regression against the baseline", file=sys.stderr)
+    return 0
+
+
+def _run_case(case, doc_path, schema, repairs, provider, replay, out) -> dict:
+    from fieldwise.providers.replay import ReplayProvider
+
+    if replay:
+        path = replay / "results" / f"{case}.json"
+        if not path.is_file():
+            raise FileNotFoundError(f"no recorded result for {case} in {replay}")
+        rec = json.loads(path.read_text(encoding="utf-8"))
+        if rec.get("error") and not rec.get("recording"):
+            return rec  # it failed live too; nothing to replay
+        provider = ReplayProvider(rec.get("recording", []), case)
+    try:
+        return extract(load_document(doc_path), schema, provider, repairs=repairs).to_json()
+    except ExtractionError as e:
+        return {"document": doc_path.name, "error": str(e)}
+    except Exception:
+        if out and not replay:
+            print(f"  stopped at {case}: finished documents are saved in {out}; run the same "
+                  "command again to continue", file=sys.stderr)
+        raise
+
+
 def cmd_generate(args) -> int:
     from fieldwise.synth import generate
 
@@ -112,6 +205,25 @@ def main(argv: list[str] | None = None) -> int:
     ex.add_argument("--repairs", type=int, default=1,
                     help="repair rounds when checks fail (default 1; 0 turns repair off)")
 
+    ev = sub.add_parser("eval", help="score extraction against answer keys")
+    ev.add_argument("paths", nargs="+",
+                    help="folders of documents with .json answer keys beside them, or files")
+    ev.add_argument("--schema", default="invoice")
+    ev.add_argument("--provider", default=os.environ.get("FIELDWISE_PROVIDER", "gemini"),
+                    choices=PROVIDERS)
+    ev.add_argument("--model")
+    ev.add_argument("--repairs", type=int, help="repair rounds (default 1)")
+    ev.add_argument("--out", help="save results, scores.json and report.md here; "
+                    "re-running resumes")
+    ev.add_argument("--fresh", action="store_true", help="with --out: redo saved documents")
+    ev.add_argument("--replay", help="re-check a saved run's recorded model replies "
+                    "instead of calling a model (no API key needed)")
+    ev.add_argument("--baseline", help="scores.json to compare with; exit 3 if worse")
+    ev.add_argument("--max-drop", type=float, default=0.005,
+                    help="accuracy drop allowed against the baseline (default 0.005)")
+    ev.add_argument("--min-accuracy", type=float, help="exit 3 if field accuracy is lower")
+    ev.add_argument("--limit", type=int, help="only the first N documents")
+
     gen = sub.add_parser("generate", help="make synthetic invoices with answer keys")
     gen.add_argument("--out", required=True)
     gen.add_argument("--count", type=int, default=10)
@@ -123,10 +235,11 @@ def main(argv: list[str] | None = None) -> int:
     sc.add_argument("name", nargs="?")
 
     args = ap.parse_args(argv)
-    handler = {"extract": cmd_extract, "generate": cmd_generate, "schema": cmd_schema}[args.cmd]
+    handler = {"extract": cmd_extract, "eval": cmd_eval, "generate": cmd_generate,
+               "schema": cmd_schema}[args.cmd]
     try:
         return handler(args)
-    except (SchemaError, DocumentError, ExtractionError) as e:
+    except (SchemaError, DocumentError, ExtractionError, ReplayError, FileNotFoundError) as e:
         print(f"error: {e}", file=sys.stderr)
         return 2
     except Exception as e:  # provider/network errors: one readable line, not a traceback

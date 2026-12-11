@@ -1,0 +1,925 @@
+{
+ "document": "invoice-012.pdf",
+ "data": {
+  "invoice_number": "TI/2026/573",
+  "invoice_date": "2026-04-09",
+  "due_date": "2026-05-09",
+  "vendor_name": "Meridian Lab Equipment",
+  "vendor_address": "Industriestrasse 18, 70565 Stuttgart, Germany",
+  "customer_name": "Ironbridge Robotics",
+  "currency": "EUR",
+  "line_items": [
+   {
+    "description": "Nitrile gloves, box of 100, lot 1",
+    "quantity": 5.0,
+    "unit_price": 15.45,
+    "amount": 77.25
+   },
+   {
+    "description": "Calibration service, lot 2",
+    "quantity": 9.0,
+    "unit_price": 358.11,
+    "amount": 3222.99
+   },
+   {
+    "description": "Nitrile gloves, box of 100, lot 3",
+    "quantity": 8.0,
+    "unit_price": 8.55,
+    "amount": 68.4
+   },
+   {
+    "description": "Benchtop pH meter, lot 4",
+    "quantity": 2.0,
+    "unit_price": 294.03,
+    "amount": 588.06
+   },
+   {
+    "description": "Nitrile gloves, box of 100, lot 5",
+    "quantity": 8.0,
+    "unit_price": 10.04,
+    "amount": 80.32
+   },
+   {
+    "description": "Calibration service, lot 6",
+    "quantity": 3.0,
+    "unit_price": 412.41,
+    "amount": 1237.23
+   },
+   {
+    "description": "Benchtop pH meter, lot 7",
+    "quantity": 4.0,
+    "unit_price": 391.93,
+    "amount": 1567.72
+   },
+   {
+    "description": "Pipette set, adjustable, lot 8",
+    "quantity": 7.0,
+    "unit_price": 246.21,
+    "amount": 1723.47
+   },
+   {
+    "description": "Nitrile gloves, box of 100, lot 9",
+    "quantity": 6.0,
+    "unit_price": 11.08,
+    "amount": 66.48
+   },
+   {
+    "description": "Calibration service, lot 10",
+    "quantity": 7.0,
+    "unit_price": 441.1,
+    "amount": 3087.7
+   },
+   {
+    "description": "Nitrile gloves, box of 100, lot 11",
+    "quantity": 3.0,
+    "unit_price": 8.73,
+    "amount": 26.19
+   },
+   {
+    "description": "Benchtop pH meter, lot 12",
+    "quantity": 9.0,
+    "unit_price": 566.38,
+    "amount": 5097.42
+   }
+  ],
+  "subtotal": 16843.23,
+  "discount": 1684.32,
+  "tax": 2880.19,
+  "total": 18039.1
+ },
+ "fields": [
+  {
+   "path": "invoice_number",
+   "value": "TI/2026/573",
+   "page": 1,
+   "quote": "Invoice number   TI/2026/573",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "invoice_date",
+   "value": "2026-04-09",
+   "page": 1,
+   "quote": "Date of issue    9 April 2026",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "due_date",
+   "value": "2026-05-09",
+   "page": 1,
+   "quote": "Payment due      9 May 2026",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "vendor_name",
+   "value": "Meridian Lab Equipment",
+   "page": 1,
+   "quote": "Meridian Lab Equipment",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "vendor_address",
+   "value": "Industriestrasse 18, 70565 Stuttgart, Germany",
+   "page": 1,
+   "quote": "Industriestrasse 18, 70565 Stuttgart, Germany",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "customer_name",
+   "value": "Ironbridge Robotics",
+   "page": 1,
+   "quote": "Billed to        Ironbridge Robotics",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "currency",
+   "value": "EUR",
+   "page": 1,
+   "quote": "Currency         EUR",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].description",
+   "value": "Nitrile gloves, box of 100, lot 1",
+   "page": 1,
+   "quote": "Nitrile gloves, box of 100, lot 1 5 EUR 15.45 EUR 77.25",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].quantity",
+   "value": 5.0,
+   "page": 1,
+   "quote": "Nitrile gloves, box of 100, lot 1 5 EUR 15.45 EUR 77.25",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].unit_price",
+   "value": 15.45,
+   "page": 1,
+   "quote": "Nitrile gloves, box of 100, lot 1 5 EUR 15.45 EUR 77.25",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].amount",
+   "value": 77.25,
+   "page": 1,
+   "quote": "Nitrile gloves, box of 100, lot 1 5 EUR 15.45 EUR 77.25",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].description",
+   "value": "Calibration service, lot 2",
+   "page": 1,
+   "quote": "Calibration service, lot 2 9 EUR 358.11 EUR 3,222.99",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].quantity",
+   "value": 9.0,
+   "page": 1,
+   "quote": "Calibration service, lot 2 9 EUR 358.11 EUR 3,222.99",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].unit_price",
+   "value": 358.11,
+   "page": 1,
+   "quote": "Calibration service, lot 2 9 EUR 358.11 EUR 3,222.99",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].amount",
+   "value": 3222.99,
+   "page": 1,
+   "quote": "Calibration service, lot 2 9 EUR 358.11 EUR 3,222.99",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[2].description",
+   "value": "Nitrile gloves, box of 100, lot 3",
+   "page": 1,
+   "quote": "Nitrile gloves, box of 100, lot 3 8 EUR 8.55 EUR 68.40",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[2].quantity",
+   "value": 8.0,
+   "page": 1,
+   "quote": "Nitrile gloves, box of 100, lot 3 8 EUR 8.55 EUR 68.40",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[2].unit_price",
+   "value": 8.55,
+   "page": 1,
+   "quote": "Nitrile gloves, box of 100, lot 3 8 EUR 8.55 EUR 68.40",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[2].amount",
+   "value": 68.4,
+   "page": 1,
+   "quote": "Nitrile gloves, box of 100, lot 3 8 EUR 8.55 EUR 68.40",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[3].description",
+   "value": "Benchtop pH meter, lot 4",
+   "page": 1,
+   "quote": "Benchtop pH meter, lot 4 2 EUR 294.03 EUR 588.06",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[3].quantity",
+   "value": 2.0,
+   "page": 1,
+   "quote": "Benchtop pH meter, lot 4 2 EUR 294.03 EUR 588.06",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[3].unit_price",
+   "value": 294.03,
+   "page": 1,
+   "quote": "Benchtop pH meter, lot 4 2 EUR 294.03 EUR 588.06",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[3].amount",
+   "value": 588.06,
+   "page": 1,
+   "quote": "Benchtop pH meter, lot 4 2 EUR 294.03 EUR 588.06",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[4].description",
+   "value": "Nitrile gloves, box of 100, lot 5",
+   "page": 1,
+   "quote": "Nitrile gloves, box of 100, lot 5 8 EUR 10.04 EUR 80.32",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[4].quantity",
+   "value": 8.0,
+   "page": 1,
+   "quote": "Nitrile gloves, box of 100, lot 5 8 EUR 10.04 EUR 80.32",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[4].unit_price",
+   "value": 10.04,
+   "page": 1,
+   "quote": "Nitrile gloves, box of 100, lot 5 8 EUR 10.04 EUR 80.32",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[4].amount",
+   "value": 80.32,
+   "page": 1,
+   "quote": "Nitrile gloves, box of 100, lot 5 8 EUR 10.04 EUR 80.32",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[5].description",
+   "value": "Calibration service, lot 6",
+   "page": 1,
+   "quote": "Calibration service, lot 6 3 EUR 412.41 EUR 1,237.23",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[5].quantity",
+   "value": 3.0,
+   "page": 1,
+   "quote": "Calibration service, lot 6 3 EUR 412.41 EUR 1,237.23",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[5].unit_price",
+   "value": 412.41,
+   "page": 1,
+   "quote": "Calibration service, lot 6 3 EUR 412.41 EUR 1,237.23",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[5].amount",
+   "value": 1237.23,
+   "page": 1,
+   "quote": "Calibration service, lot 6 3 EUR 412.41 EUR 1,237.23",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[6].description",
+   "value": "Benchtop pH meter, lot 7",
+   "page": 2,
+   "quote": "Benchtop pH meter, lot 7 4 EUR 391.93 EUR 1,567.72",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[6].quantity",
+   "value": 4.0,
+   "page": 2,
+   "quote": "Benchtop pH meter, lot 7 4 EUR 391.93 EUR 1,567.72",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[6].unit_price",
+   "value": 391.93,
+   "page": 2,
+   "quote": "Benchtop pH meter, lot 7 4 EUR 391.93 EUR 1,567.72",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[6].amount",
+   "value": 1567.72,
+   "page": 2,
+   "quote": "Benchtop pH meter, lot 7 4 EUR 391.93 EUR 1,567.72",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[7].description",
+   "value": "Pipette set, adjustable, lot 8",
+   "page": 2,
+   "quote": "Pipette set, adjustable, lot 8 7 EUR 246.21 EUR 1,723.47",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[7].quantity",
+   "value": 7.0,
+   "page": 2,
+   "quote": "Pipette set, adjustable, lot 8 7 EUR 246.21 EUR 1,723.47",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[7].unit_price",
+   "value": 246.21,
+   "page": 2,
+   "quote": "Pipette set, adjustable, lot 8 7 EUR 246.21 EUR 1,723.47",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[7].amount",
+   "value": 1723.47,
+   "page": 2,
+   "quote": "Pipette set, adjustable, lot 8 7 EUR 246.21 EUR 1,723.47",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[8].description",
+   "value": "Nitrile gloves, box of 100, lot 9",
+   "page": 2,
+   "quote": "Nitrile gloves, box of 100, lot 9 6 EUR 11.08 EUR 66.48",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[8].quantity",
+   "value": 6.0,
+   "page": 2,
+   "quote": "Nitrile gloves, box of 100, lot 9 6 EUR 11.08 EUR 66.48",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[8].unit_price",
+   "value": 11.08,
+   "page": 2,
+   "quote": "Nitrile gloves, box of 100, lot 9 6 EUR 11.08 EUR 66.48",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[8].amount",
+   "value": 66.48,
+   "page": 2,
+   "quote": "Nitrile gloves, box of 100, lot 9 6 EUR 11.08 EUR 66.48",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[9].description",
+   "value": "Calibration service, lot 10",
+   "page": 2,
+   "quote": "Calibration service, lot 10 7 EUR 441.10 EUR 3,087.70",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[9].quantity",
+   "value": 7.0,
+   "page": 2,
+   "quote": "Calibration service, lot 10 7 EUR 441.10 EUR 3,087.70",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[9].unit_price",
+   "value": 441.1,
+   "page": 2,
+   "quote": "Calibration service, lot 10 7 EUR 441.10 EUR 3,087.70",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[9].amount",
+   "value": 3087.7,
+   "page": 2,
+   "quote": "Calibration service, lot 10 7 EUR 441.10 EUR 3,087.70",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[10].description",
+   "value": "Nitrile gloves, box of 100, lot 11",
+   "page": 2,
+   "quote": "Nitrile gloves, box of 100, lot 11 3 EUR 8.73 EUR 26.19",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[10].quantity",
+   "value": 3.0,
+   "page": 2,
+   "quote": "Nitrile gloves, box of 100, lot 11 3 EUR 8.73 EUR 26.19",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[10].unit_price",
+   "value": 8.73,
+   "page": 2,
+   "quote": "Nitrile gloves, box of 100, lot 11 3 EUR 8.73 EUR 26.19",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[10].amount",
+   "value": 26.19,
+   "page": 2,
+   "quote": "Nitrile gloves, box of 100, lot 11 3 EUR 8.73 EUR 26.19",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[11].description",
+   "value": "Benchtop pH meter, lot 12",
+   "page": 2,
+   "quote": "Benchtop pH meter, lot 12 9 EUR 566.38 EUR 5,097.42",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[11].quantity",
+   "value": 9.0,
+   "page": 2,
+   "quote": "Benchtop pH meter, lot 12 9 EUR 566.38 EUR 5,097.42",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[11].unit_price",
+   "value": 566.38,
+   "page": 2,
+   "quote": "Benchtop pH meter, lot 12 9 EUR 566.38 EUR 5,097.42",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[11].amount",
+   "value": 5097.42,
+   "page": 2,
+   "quote": "Benchtop pH meter, lot 12 9 EUR 566.38 EUR 5,097.42",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "subtotal",
+   "value": 16843.23,
+   "page": 2,
+   "quote": "Subtotal: EUR 16,843.23",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "discount",
+   "value": 1684.32,
+   "page": 2,
+   "quote": "Discount (10%): -EUR 1,684.32",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "tax",
+   "value": 2880.19,
+   "page": 2,
+   "quote": "Tax (19%): EUR 2,880.19",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "total",
+   "value": 18039.1,
+   "page": 2,
+   "quote": "Total payable: EUR 18,039.10",
+   "status": "ok",
+   "detail": ""
+  }
+ ],
+ "problems": [],
+ "rules": {
+  "checked": 15,
+  "violations": []
+ },
+ "repair": {
+  "rounds": 0,
+  "accepted": false,
+  "first_data": null,
+  "issues_before": 0,
+  "issues_after": 0
+ },
+ "stats": {
+  "model": "gemini-3.1-flash-lite",
+  "calls": 1,
+  "input_tokens": 756,
+  "output_tokens": 3794,
+  "cost_usd": 0.00588,
+  "seconds": 8.22,
+  "pages": 2,
+  "fields_filled": 59,
+  "fields_grounded": 59,
+  "needs_review": 0
+ },
+ "review": [],
+ "recording": [
+  {
+   "data": {
+    "invoice_number": {
+     "value": "TI/2026/573",
+     "page": 1,
+     "quote": "Invoice number   TI/2026/573"
+    },
+    "invoice_date": {
+     "value": "2026-04-09",
+     "page": 1,
+     "quote": "Date of issue    9 April 2026"
+    },
+    "due_date": {
+     "value": "2026-05-09",
+     "page": 1,
+     "quote": "Payment due      9 May 2026"
+    },
+    "vendor_name": {
+     "value": "Meridian Lab Equipment",
+     "page": 1,
+     "quote": "Meridian Lab Equipment"
+    },
+    "vendor_address": {
+     "value": "Industriestrasse 18, 70565 Stuttgart, Germany",
+     "page": 1,
+     "quote": "Industriestrasse 18, 70565 Stuttgart, Germany"
+    },
+    "customer_name": {
+     "value": "Ironbridge Robotics",
+     "page": 1,
+     "quote": "Billed to        Ironbridge Robotics"
+    },
+    "currency": {
+     "value": "EUR",
+     "page": 1,
+     "quote": "Currency         EUR"
+    },
+    "line_items": [
+     {
+      "description": {
+       "value": "Nitrile gloves, box of 100, lot 1",
+       "page": 1,
+       "quote": "Nitrile gloves, box of 100, lot 1 5 EUR 15.45 EUR 77.25"
+      },
+      "quantity": {
+       "value": 5,
+       "page": 1,
+       "quote": "Nitrile gloves, box of 100, lot 1 5 EUR 15.45 EUR 77.25"
+      },
+      "unit_price": {
+       "value": 15.45,
+       "page": 1,
+       "quote": "Nitrile gloves, box of 100, lot 1 5 EUR 15.45 EUR 77.25"
+      },
+      "amount": {
+       "value": 77.25,
+       "page": 1,
+       "quote": "Nitrile gloves, box of 100, lot 1 5 EUR 15.45 EUR 77.25"
+      }
+     },
+     {
+      "description": {
+       "value": "Calibration service, lot 2",
+       "page": 1,
+       "quote": "Calibration service, lot 2 9 EUR 358.11 EUR 3,222.99"
+      },
+      "quantity": {
+       "value": 9,
+       "page": 1,
+       "quote": "Calibration service, lot 2 9 EUR 358.11 EUR 3,222.99"
+      },
+      "unit_price": {
+       "value": 358.11,
+       "page": 1,
+       "quote": "Calibration service, lot 2 9 EUR 358.11 EUR 3,222.99"
+      },
+      "amount": {
+       "value": 3222.99,
+       "page": 1,
+       "quote": "Calibration service, lot 2 9 EUR 358.11 EUR 3,222.99"
+      }
+     },
+     {
+      "description": {
+       "value": "Nitrile gloves, box of 100, lot 3",
+       "page": 1,
+       "quote": "Nitrile gloves, box of 100, lot 3 8 EUR 8.55 EUR 68.40"
+      },
+      "quantity": {
+       "value": 8,
+       "page": 1,
+       "quote": "Nitrile gloves, box of 100, lot 3 8 EUR 8.55 EUR 68.40"
+      },
+      "unit_price": {
+       "value": 8.55,
+       "page": 1,
+       "quote": "Nitrile gloves, box of 100, lot 3 8 EUR 8.55 EUR 68.40"
+      },
+      "amount": {
+       "value": 68.4,
+       "page": 1,
+       "quote": "Nitrile gloves, box of 100, lot 3 8 EUR 8.55 EUR 68.40"
+      }
+     },
+     {
+      "description": {
+       "value": "Benchtop pH meter, lot 4",
+       "page": 1,
+       "quote": "Benchtop pH meter, lot 4 2 EUR 294.03 EUR 588.06"
+      },
+      "quantity": {
+       "value": 2,
+       "page": 1,
+       "quote": "Benchtop pH meter, lot 4 2 EUR 294.03 EUR 588.06"
+      },
+      "unit_price": {
+       "value": 294.03,
+       "page": 1,
+       "quote": "Benchtop pH meter, lot 4 2 EUR 294.03 EUR 588.06"
+      },
+      "amount": {
+       "value": 588.06,
+       "page": 1,
+       "quote": "Benchtop pH meter, lot 4 2 EUR 294.03 EUR 588.06"
+      }
+     },
+     {
+      "description": {
+       "value": "Nitrile gloves, box of 100, lot 5",
+       "page": 1,
+       "quote": "Nitrile gloves, box of 100, lot 5 8 EUR 10.04 EUR 80.32"
+      },
+      "quantity": {
+       "value": 8,
+       "page": 1,
+       "quote": "Nitrile gloves, box of 100, lot 5 8 EUR 10.04 EUR 80.32"
+      },
+      "unit_price": {
+       "value": 10.04,
+       "page": 1,
+       "quote": "Nitrile gloves, box of 100, lot 5 8 EUR 10.04 EUR 80.32"
+      },
+      "amount": {
+       "value": 80.32,
+       "page": 1,
+       "quote": "Nitrile gloves, box of 100, lot 5 8 EUR 10.04 EUR 80.32"
+      }
+     },
+     {
+      "description": {
+       "value": "Calibration service, lot 6",
+       "page": 1,
+       "quote": "Calibration service, lot 6 3 EUR 412.41 EUR 1,237.23"
+      },
+      "quantity": {
+       "value": 3,
+       "page": 1,
+       "quote": "Calibration service, lot 6 3 EUR 412.41 EUR 1,237.23"
+      },
+      "unit_price": {
+       "value": 412.41,
+       "page": 1,
+       "quote": "Calibration service, lot 6 3 EUR 412.41 EUR 1,237.23"
+      },
+      "amount": {
+       "value": 1237.23,
+       "page": 1,
+       "quote": "Calibration service, lot 6 3 EUR 412.41 EUR 1,237.23"
+      }
+     },
+     {
+      "description": {
+       "value": "Benchtop pH meter, lot 7",
+       "page": 2,
+       "quote": "Benchtop pH meter, lot 7 4 EUR 391.93 EUR 1,567.72"
+      },
+      "quantity": {
+       "value": 4,
+       "page": 2,
+       "quote": "Benchtop pH meter, lot 7 4 EUR 391.93 EUR 1,567.72"
+      },
+      "unit_price": {
+       "value": 391.93,
+       "page": 2,
+       "quote": "Benchtop pH meter, lot 7 4 EUR 391.93 EUR 1,567.72"
+      },
+      "amount": {
+       "value": 1567.72,
+       "page": 2,
+       "quote": "Benchtop pH meter, lot 7 4 EUR 391.93 EUR 1,567.72"
+      }
+     },
+     {
+      "description": {
+       "value": "Pipette set, adjustable, lot 8",
+       "page": 2,
+       "quote": "Pipette set, adjustable, lot 8 7 EUR 246.21 EUR 1,723.47"
+      },
+      "quantity": {
+       "value": 7,
+       "page": 2,
+       "quote": "Pipette set, adjustable, lot 8 7 EUR 246.21 EUR 1,723.47"
+      },
+      "unit_price": {
+       "value": 246.21,
+       "page": 2,
+       "quote": "Pipette set, adjustable, lot 8 7 EUR 246.21 EUR 1,723.47"
+      },
+      "amount": {
+       "value": 1723.47,
+       "page": 2,
+       "quote": "Pipette set, adjustable, lot 8 7 EUR 246.21 EUR 1,723.47"
+      }
+     },
+     {
+      "description": {
+       "value": "Nitrile gloves, box of 100, lot 9",
+       "page": 2,
+       "quote": "Nitrile gloves, box of 100, lot 9 6 EUR 11.08 EUR 66.48"
+      },
+      "quantity": {
+       "value": 6,
+       "page": 2,
+       "quote": "Nitrile gloves, box of 100, lot 9 6 EUR 11.08 EUR 66.48"
+      },
+      "unit_price": {
+       "value": 11.08,
+       "page": 2,
+       "quote": "Nitrile gloves, box of 100, lot 9 6 EUR 11.08 EUR 66.48"
+      },
+      "amount": {
+       "value": 66.48,
+       "page": 2,
+       "quote": "Nitrile gloves, box of 100, lot 9 6 EUR 11.08 EUR 66.48"
+      }
+     },
+     {
+      "description": {
+       "value": "Calibration service, lot 10",
+       "page": 2,
+       "quote": "Calibration service, lot 10 7 EUR 441.10 EUR 3,087.70"
+      },
+      "quantity": {
+       "value": 7,
+       "page": 2,
+       "quote": "Calibration service, lot 10 7 EUR 441.10 EUR 3,087.70"
+      },
+      "unit_price": {
+       "value": 441.1,
+       "page": 2,
+       "quote": "Calibration service, lot 10 7 EUR 441.10 EUR 3,087.70"
+      },
+      "amount": {
+       "value": 3087.7,
+       "page": 2,
+       "quote": "Calibration service, lot 10 7 EUR 441.10 EUR 3,087.70"
+      }
+     },
+     {
+      "description": {
+       "value": "Nitrile gloves, box of 100, lot 11",
+       "page": 2,
+       "quote": "Nitrile gloves, box of 100, lot 11 3 EUR 8.73 EUR 26.19"
+      },
+      "quantity": {
+       "value": 3,
+       "page": 2,
+       "quote": "Nitrile gloves, box of 100, lot 11 3 EUR 8.73 EUR 26.19"
+      },
+      "unit_price": {
+       "value": 8.73,
+       "page": 2,
+       "quote": "Nitrile gloves, box of 100, lot 11 3 EUR 8.73 EUR 26.19"
+      },
+      "amount": {
+       "value": 26.19,
+       "page": 2,
+       "quote": "Nitrile gloves, box of 100, lot 11 3 EUR 8.73 EUR 26.19"
+      }
+     },
+     {
+      "description": {
+       "value": "Benchtop pH meter, lot 12",
+       "page": 2,
+       "quote": "Benchtop pH meter, lot 12 9 EUR 566.38 EUR 5,097.42"
+      },
+      "quantity": {
+       "value": 9,
+       "page": 2,
+       "quote": "Benchtop pH meter, lot 12 9 EUR 566.38 EUR 5,097.42"
+      },
+      "unit_price": {
+       "value": 566.38,
+       "page": 2,
+       "quote": "Benchtop pH meter, lot 12 9 EUR 566.38 EUR 5,097.42"
+      },
+      "amount": {
+       "value": 5097.42,
+       "page": 2,
+       "quote": "Benchtop pH meter, lot 12 9 EUR 566.38 EUR 5,097.42"
+      }
+     }
+    ],
+    "subtotal": {
+     "value": 16843.23,
+     "page": 2,
+     "quote": "Subtotal: EUR 16,843.23"
+    },
+    "discount": {
+     "value": 1684.32,
+     "page": 2,
+     "quote": "Discount (10%): -EUR 1,684.32"
+    },
+    "tax": {
+     "value": 2880.19,
+     "page": 2,
+     "quote": "Tax (19%): EUR 2,880.19"
+    },
+    "total": {
+     "value": 18039.1,
+     "page": 2,
+     "quote": "Total payable: EUR 18,039.10"
+    }
+   },
+   "text": null,
+   "model": "gemini-3.1-flash-lite",
+   "usage": {
+    "input_tokens": 756,
+    "output_tokens": 3794,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "seconds": 8.218
+  }
+ ]
+}

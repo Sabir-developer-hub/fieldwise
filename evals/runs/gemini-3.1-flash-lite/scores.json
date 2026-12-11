@@ -1,0 +1,150 @@
+{
+  "run": {
+    "schema": "invoice",
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "repairs": 1,
+    "documents": [
+      "invoices/invoice-001",
+      "invoices/invoice-002",
+      "invoices/invoice-003",
+      "invoices/invoice-004",
+      "invoices/invoice-005",
+      "invoices/invoice-006",
+      "invoices/invoice-007",
+      "invoices/invoice-008",
+      "invoices/invoice-009",
+      "invoices/invoice-010",
+      "invoices/invoice-011",
+      "invoices/invoice-012",
+      "invoices-with-errors/invoice-001",
+      "invoices-with-errors/invoice-002",
+      "invoices-with-errors/invoice-003",
+      "invoices-with-errors/invoice-004",
+      "invoices-with-errors/invoice-005",
+      "invoices-with-errors/invoice-006",
+      "invoices-with-errors/invoice-007",
+      "invoices-with-errors/invoice-008"
+    ],
+    "date": "2026-12-12"
+  },
+  "summary": {
+    "documents": 20,
+    "fields": 592,
+    "accuracy": 1.0,
+    "exact_accuracy": 0.9916,
+    "value_accuracy": 1.0,
+    "documents_perfect": 20,
+    "documents_failed": 0,
+    "outcomes": {
+      "exact": 561,
+      "match": 5,
+      "empty": 26,
+      "wrong": 0,
+      "missed": 0,
+      "invented": 0
+    },
+    "review": {
+      "wrong_fields": 0,
+      "wrong_flagged": 0,
+      "flagged": 32,
+      "flagged_correct": 32
+    },
+    "rules": {
+      "documents_with_printed_errors": 8,
+      "caught": 8,
+      "false_alarm_documents": 0
+    },
+    "repair": {
+      "accepted": 0,
+      "calls": 28
+    },
+    "cost": {
+      "total_usd": 0.078987,
+      "per_document_usd": 0.003949,
+      "per_page_usd": 0.003159,
+      "pages": 25
+    },
+    "latency": {
+      "mean_s": 7.34,
+      "p95_s": 17.06
+    },
+    "per_field": {
+      "currency": {
+        "n": 20,
+        "correct": 20,
+        "exact": 20
+      },
+      "customer_name": {
+        "n": 20,
+        "correct": 20,
+        "exact": 20
+      },
+      "discount": {
+        "n": 20,
+        "correct": 20,
+        "exact": 20
+      },
+      "due_date": {
+        "n": 20,
+        "correct": 20,
+        "exact": 20
+      },
+      "invoice_date": {
+        "n": 20,
+        "correct": 20,
+        "exact": 20
+      },
+      "invoice_number": {
+        "n": 20,
+        "correct": 20,
+        "exact": 20
+      },
+      "line_items[].amount": {
+        "n": 93,
+        "correct": 93,
+        "exact": 93
+      },
+      "line_items[].description": {
+        "n": 93,
+        "correct": 93,
+        "exact": 93
+      },
+      "line_items[].quantity": {
+        "n": 93,
+        "correct": 93,
+        "exact": 93
+      },
+      "line_items[].unit_price": {
+        "n": 93,
+        "correct": 93,
+        "exact": 93
+      },
+      "subtotal": {
+        "n": 20,
+        "correct": 20,
+        "exact": 20
+      },
+      "tax": {
+        "n": 20,
+        "correct": 20,
+        "exact": 20
+      },
+      "total": {
+        "n": 20,
+        "correct": 20,
+        "exact": 20
+      },
+      "vendor_address": {
+        "n": 20,
+        "correct": 20,
+        "exact": 20
+      },
+      "vendor_name": {
+        "n": 20,
+        "correct": 20,
+        "exact": 15
+      }
+    }
+  }
+}

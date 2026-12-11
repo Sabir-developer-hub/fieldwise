@@ -4,7 +4,7 @@
 
 [![CI](https://github.com/Sabir-developer-hub/fieldwise/actions/workflows/ci.yml/badge.svg)](https://github.com/Sabir-developer-hub/fieldwise/actions/workflows/ci.yml)
 
-> Status: early development (milestone 2 of 7). See the roadmap below.
+> Status: early development (milestone 3 of 7). See the roadmap below.
 
 Give fieldwise a PDF and a schema (or use the built-in invoice schema), and it returns clean JSON. Every value comes with the **page and exact text it was read from**, and fieldwise checks that text against the document before you see the result. It also checks that the numbers agree with each other (line items add up to the subtotal, and so on). Values it cannot verify are flagged for review instead of silently passing as correct.
 
@@ -53,7 +53,7 @@ fieldwise asks the model for a quote next to every value and then checks two thi
 | `quote_not_found` | the quote is not in the document (invented or paraphrased) |
 | `value_not_in_quote` | the quote is real but doesn't contain the value |
 
-This runs on every document at no extra model cost and needs no labelled data. On its own it cannot catch a value that is really printed but belongs to a different field (the subtotal reported as the total). The business rules below catch many of those, and field-level evals (milestone 3) measure the rest.
+This runs on every document at no extra model cost and needs no labelled data. On its own it cannot catch a value that is really printed but belongs to a different field (the subtotal reported as the total). The business rules below catch many of those, and the field-level evals below measure the rest.
 
 ## Before you start: you need an API key
 
@@ -123,35 +123,62 @@ Rules live in the schema, so your own schemas can have them too:
 
 `[]` means every item of a list. A missing optional value never causes a false alarm: a null term in a sum counts as 0, and rows or dates with missing values are skipped. Rules that point at fields that don't exist, or at the wrong type, are rejected when the schema loads.
 
-## Results so far
+## Evals
 
-All live runs used Gemini 3.1 Flash-Lite on the free tier. Each extraction was compared with the invoice's answer key.
+`fieldwise eval` runs extraction over a folder of documents with answer keys and scores every field:
 
-**12 clean invoices** (`examples/invoices`, four layouts including two-page invoices with up to 14 line items):
+```bash
+fieldwise eval examples/invoices examples/invoices-with-errors --out evals/runs/my-run
+```
+
+Each field gets one outcome. `exact`, `match` and `empty` count as correct.
+
+| outcome | meaning |
+|---|---|
+| `exact` | exactly the value in the answer key |
+| `match` | right apart from letter case, spacing or punctuation (`ACME LTD.` vs `Acme Ltd`) |
+| `empty` | correctly left empty: the document doesn't have this field |
+| `wrong` | a different value |
+| `missed` | left empty, but the document has it |
+| `invented` | filled in, but the document doesn't have it |
+
+Line items are compared row by row, so a skipped row shows up as missed fields and an extra row as invented ones. Numbers compare as numbers, and dates compare as dates. The run also measures:
+
+- **whole-document accuracy**: documents where every field is right;
+- **printed mistakes caught**: answer keys can list `_expected_violations`, the rules that should fail because the document itself doesn't add up, and documents where a rule fails for no reason count as false alarms;
+- **the review queue**: how many wrong fields it caught, and how many correct fields it queued for nothing;
+- **cost per document and per page, latency (mean and p95), and model calls.**
+
+`--out` saves one result per document, a `scores.json` and a readable `report.md` (here is [the current one](evals/runs/gemini-3.1-flash-lite/report.md)). If a run stops (a rate limit, say), running the same command again picks up where it left off.
+
+### Results
+
+Gemini 3.1 Flash-Lite, free tier, on the 20 example invoices: 12 clean ones in four layouts, including two-page invoices with up to 14 line items, and 8 whose printed numbers don't add up.
 
 | | result |
 |---|---|
-| fields matching the answer key | **353 / 356 exact**, 356 / 356 ignoring letter case |
-| fields grounded in the document | 356 / 356 |
-| rules passed | all, on every invoice; no repair needed |
-| cost per invoice (paid-tier price) | ~$0.0026 (up to $0.006 for the two-page ones) |
-| time per invoice | 2–8 s |
+| fields correct | **592 / 592** (100%); 587 exactly as in the key |
+| documents fully correct | 20 / 20 |
+| printed mistakes flagged by the right rule | **8 / 8**; no false alarms on the 12 clean invoices |
+| repairs that changed a printed number | 0 |
+| cost (paid-tier price) | $0.0039 per document, $0.0032 per page |
+| latency | 7.3 s mean, 17.1 s p95 |
 
-The 3 inexact fields are vendor names that one layout prints in capitals (`MERIDIAN LAB EQUIPMENT`); the model copied them as printed.
+The 5 inexact fields are vendor names that one layout prints in capitals (`MERIDIAN LAB EQUIPMENT`). The model copied them as printed, so they count as `match`.
 
-**8 invoices whose printed numbers don't add up** (`examples/invoices-with-errors`): 3 with a line priced wrong, 2 with a wrong subtotal and 3 with a typo in the total:
+What this shows, honestly: **these documents are too easy to tell models apart.** Clean, digital, synthetic PDFs are a sanity check, not a benchmark. The repair round never improved an answer here, because the model rarely makes the arithmetic slips it targets. It costs a second call on documents whose numbers don't add up (about $0.006 instead of $0.003), and `--repairs 0` turns it off. The eval harness is the part that carries forward: milestone 4 adds scans and photos, where first-pass errors should show up.
 
-| | result |
-|---|---|
-| invoices flagged for review | **8 / 8, each by the rule matching its mistake** |
-| failures marked "the document itself may not add up" | 8 / 8 |
-| values reported as printed | 234 / 236 exact, 236 / 236 ignoring letter case |
-| repairs that changed the printed numbers | 0 |
-| cost per invoice | ~$0.0056: the repair round doubles the cost of a flagged document |
+### The regression gate (no API key needed)
 
-What this shows, honestly: on clean digital invoices this model rarely makes the arithmetic mistakes the repair round is built for, so here its value is as a safety net. The rules found every printed error, and the repair never "fixed" a vendor's mistake by changing what the document says. The repair mechanics (a missed row fixed in the second round, an invented number rejected) are covered by offline tests. Scans and photos (milestone 4) are where first-pass errors should show up. On clean documents, `--repairs 0` saves the second call.
+Every saved result also records the model's raw replies. `--replay` feeds those replies back in place of a live model and re-runs everything after the model: grounding, rules, the repair decision and scoring. `--baseline` then compares with the saved scores:
 
-These are synthetic, digital PDFs: a starting point, not a claim about real-world documents.
+```bash
+fieldwise eval examples/invoices examples/invoices-with-errors \
+  --replay evals/runs/gemini-3.1-flash-lite \
+  --baseline evals/runs/gemini-3.1-flash-lite/scores.json
+```
+
+CI runs exactly this on every push. If a code change makes the same model replies score worse, the command exits with code 3 and the build fails. Examples: grounding rejects a correct quote, a rule raises a false alarm, the scorer stops matching case. It catches regressions in the code, not in the model. To compare models or prompts, run a fresh `--out` run and pass the old `scores.json` as `--baseline`. `--min-accuracy 0.98` sets an absolute floor.
 
 ## Synthetic invoices with an answer key
 
@@ -162,7 +189,7 @@ These are synthetic, digital PDFs: a starting point, not a claim about real-worl
 - **Different date formats:** `14/03/2026`, `14 Mar 2026`, `March 14, 2026`, `2026-03-14`.
 - **Four currencies**, fractional quantities, and optional fields that are sometimes missing (no due date, no tax).
 
-`--errors 0.25` makes a quarter of them contain a printed mistake (a line priced wrong, a wrong subtotal or a typo in the total); the answer key records the values as printed plus the kind of mistake.
+`--errors 0.25` makes a quarter of them contain a printed mistake (a line priced wrong, a wrong subtotal or a typo in the total); the answer key records the values as printed, the kind of mistake and the rule it should make fail.
 
 Because every value is known, accuracy can be measured field by field with no hand labelling. A test generates 12 invoices and checks that every answer-key value can be found in its PDF's text, so the generator and the checker can't drift apart.
 
@@ -192,6 +219,7 @@ Behind the scenes every value in the schema is wrapped as `{value, page, quote}`
 | command | what it does |
 |---|---|
 | `fieldwise extract <files> [--schema invoice\|file.json] [--provider gemini\|openai\|claude] [--model M] [--repairs N] [--full] [--out DIR]` | Extract and check; `--full` prints evidence, rules and stats too; `--repairs 0` turns repair off. |
+| `fieldwise eval <folders> [--out DIR] [--replay DIR] [--baseline scores.json] [--max-drop 0.005] [--min-accuracy F] [--limit N] [--fresh]` | Score extraction against answer keys; exits 3 on a regression. Also takes `--schema`, `--provider`, `--model`, `--repairs`. |
 | `fieldwise generate --out DIR [--count N] [--seed S] [--errors F]` | Synthetic invoices with answer keys; `--errors` adds printed mistakes. |
 | `fieldwise schema [name]` | List built-in schemas or print one. |
 
@@ -199,7 +227,7 @@ Behind the scenes every value in the schema is wrapped as `{value, page, quote}`
 
 - [x] **M1 Core extraction**: schema subset, evidence for every field, grounding checks, Gemini/OpenAI/Claude structured output, synthetic invoice generator, CLI, tests, CI
 - [x] **M2 Validation and repair**: business rules in the schema (sums, per-row products, date order), a targeted repair round that can't make results worse, "document doesn't add up" detection, invoices with printed mistakes
-- [ ] **M3 Field-level evals**: exact and normalised match per field, whole-document accuracy, cost per page, CI regression gate
+- [x] **M3 Field-level evals**: exact and normalised match per field, whole-document accuracy, printed-mistake detection, review-queue quality, cost per page, record and replay, CI regression gate
 - [ ] **M4 Scans and photos**: OCR route vs vision-model route, on public receipt and form datasets
 - [ ] **M5 Confidence and review**: check that confidence means something, plus a review page where corrections become new test data
 - [ ] **M6 Service**: batch API, CSV/Excel export, Docker, demo
@@ -210,7 +238,7 @@ Behind the scenes every value in the schema is wrapped as `{value, page, quote}`
 ```bash
 pip install -e ".[dev]"
 ruff check src tests
-pytest -q          # 55 offline tests, no API key needed
+pytest -q          # 79 offline tests, no API key needed
 ```
 
 ## License

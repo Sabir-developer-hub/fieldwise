@@ -85,6 +85,10 @@ def _date(d: date, layout: str) -> str:
 
 
 ERRORS = ("line_math", "subtotal_sum", "total_typo")
+# the invoice-schema rule each kind of printed mistake should make fail
+EXPECTED_RULE = {"line_math": "quantity x unit price = amount",
+                 "subtotal_sum": "line items add up to the subtotal",
+                 "total_typo": "subtotal - discount + tax = total"}
 
 
 def _typo(v: float, r: random.Random) -> float:
@@ -266,8 +270,9 @@ def render_pdf(inv: Invoice, path: Path) -> None:
 def generate(out: Path, count: int, seed: int = 1, errors: float = 0.0) -> list[Path]:
     """Write invoices and answer keys; a fraction `errors` of them contain a printed mistake.
 
-    The kind of mistake is recorded in the answer key as "_printed_error" (keys starting
-    with "_" are not part of the schema).
+    The kind of mistake is recorded in the answer key as "_printed_error", and the rule it
+    should make fail as "_expected_violations" (keys starting with "_" are not part of the
+    schema; `fieldwise eval` reads the second one).
     """
     out.mkdir(parents=True, exist_ok=True)
     paths = []
@@ -277,7 +282,9 @@ def generate(out: Path, count: int, seed: int = 1, errors: float = 0.0) -> list[
         inv = make_invoice(seed * 1000 + i, error)
         pdf = out / f"invoice-{i + 1:03d}.pdf"
         render_pdf(inv, pdf)
-        key = {**inv.truth, **({"_printed_error": error} if error else {})}
+        key = dict(inv.truth)
+        if error:
+            key.update(_printed_error=error, _expected_violations=[EXPECTED_RULE[error]])
         pdf.with_suffix(".json").write_text(json.dumps(key, indent=2) + "\n", encoding="utf-8")
         paths.append(pdf)
     return paths

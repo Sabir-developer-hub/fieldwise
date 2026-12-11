@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import json
 import time
-from dataclasses import dataclass, field
+from dataclasses import asdict, dataclass, field
 from typing import Any
 
 from fieldwise.document import Document
@@ -105,6 +105,8 @@ class Extraction:
     repaired: bool = False  # a repair round's answer replaced the first one
     issues_before: int = 0  # issues in the first answer
     first_data: dict[str, Any] | None = None  # the first answer, when a repair replaced it
+    pages: int = 0
+    recording: list[dict] = field(default_factory=list)  # every model reply, for replay
 
     @property
     def cost(self) -> float | None:
@@ -139,21 +141,31 @@ class Extraction:
                           "input_tokens": self.usage.input_tokens,
                           "output_tokens": self.usage.output_tokens,
                           "cost_usd": self.cost, "seconds": round(self.seconds, 2),
+                          "pages": self.pages,
                           "fields_filled": len(self.filled), "fields_grounded": self.grounded,
-                          "needs_review": len(self.needs_review)}}
+                          "needs_review": len(self.needs_review)},
+                "review": [f.path for f in self.needs_review],
+                "recording": self.recording}
 
 
 class _Session:
     def __init__(self, provider: Provider, shape: dict) -> None:
         self.provider, self.shape = provider, shape
         self.usage, self.calls, self.model = Usage(), 0, provider.model
+        self.seconds, self.recording = 0.0, []
 
     def ask(self, prompt: str) -> dict:
         for _ in range(MAX_ATTEMPTS):
+            started = time.monotonic()
             c = self.provider.complete(SYSTEM, prompt, self.shape)
+            took = round(c.seconds if c.seconds is not None else time.monotonic() - started, 3)
             self.calls += 1
             self.usage += c.usage
             self.model = c.model
+            self.seconds += took
+            self.recording.append({"data": c.data, "text": None if c.data else c.text,
+                                   "model": c.model, "usage": asdict(c.usage),
+                                   "seconds": took})
             if c.data is not None:
                 return c.data
             prompt += ("\n\nYour previous reply was not a valid JSON object. Reply with only "
@@ -168,7 +180,6 @@ def extract(doc: Document, schema: dict, provider: Provider,
     A repaired answer is kept only if it has fewer issues than the best so far, so a repair
     round can never make the result worse.
     """
-    started = time.monotonic()
     session = _Session(provider, evidence_schema(schema))
     prompt = f"Document: {doc.name}\n\n{doc.render()}"
     first = best = check_answer(session.ask(prompt), schema, doc)
@@ -180,7 +191,10 @@ def extract(doc: Document, schema: dict, provider: Provider,
         candidate = check_answer(session.ask(ask), schema, doc)
         if candidate.issues < best.issues:
             best = candidate
+    # time is the model calls' time: local checks take milliseconds, and replayed runs
+    # then report the latency that was recorded live
     return Extraction(doc.name, best.data, best.fields, best.problems, session.model,
-                      session.usage, session.calls, time.monotonic() - started,
+                      session.usage, session.calls, session.seconds,
                       best.rules_checked, best.violations, rounds, best is not first,
-                      first.issues, first.data if best is not first else None)
+                      first.issues, first.data if best is not first else None,
+                      len(doc.pages), session.recording)

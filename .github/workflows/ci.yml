@@ -19,4 +19,9 @@ jobs:
       - run: pip install -e ".[dev]"
       - run: ruff check src tests
       - run: pytest -q
+      - name: Eval regression gate (replays recorded model replies, no API key)
+        run: >
+          fieldwise eval examples/invoices examples/invoices-with-errors
+          --replay evals/runs/gemini-3.1-flash-lite
+          --baseline evals/runs/gemini-3.1-flash-lite/scores.json
 

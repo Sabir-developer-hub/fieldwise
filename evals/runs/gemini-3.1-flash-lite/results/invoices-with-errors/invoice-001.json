@@ -1,0 +1,454 @@
+{
+ "document": "invoice-001.pdf",
+ "data": {
+  "invoice_number": "INV-2026-5966",
+  "invoice_date": "2026-07-09",
+  "due_date": "2026-08-08",
+  "vendor_name": "Northgate Design Studio",
+  "vendor_address": "Keizersgracht 210, 1016 DZ Amsterdam, Netherlands",
+  "customer_name": "Tamarind Health Clinic",
+  "currency": "EUR",
+  "line_items": [
+   {
+    "description": "Brand guidelines document",
+    "quantity": 6.0,
+    "unit_price": 1145.95,
+    "amount": 6875.7
+   },
+   {
+    "description": "Stock image licence",
+    "quantity": 6.0,
+    "unit_price": 48.45,
+    "amount": 290.7
+   }
+  ],
+  "subtotal": 7166.4,
+  "discount": null,
+  "tax": 1361.62,
+  "total": 8258.02
+ },
+ "fields": [
+  {
+   "path": "invoice_number",
+   "value": "INV-2026-5966",
+   "page": 1,
+   "quote": "Invoice No: INV-2026-5966",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "invoice_date",
+   "value": "2026-07-09",
+   "page": 1,
+   "quote": "Invoice Date: 09 Jul 2026",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "due_date",
+   "value": "2026-08-08",
+   "page": 1,
+   "quote": "Due Date: 08 Aug 2026",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "vendor_name",
+   "value": "Northgate Design Studio",
+   "page": 1,
+   "quote": "Northgate Design Studio",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "vendor_address",
+   "value": "Keizersgracht 210, 1016 DZ Amsterdam, Netherlands",
+   "page": 1,
+   "quote": "Keizersgracht 210\n1016 DZ Amsterdam\nNetherlands",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "customer_name",
+   "value": "Tamarind Health Clinic",
+   "page": 1,
+   "quote": "Tamarind Health Clinic",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "currency",
+   "value": "EUR",
+   "page": 1,
+   "quote": "Currency: EUR",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].description",
+   "value": "Brand guidelines document",
+   "page": 1,
+   "quote": "Brand guidelines document",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].quantity",
+   "value": 6.0,
+   "page": 1,
+   "quote": "6",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].unit_price",
+   "value": 1145.95,
+   "page": 1,
+   "quote": "1,145.95",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].amount",
+   "value": 6875.7,
+   "page": 1,
+   "quote": "6,875.70",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].description",
+   "value": "Stock image licence",
+   "page": 1,
+   "quote": "Stock image licence",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].quantity",
+   "value": 6.0,
+   "page": 1,
+   "quote": "6",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].unit_price",
+   "value": 48.45,
+   "page": 1,
+   "quote": "48.45",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].amount",
+   "value": 290.7,
+   "page": 1,
+   "quote": "290.70",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "subtotal",
+   "value": 7166.4,
+   "page": 1,
+   "quote": "Subtotal: EUR 7,166.40",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "discount",
+   "value": null,
+   "page": null,
+   "quote": null,
+   "status": "empty",
+   "detail": ""
+  },
+  {
+   "path": "tax",
+   "value": 1361.62,
+   "page": 1,
+   "quote": "Tax (19%): EUR 1,361.62",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "total",
+   "value": 8258.02,
+   "page": 1,
+   "quote": "Total Due: EUR 8,258.02",
+   "status": "ok",
+   "detail": ""
+  }
+ ],
+ "problems": [],
+ "rules": {
+  "checked": 5,
+  "violations": [
+   {
+    "rule": "subtotal - discount + tax = total",
+    "message": "subtotal - discount + tax = total: the parts add up to 8,528.02 but total is 8,258.02",
+    "paths": [
+     "subtotal",
+     "tax",
+     "total"
+    ],
+    "as_printed": true
+   }
+  ]
+ },
+ "repair": {
+  "rounds": 1,
+  "accepted": false,
+  "first_data": null,
+  "issues_before": 1,
+  "issues_after": 1
+ },
+ "stats": {
+  "model": "gemini-3.1-flash-lite",
+  "calls": 2,
+  "input_tokens": 1788,
+  "output_tokens": 1772,
+  "cost_usd": 0.003105,
+  "seconds": 5.94,
+  "pages": 1,
+  "fields_filled": 18,
+  "fields_grounded": 18,
+  "needs_review": 3
+ },
+ "review": [
+  "subtotal",
+  "tax",
+  "total"
+ ],
+ "recording": [
+  {
+   "data": {
+    "invoice_number": {
+     "value": "INV-2026-5966",
+     "page": 1,
+     "quote": "Invoice No: INV-2026-5966"
+    },
+    "invoice_date": {
+     "value": "2026-07-09",
+     "page": 1,
+     "quote": "Invoice Date: 09 Jul 2026"
+    },
+    "due_date": {
+     "value": "2026-08-08",
+     "page": 1,
+     "quote": "Due Date: 08 Aug 2026"
+    },
+    "vendor_name": {
+     "value": "Northgate Design Studio",
+     "page": 1,
+     "quote": "Northgate Design Studio"
+    },
+    "vendor_address": {
+     "value": "Keizersgracht 210, 1016 DZ Amsterdam, Netherlands",
+     "page": 1,
+     "quote": "Keizersgracht 210\n1016 DZ Amsterdam\nNetherlands"
+    },
+    "customer_name": {
+     "value": "Tamarind Health Clinic",
+     "page": 1,
+     "quote": "Tamarind Health Clinic"
+    },
+    "currency": {
+     "value": "EUR",
+     "page": 1,
+     "quote": "Currency: EUR"
+    },
+    "line_items": [
+     {
+      "description": {
+       "value": "Brand guidelines document",
+       "page": 1,
+       "quote": "Brand guidelines document"
+      },
+      "quantity": {
+       "value": 6,
+       "page": 1,
+       "quote": "6"
+      },
+      "unit_price": {
+       "value": 1145.95,
+       "page": 1,
+       "quote": "1,145.95"
+      },
+      "amount": {
+       "value": 6875.7,
+       "page": 1,
+       "quote": "6,875.70"
+      }
+     },
+     {
+      "description": {
+       "value": "Stock image licence",
+       "page": 1,
+       "quote": "Stock image licence"
+      },
+      "quantity": {
+       "value": 6,
+       "page": 1,
+       "quote": "6"
+      },
+      "unit_price": {
+       "value": 48.45,
+       "page": 1,
+       "quote": "48.45"
+      },
+      "amount": {
+       "value": 290.7,
+       "page": 1,
+       "quote": "290.70"
+      }
+     }
+    ],
+    "subtotal": {
+     "value": 7166.4,
+     "page": 1,
+     "quote": "Subtotal: EUR 7,166.40"
+    },
+    "discount": {
+     "value": null,
+     "page": null,
+     "quote": null
+    },
+    "tax": {
+     "value": 1361.62,
+     "page": 1,
+     "quote": "Tax (19%): EUR 1,361.62"
+    },
+    "total": {
+     "value": 8258.02,
+     "page": 1,
+     "quote": "Total Due: EUR 8,258.02"
+    }
+   },
+   "text": null,
+   "model": "gemini-3.1-flash-lite",
+   "usage": {
+    "input_tokens": 396,
+    "output_tokens": 886,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "seconds": 3.422
+  },
+  {
+   "data": {
+    "invoice_number": {
+     "value": "INV-2026-5966",
+     "page": 1,
+     "quote": "Invoice No: INV-2026-5966"
+    },
+    "invoice_date": {
+     "value": "2026-07-09",
+     "page": 1,
+     "quote": "Invoice Date: 09 Jul 2026"
+    },
+    "due_date": {
+     "value": "2026-08-08",
+     "page": 1,
+     "quote": "Due Date: 08 Aug 2026"
+    },
+    "vendor_name": {
+     "value": "Northgate Design Studio",
+     "page": 1,
+     "quote": "Northgate Design Studio"
+    },
+    "vendor_address": {
+     "value": "Keizersgracht 210, 1016 DZ Amsterdam, Netherlands",
+     "page": 1,
+     "quote": "Keizersgracht 210\n1016 DZ Amsterdam\nNetherlands"
+    },
+    "customer_name": {
+     "value": "Tamarind Health Clinic",
+     "page": 1,
+     "quote": "Tamarind Health Clinic"
+    },
+    "currency": {
+     "value": "EUR",
+     "page": 1,
+     "quote": "Currency: EUR"
+    },
+    "line_items": [
+     {
+      "description": {
+       "value": "Brand guidelines document",
+       "page": 1,
+       "quote": "Brand guidelines document"
+      },
+      "quantity": {
+       "value": 6,
+       "page": 1,
+       "quote": "6"
+      },
+      "unit_price": {
+       "value": 1145.95,
+       "page": 1,
+       "quote": "1,145.95"
+      },
+      "amount": {
+       "value": 6875.7,
+       "page": 1,
+       "quote": "6,875.70"
+      }
+     },
+     {
+      "description": {
+       "value": "Stock image licence",
+       "page": 1,
+       "quote": "Stock image licence"
+      },
+      "quantity": {
+       "value": 6,
+       "page": 1,
+       "quote": "6"
+      },
+      "unit_price": {
+       "value": 48.45,
+       "page": 1,
+       "quote": "48.45"
+      },
+      "amount": {
+       "value": 290.7,
+       "page": 1,
+       "quote": "290.70"
+      }
+     }
+    ],
+    "subtotal": {
+     "value": 7166.4,
+     "page": 1,
+     "quote": "Subtotal: EUR 7,166.40"
+    },
+    "discount": {
+     "value": null,
+     "page": null,
+     "quote": null
+    },
+    "tax": {
+     "value": 1361.62,
+     "page": 1,
+     "quote": "Tax (19%): EUR 1,361.62"
+    },
+    "total": {
+     "value": 8258.02,
+     "page": 1,
+     "quote": "Total Due: EUR 8,258.02"
+    }
+   },
+   "text": null,
+   "model": "gemini-3.1-flash-lite",
+   "usage": {
+    "input_tokens": 1392,
+    "output_tokens": 886,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "seconds": 2.516
+  }
+ ]
+}

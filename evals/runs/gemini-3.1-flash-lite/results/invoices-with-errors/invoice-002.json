@@ -1,0 +1,536 @@
+{
+ "document": "invoice-002.pdf",
+ "data": {
+  "invoice_number": "66/26-1622",
+  "invoice_date": "2026-08-10",
+  "due_date": "2026-09-09",
+  "vendor_name": "SAFFRON PRINT HOUSE",
+  "vendor_address": "Plot 14, I-9/2, Islamabad 44000, Pakistan",
+  "customer_name": "Pinecrest Property Management",
+  "currency": "PKR",
+  "line_items": [
+   {
+    "description": "Banner, vinyl",
+    "quantity": 4.0,
+    "unit_price": 9500.0,
+    "amount": 38000.0
+   },
+   {
+    "description": "Design proof revision",
+    "quantity": 1.0,
+    "unit_price": 1950.0,
+    "amount": 1950.0
+   },
+   {
+    "description": "Brochure, tri-fold, 1000 pcs",
+    "quantity": 1.0,
+    "unit_price": 23900.0,
+    "amount": 23900.0
+   }
+  ],
+  "subtotal": 63850.0,
+  "discount": null,
+  "tax": 10854.5,
+  "total": 74740.5
+ },
+ "fields": [
+  {
+   "path": "invoice_number",
+   "value": "66/26-1622",
+   "page": 1,
+   "quote": "Rechnung / Invoice  66/26-1622",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "invoice_date",
+   "value": "2026-08-10",
+   "page": 1,
+   "quote": "Issued 2026-08-10",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "due_date",
+   "value": "2026-09-09",
+   "page": 1,
+   "quote": "Payable by 2026-09-09",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "vendor_name",
+   "value": "SAFFRON PRINT HOUSE",
+   "page": 1,
+   "quote": "SAFFRON PRINT HOUSE",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "vendor_address",
+   "value": "Plot 14, I-9/2, Islamabad 44000, Pakistan",
+   "page": 1,
+   "quote": "Plot 14, I-9/2 | Islamabad 44000 | Pakistan",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "customer_name",
+   "value": "Pinecrest Property Management",
+   "page": 1,
+   "quote": "Client: Pinecrest Property Management",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "currency",
+   "value": "PKR",
+   "page": 1,
+   "quote": "All amounts in PKR",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].description",
+   "value": "Banner, vinyl",
+   "page": 1,
+   "quote": "Banner, vinyl 4 Rs. 9.500,00 Rs. 38.000,00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].quantity",
+   "value": 4.0,
+   "page": 1,
+   "quote": "4",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].unit_price",
+   "value": 9500.0,
+   "page": 1,
+   "quote": "Rs. 9.500,00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].amount",
+   "value": 38000.0,
+   "page": 1,
+   "quote": "Rs. 38.000,00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].description",
+   "value": "Design proof revision",
+   "page": 1,
+   "quote": "Design proof revision 1 Rs. 1.950,00 Rs. 1.950,00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].quantity",
+   "value": 1.0,
+   "page": 1,
+   "quote": "1",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].unit_price",
+   "value": 1950.0,
+   "page": 1,
+   "quote": "Rs. 1.950,00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].amount",
+   "value": 1950.0,
+   "page": 1,
+   "quote": "Rs. 1.950,00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[2].description",
+   "value": "Brochure, tri-fold, 1000 pcs",
+   "page": 1,
+   "quote": "Brochure, tri-fold, 1000 pcs 1 Rs. 23.900,00 Rs. 23.900,00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[2].quantity",
+   "value": 1.0,
+   "page": 1,
+   "quote": "1",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[2].unit_price",
+   "value": 23900.0,
+   "page": 1,
+   "quote": "Rs. 23.900,00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[2].amount",
+   "value": 23900.0,
+   "page": 1,
+   "quote": "Rs. 23.900,00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "subtotal",
+   "value": 63850.0,
+   "page": 1,
+   "quote": "Net: Rs. 63.850,00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "discount",
+   "value": null,
+   "page": null,
+   "quote": null,
+   "status": "empty",
+   "detail": ""
+  },
+  {
+   "path": "tax",
+   "value": 10854.5,
+   "page": 1,
+   "quote": "VAT (17%): Rs. 10.854,50",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "total",
+   "value": 74740.5,
+   "page": 1,
+   "quote": "Gross total: Rs. 74.740,50",
+   "status": "ok",
+   "detail": ""
+  }
+ ],
+ "problems": [],
+ "rules": {
+  "checked": 6,
+  "violations": [
+   {
+    "rule": "subtotal - discount + tax = total",
+    "message": "subtotal - discount + tax = total: the parts add up to 74,704.50 but total is 74,740.50",
+    "paths": [
+     "subtotal",
+     "tax",
+     "total"
+    ],
+    "as_printed": true
+   }
+  ]
+ },
+ "repair": {
+  "rounds": 1,
+  "accepted": false,
+  "first_data": null,
+  "issues_before": 1,
+  "issues_after": 1
+ },
+ "stats": {
+  "model": "gemini-3.1-flash-lite",
+  "calls": 2,
+  "input_tokens": 2200,
+  "output_tokens": 2364,
+  "cost_usd": 0.004096,
+  "seconds": 6.09,
+  "pages": 1,
+  "fields_filled": 22,
+  "fields_grounded": 22,
+  "needs_review": 3
+ },
+ "review": [
+  "subtotal",
+  "tax",
+  "total"
+ ],
+ "recording": [
+  {
+   "data": {
+    "invoice_number": {
+     "value": "66/26-1622",
+     "page": 1,
+     "quote": "Rechnung / Invoice  66/26-1622"
+    },
+    "invoice_date": {
+     "value": "2026-08-10",
+     "page": 1,
+     "quote": "Issued 2026-08-10"
+    },
+    "due_date": {
+     "value": "2026-09-09",
+     "page": 1,
+     "quote": "Payable by 2026-09-09"
+    },
+    "vendor_name": {
+     "value": "SAFFRON PRINT HOUSE",
+     "page": 1,
+     "quote": "SAFFRON PRINT HOUSE"
+    },
+    "vendor_address": {
+     "value": "Plot 14, I-9/2, Islamabad 44000, Pakistan",
+     "page": 1,
+     "quote": "Plot 14, I-9/2 | Islamabad 44000 | Pakistan"
+    },
+    "customer_name": {
+     "value": "Pinecrest Property Management",
+     "page": 1,
+     "quote": "Client: Pinecrest Property Management"
+    },
+    "currency": {
+     "value": "PKR",
+     "page": 1,
+     "quote": "All amounts in PKR"
+    },
+    "line_items": [
+     {
+      "description": {
+       "value": "Banner, vinyl",
+       "page": 1,
+       "quote": "Banner, vinyl 4 Rs. 9.500,00 Rs. 38.000,00"
+      },
+      "quantity": {
+       "value": 4,
+       "page": 1,
+       "quote": "4"
+      },
+      "unit_price": {
+       "value": 9500,
+       "page": 1,
+       "quote": "Rs. 9.500,00"
+      },
+      "amount": {
+       "value": 38000,
+       "page": 1,
+       "quote": "Rs. 38.000,00"
+      }
+     },
+     {
+      "description": {
+       "value": "Design proof revision",
+       "page": 1,
+       "quote": "Design proof revision 1 Rs. 1.950,00 Rs. 1.950,00"
+      },
+      "quantity": {
+       "value": 1,
+       "page": 1,
+       "quote": "1"
+      },
+      "unit_price": {
+       "value": 1950,
+       "page": 1,
+       "quote": "Rs. 1.950,00"
+      },
+      "amount": {
+       "value": 1950,
+       "page": 1,
+       "quote": "Rs. 1.950,00"
+      }
+     },
+     {
+      "description": {
+       "value": "Brochure, tri-fold, 1000 pcs",
+       "page": 1,
+       "quote": "Brochure, tri-fold, 1000 pcs 1 Rs. 23.900,00 Rs. 23.900,00"
+      },
+      "quantity": {
+       "value": 1,
+       "page": 1,
+       "quote": "1"
+      },
+      "unit_price": {
+       "value": 23900,
+       "page": 1,
+       "quote": "Rs. 23.900,00"
+      },
+      "amount": {
+       "value": 23900,
+       "page": 1,
+       "quote": "Rs. 23.900,00"
+      }
+     }
+    ],
+    "subtotal": {
+     "value": 63850,
+     "page": 1,
+     "quote": "Net: Rs. 63.850,00"
+    },
+    "discount": {
+     "value": null,
+     "page": null,
+     "quote": null
+    },
+    "tax": {
+     "value": 10854.5,
+     "page": 1,
+     "quote": "VAT (17%): Rs. 10.854,50"
+    },
+    "total": {
+     "value": 74740.5,
+     "page": 1,
+     "quote": "Gross total: Rs. 74.740,50"
+    }
+   },
+   "text": null,
+   "model": "gemini-3.1-flash-lite",
+   "usage": {
+    "input_tokens": 453,
+    "output_tokens": 1182,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "seconds": 3.234
+  },
+  {
+   "data": {
+    "invoice_number": {
+     "value": "66/26-1622",
+     "page": 1,
+     "quote": "Rechnung / Invoice  66/26-1622"
+    },
+    "invoice_date": {
+     "value": "2026-08-10",
+     "page": 1,
+     "quote": "Issued 2026-08-10"
+    },
+    "due_date": {
+     "value": "2026-09-09",
+     "page": 1,
+     "quote": "Payable by 2026-09-09"
+    },
+    "vendor_name": {
+     "value": "SAFFRON PRINT HOUSE",
+     "page": 1,
+     "quote": "SAFFRON PRINT HOUSE"
+    },
+    "vendor_address": {
+     "value": "Plot 14, I-9/2, Islamabad 44000, Pakistan",
+     "page": 1,
+     "quote": "Plot 14, I-9/2 | Islamabad 44000 | Pakistan"
+    },
+    "customer_name": {
+     "value": "Pinecrest Property Management",
+     "page": 1,
+     "quote": "Client: Pinecrest Property Management"
+    },
+    "currency": {
+     "value": "PKR",
+     "page": 1,
+     "quote": "All amounts in PKR"
+    },
+    "line_items": [
+     {
+      "description": {
+       "value": "Banner, vinyl",
+       "page": 1,
+       "quote": "Banner, vinyl 4 Rs. 9.500,00 Rs. 38.000,00"
+      },
+      "quantity": {
+       "value": 4,
+       "page": 1,
+       "quote": "4"
+      },
+      "unit_price": {
+       "value": 9500,
+       "page": 1,
+       "quote": "Rs. 9.500,00"
+      },
+      "amount": {
+       "value": 38000,
+       "page": 1,
+       "quote": "Rs. 38.000,00"
+      }
+     },
+     {
+      "description": {
+       "value": "Design proof revision",
+       "page": 1,
+       "quote": "Design proof revision 1 Rs. 1.950,00 Rs. 1.950,00"
+      },
+      "quantity": {
+       "value": 1,
+       "page": 1,
+       "quote": "1"
+      },
+      "unit_price": {
+       "value": 1950,
+       "page": 1,
+       "quote": "Rs. 1.950,00"
+      },
+      "amount": {
+       "value": 1950,
+       "page": 1,
+       "quote": "Rs. 1.950,00"
+      }
+     },
+     {
+      "description": {
+       "value": "Brochure, tri-fold, 1000 pcs",
+       "page": 1,
+       "quote": "Brochure, tri-fold, 1000 pcs 1 Rs. 23.900,00 Rs. 23.900,00"
+      },
+      "quantity": {
+       "value": 1,
+       "page": 1,
+       "quote": "1"
+      },
+      "unit_price": {
+       "value": 23900,
+       "page": 1,
+       "quote": "Rs. 23.900,00"
+      },
+      "amount": {
+       "value": 23900,
+       "page": 1,
+       "quote": "Rs. 23.900,00"
+      }
+     }
+    ],
+    "subtotal": {
+     "value": 63850,
+     "page": 1,
+     "quote": "Net: Rs. 63.850,00"
+    },
+    "discount": {
+     "value": null,
+     "page": null,
+     "quote": null
+    },
+    "tax": {
+     "value": 10854.5,
+     "page": 1,
+     "quote": "VAT (17%): Rs. 10.854,50"
+    },
+    "total": {
+     "value": 74740.5,
+     "page": 1,
+     "quote": "Gross total: Rs. 74.740,50"
+    }
+   },
+   "text": null,
+   "model": "gemini-3.1-flash-lite",
+   "usage": {
+    "input_tokens": 1747,
+    "output_tokens": 1182,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "seconds": 2.859
+  }
+ ]
+}

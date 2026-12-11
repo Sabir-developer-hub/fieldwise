@@ -35,3 +35,4 @@ class Completion:
     text: str
     model: str
     usage: Usage = field(default_factory=Usage)
+    seconds: float | None = None  # set by replayed calls; live calls are timed by the caller

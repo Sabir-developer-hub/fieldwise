@@ -1,0 +1,1210 @@
+{
+ "document": "invoice-008.pdf",
+ "data": {
+  "invoice_number": "TI/2026/370",
+  "invoice_date": "2026-10-08",
+  "due_date": "2026-11-07",
+  "vendor_name": "Kestrel Office Supply",
+  "vendor_address": "41 Larkspur Road, Leeds LS2 7HD, United Kingdom",
+  "customer_name": "Aurora Mobile Ltd",
+  "currency": "GBP",
+  "line_items": [
+   {
+    "description": "Desk lamp, LED, lot 1",
+    "quantity": 8.0,
+    "unit_price": 31.77,
+    "amount": 254.16
+   },
+   {
+    "description": "Toner cartridge, black, lot 2",
+    "quantity": 4.0,
+    "unit_price": 107.69,
+    "amount": 430.76
+   },
+   {
+    "description": "Desk lamp, LED, lot 3",
+    "quantity": 10.0,
+    "unit_price": 59.6,
+    "amount": 596.0
+   },
+   {
+    "description": "Ergonomic office chair, lot 4",
+    "quantity": 8.0,
+    "unit_price": 225.21,
+    "amount": 1801.68
+   },
+   {
+    "description": "Desk lamp, LED, lot 5",
+    "quantity": 5.0,
+    "unit_price": 41.64,
+    "amount": 208.2
+   },
+   {
+    "description": "A4 copy paper, 5-ream box, lot 6",
+    "quantity": 8.0,
+    "unit_price": 27.29,
+    "amount": 218.32
+   },
+   {
+    "description": "A4 copy paper, 5-ream box, lot 7",
+    "quantity": 2.0,
+    "unit_price": 29.45,
+    "amount": 58.9
+   },
+   {
+    "description": "Toner cartridge, black, lot 8",
+    "quantity": 9.0,
+    "unit_price": 100.27,
+    "amount": 902.43
+   },
+   {
+    "description": "A4 copy paper, 5-ream box, lot 9",
+    "quantity": 2.0,
+    "unit_price": 35.31,
+    "amount": 70.62
+   },
+   {
+    "description": "Toner cartridge, black, lot 10",
+    "quantity": 11.0,
+    "unit_price": 79.76,
+    "amount": 877.36
+   },
+   {
+    "description": "Whiteboard markers, pack of 12, lot 11",
+    "quantity": 7.0,
+    "unit_price": 13.08,
+    "amount": 91.56
+   }
+  ],
+  "subtotal": 5519.99,
+  "discount": 828.0,
+  "tax": 938.4,
+  "total": 5630.39
+ },
+ "fields": [
+  {
+   "path": "invoice_number",
+   "value": "TI/2026/370",
+   "page": 1,
+   "quote": "Invoice number   TI/2026/370",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "invoice_date",
+   "value": "2026-10-08",
+   "page": 1,
+   "quote": "Date of issue    8 October 2026",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "due_date",
+   "value": "2026-11-07",
+   "page": 1,
+   "quote": "Payment due      7 November 2026",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "vendor_name",
+   "value": "Kestrel Office Supply",
+   "page": 1,
+   "quote": "Kestrel Office Supply",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "vendor_address",
+   "value": "41 Larkspur Road, Leeds LS2 7HD, United Kingdom",
+   "page": 1,
+   "quote": "41 Larkspur Road, Leeds LS2 7HD, United Kingdom",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "customer_name",
+   "value": "Aurora Mobile Ltd",
+   "page": 1,
+   "quote": "Billed to        Aurora Mobile Ltd",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "currency",
+   "value": "GBP",
+   "page": 1,
+   "quote": "Currency         GBP",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].description",
+   "value": "Desk lamp, LED, lot 1",
+   "page": 1,
+   "quote": "Desk lamp, LED, lot 1 8 £31.77 £254.16",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].quantity",
+   "value": 8.0,
+   "page": 1,
+   "quote": "Desk lamp, LED, lot 1 8 £31.77 £254.16",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].unit_price",
+   "value": 31.77,
+   "page": 1,
+   "quote": "Desk lamp, LED, lot 1 8 £31.77 £254.16",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].amount",
+   "value": 254.16,
+   "page": 1,
+   "quote": "Desk lamp, LED, lot 1 8 £31.77 £254.16",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].description",
+   "value": "Toner cartridge, black, lot 2",
+   "page": 1,
+   "quote": "Toner cartridge, black, lot 2 4 £107.69 £430.76",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].quantity",
+   "value": 4.0,
+   "page": 1,
+   "quote": "Toner cartridge, black, lot 2 4 £107.69 £430.76",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].unit_price",
+   "value": 107.69,
+   "page": 1,
+   "quote": "Toner cartridge, black, lot 2 4 £107.69 £430.76",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].amount",
+   "value": 430.76,
+   "page": 1,
+   "quote": "Toner cartridge, black, lot 2 4 £107.69 £430.76",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[2].description",
+   "value": "Desk lamp, LED, lot 3",
+   "page": 1,
+   "quote": "Desk lamp, LED, lot 3 10 £59.60 £596.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[2].quantity",
+   "value": 10.0,
+   "page": 1,
+   "quote": "Desk lamp, LED, lot 3 10 £59.60 £596.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[2].unit_price",
+   "value": 59.6,
+   "page": 1,
+   "quote": "Desk lamp, LED, lot 3 10 £59.60 £596.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[2].amount",
+   "value": 596.0,
+   "page": 1,
+   "quote": "Desk lamp, LED, lot 3 10 £59.60 £596.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[3].description",
+   "value": "Ergonomic office chair, lot 4",
+   "page": 1,
+   "quote": "Ergonomic office chair, lot 4 8 £225.21 £1,801.68",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[3].quantity",
+   "value": 8.0,
+   "page": 1,
+   "quote": "Ergonomic office chair, lot 4 8 £225.21 £1,801.68",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[3].unit_price",
+   "value": 225.21,
+   "page": 1,
+   "quote": "Ergonomic office chair, lot 4 8 £225.21 £1,801.68",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[3].amount",
+   "value": 1801.68,
+   "page": 1,
+   "quote": "Ergonomic office chair, lot 4 8 £225.21 £1,801.68",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[4].description",
+   "value": "Desk lamp, LED, lot 5",
+   "page": 1,
+   "quote": "Desk lamp, LED, lot 5 5 £41.64 £208.20",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[4].quantity",
+   "value": 5.0,
+   "page": 1,
+   "quote": "Desk lamp, LED, lot 5 5 £41.64 £208.20",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[4].unit_price",
+   "value": 41.64,
+   "page": 1,
+   "quote": "Desk lamp, LED, lot 5 5 £41.64 £208.20",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[4].amount",
+   "value": 208.2,
+   "page": 1,
+   "quote": "Desk lamp, LED, lot 5 5 £41.64 £208.20",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[5].description",
+   "value": "A4 copy paper, 5-ream box, lot 6",
+   "page": 2,
+   "quote": "A4 copy paper, 5-ream box, lot 6 8 £27.29 £218.32",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[5].quantity",
+   "value": 8.0,
+   "page": 2,
+   "quote": "A4 copy paper, 5-ream box, lot 6 8 £27.29 £218.32",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[5].unit_price",
+   "value": 27.29,
+   "page": 2,
+   "quote": "A4 copy paper, 5-ream box, lot 6 8 £27.29 £218.32",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[5].amount",
+   "value": 218.32,
+   "page": 2,
+   "quote": "A4 copy paper, 5-ream box, lot 6 8 £27.29 £218.32",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[6].description",
+   "value": "A4 copy paper, 5-ream box, lot 7",
+   "page": 2,
+   "quote": "A4 copy paper, 5-ream box, lot 7 2 £29.45 £58.90",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[6].quantity",
+   "value": 2.0,
+   "page": 2,
+   "quote": "A4 copy paper, 5-ream box, lot 7 2 £29.45 £58.90",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[6].unit_price",
+   "value": 29.45,
+   "page": 2,
+   "quote": "A4 copy paper, 5-ream box, lot 7 2 £29.45 £58.90",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[6].amount",
+   "value": 58.9,
+   "page": 2,
+   "quote": "A4 copy paper, 5-ream box, lot 7 2 £29.45 £58.90",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[7].description",
+   "value": "Toner cartridge, black, lot 8",
+   "page": 2,
+   "quote": "Toner cartridge, black, lot 8 9 £100.27 £902.43",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[7].quantity",
+   "value": 9.0,
+   "page": 2,
+   "quote": "Toner cartridge, black, lot 8 9 £100.27 £902.43",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[7].unit_price",
+   "value": 100.27,
+   "page": 2,
+   "quote": "Toner cartridge, black, lot 8 9 £100.27 £902.43",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[7].amount",
+   "value": 902.43,
+   "page": 2,
+   "quote": "Toner cartridge, black, lot 8 9 £100.27 £902.43",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[8].description",
+   "value": "A4 copy paper, 5-ream box, lot 9",
+   "page": 2,
+   "quote": "A4 copy paper, 5-ream box, lot 9 2 £35.31 £70.62",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[8].quantity",
+   "value": 2.0,
+   "page": 2,
+   "quote": "A4 copy paper, 5-ream box, lot 9 2 £35.31 £70.62",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[8].unit_price",
+   "value": 35.31,
+   "page": 2,
+   "quote": "A4 copy paper, 5-ream box, lot 9 2 £35.31 £70.62",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[8].amount",
+   "value": 70.62,
+   "page": 2,
+   "quote": "A4 copy paper, 5-ream box, lot 9 2 £35.31 £70.62",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[9].description",
+   "value": "Toner cartridge, black, lot 10",
+   "page": 2,
+   "quote": "Toner cartridge, black, lot 10 11 £79.76 £877.36",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[9].quantity",
+   "value": 11.0,
+   "page": 2,
+   "quote": "Toner cartridge, black, lot 10 11 £79.76 £877.36",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[9].unit_price",
+   "value": 79.76,
+   "page": 2,
+   "quote": "Toner cartridge, black, lot 10 11 £79.76 £877.36",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[9].amount",
+   "value": 877.36,
+   "page": 2,
+   "quote": "Toner cartridge, black, lot 10 11 £79.76 £877.36",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[10].description",
+   "value": "Whiteboard markers, pack of 12, lot 11",
+   "page": 2,
+   "quote": "Whiteboard markers, pack of 12, lot 11 7 £13.08 £91.56",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[10].quantity",
+   "value": 7.0,
+   "page": 2,
+   "quote": "Whiteboard markers, pack of 12, lot 11 7 £13.08 £91.56",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[10].unit_price",
+   "value": 13.08,
+   "page": 2,
+   "quote": "Whiteboard markers, pack of 12, lot 11 7 £13.08 £91.56",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[10].amount",
+   "value": 91.56,
+   "page": 2,
+   "quote": "Whiteboard markers, pack of 12, lot 11 7 £13.08 £91.56",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "subtotal",
+   "value": 5519.99,
+   "page": 2,
+   "quote": "Subtotal: £5,519.99",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "discount",
+   "value": 828.0,
+   "page": 2,
+   "quote": "Discount (15%): -£828.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "tax",
+   "value": 938.4,
+   "page": 2,
+   "quote": "Tax (20%): £938.40",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "total",
+   "value": 5630.39,
+   "page": 2,
+   "quote": "Total payable: £5,630.39",
+   "status": "ok",
+   "detail": ""
+  }
+ ],
+ "problems": [],
+ "rules": {
+  "checked": 14,
+  "violations": [
+   {
+    "rule": "line items add up to the subtotal",
+    "message": "line items add up to the subtotal: the parts add up to 5,509.99 but subtotal is 5,519.99",
+    "paths": [
+     "line_items[0].amount",
+     "line_items[1].amount",
+     "line_items[2].amount",
+     "line_items[3].amount",
+     "line_items[4].amount",
+     "line_items[5].amount",
+     "line_items[6].amount",
+     "line_items[7].amount",
+     "line_items[8].amount",
+     "line_items[9].amount",
+     "line_items[10].amount",
+     "subtotal"
+    ],
+    "as_printed": true
+   }
+  ]
+ },
+ "repair": {
+  "rounds": 1,
+  "accepted": false,
+  "first_data": null,
+  "issues_before": 1,
+  "issues_after": 1
+ },
+ "stats": {
+  "model": "gemini-3.1-flash-lite",
+  "calls": 2,
+  "input_tokens": 5432,
+  "output_tokens": 6800,
+  "cost_usd": 0.011558,
+  "seconds": 17.06,
+  "pages": 2,
+  "fields_filled": 55,
+  "fields_grounded": 55,
+  "needs_review": 12
+ },
+ "review": [
+  "line_items[0].amount",
+  "line_items[1].amount",
+  "line_items[2].amount",
+  "line_items[3].amount",
+  "line_items[4].amount",
+  "line_items[5].amount",
+  "line_items[6].amount",
+  "line_items[7].amount",
+  "line_items[8].amount",
+  "line_items[9].amount",
+  "line_items[10].amount",
+  "subtotal"
+ ],
+ "recording": [
+  {
+   "data": {
+    "invoice_number": {
+     "value": "TI/2026/370",
+     "page": 1,
+     "quote": "Invoice number   TI/2026/370"
+    },
+    "invoice_date": {
+     "value": "2026-10-08",
+     "page": 1,
+     "quote": "Date of issue    8 October 2026"
+    },
+    "due_date": {
+     "value": "2026-11-07",
+     "page": 1,
+     "quote": "Payment due      7 November 2026"
+    },
+    "vendor_name": {
+     "value": "Kestrel Office Supply",
+     "page": 1,
+     "quote": "Kestrel Office Supply"
+    },
+    "vendor_address": {
+     "value": "41 Larkspur Road, Leeds LS2 7HD, United Kingdom",
+     "page": 1,
+     "quote": "41 Larkspur Road, Leeds LS2 7HD, United Kingdom"
+    },
+    "customer_name": {
+     "value": "Aurora Mobile Ltd",
+     "page": 1,
+     "quote": "Billed to        Aurora Mobile Ltd"
+    },
+    "currency": {
+     "value": "GBP",
+     "page": 1,
+     "quote": "Currency         GBP"
+    },
+    "line_items": [
+     {
+      "description": {
+       "value": "Desk lamp, LED, lot 1",
+       "page": 1,
+       "quote": "Desk lamp, LED, lot 1 8 £31.77 £254.16"
+      },
+      "quantity": {
+       "value": 8,
+       "page": 1,
+       "quote": "Desk lamp, LED, lot 1 8 £31.77 £254.16"
+      },
+      "unit_price": {
+       "value": 31.77,
+       "page": 1,
+       "quote": "Desk lamp, LED, lot 1 8 £31.77 £254.16"
+      },
+      "amount": {
+       "value": 254.16,
+       "page": 1,
+       "quote": "Desk lamp, LED, lot 1 8 £31.77 £254.16"
+      }
+     },
+     {
+      "description": {
+       "value": "Toner cartridge, black, lot 2",
+       "page": 1,
+       "quote": "Toner cartridge, black, lot 2 4 £107.69 £430.76"
+      },
+      "quantity": {
+       "value": 4,
+       "page": 1,
+       "quote": "Toner cartridge, black, lot 2 4 £107.69 £430.76"
+      },
+      "unit_price": {
+       "value": 107.69,
+       "page": 1,
+       "quote": "Toner cartridge, black, lot 2 4 £107.69 £430.76"
+      },
+      "amount": {
+       "value": 430.76,
+       "page": 1,
+       "quote": "Toner cartridge, black, lot 2 4 £107.69 £430.76"
+      }
+     },
+     {
+      "description": {
+       "value": "Desk lamp, LED, lot 3",
+       "page": 1,
+       "quote": "Desk lamp, LED, lot 3 10 £59.60 £596.00"
+      },
+      "quantity": {
+       "value": 10,
+       "page": 1,
+       "quote": "Desk lamp, LED, lot 3 10 £59.60 £596.00"
+      },
+      "unit_price": {
+       "value": 59.6,
+       "page": 1,
+       "quote": "Desk lamp, LED, lot 3 10 £59.60 £596.00"
+      },
+      "amount": {
+       "value": 596,
+       "page": 1,
+       "quote": "Desk lamp, LED, lot 3 10 £59.60 £596.00"
+      }
+     },
+     {
+      "description": {
+       "value": "Ergonomic office chair, lot 4",
+       "page": 1,
+       "quote": "Ergonomic office chair, lot 4 8 £225.21 £1,801.68"
+      },
+      "quantity": {
+       "value": 8,
+       "page": 1,
+       "quote": "Ergonomic office chair, lot 4 8 £225.21 £1,801.68"
+      },
+      "unit_price": {
+       "value": 225.21,
+       "page": 1,
+       "quote": "Ergonomic office chair, lot 4 8 £225.21 £1,801.68"
+      },
+      "amount": {
+       "value": 1801.68,
+       "page": 1,
+       "quote": "Ergonomic office chair, lot 4 8 £225.21 £1,801.68"
+      }
+     },
+     {
+      "description": {
+       "value": "Desk lamp, LED, lot 5",
+       "page": 1,
+       "quote": "Desk lamp, LED, lot 5 5 £41.64 £208.20"
+      },
+      "quantity": {
+       "value": 5,
+       "page": 1,
+       "quote": "Desk lamp, LED, lot 5 5 £41.64 £208.20"
+      },
+      "unit_price": {
+       "value": 41.64,
+       "page": 1,
+       "quote": "Desk lamp, LED, lot 5 5 £41.64 £208.20"
+      },
+      "amount": {
+       "value": 208.2,
+       "page": 1,
+       "quote": "Desk lamp, LED, lot 5 5 £41.64 £208.20"
+      }
+     },
+     {
+      "description": {
+       "value": "A4 copy paper, 5-ream box, lot 6",
+       "page": 2,
+       "quote": "A4 copy paper, 5-ream box, lot 6 8 £27.29 £218.32"
+      },
+      "quantity": {
+       "value": 8,
+       "page": 2,
+       "quote": "A4 copy paper, 5-ream box, lot 6 8 £27.29 £218.32"
+      },
+      "unit_price": {
+       "value": 27.29,
+       "page": 2,
+       "quote": "A4 copy paper, 5-ream box, lot 6 8 £27.29 £218.32"
+      },
+      "amount": {
+       "value": 218.32,
+       "page": 2,
+       "quote": "A4 copy paper, 5-ream box, lot 6 8 £27.29 £218.32"
+      }
+     },
+     {
+      "description": {
+       "value": "A4 copy paper, 5-ream box, lot 7",
+       "page": 2,
+       "quote": "A4 copy paper, 5-ream box, lot 7 2 £29.45 £58.90"
+      },
+      "quantity": {
+       "value": 2,
+       "page": 2,
+       "quote": "A4 copy paper, 5-ream box, lot 7 2 £29.45 £58.90"
+      },
+      "unit_price": {
+       "value": 29.45,
+       "page": 2,
+       "quote": "A4 copy paper, 5-ream box, lot 7 2 £29.45 £58.90"
+      },
+      "amount": {
+       "value": 58.9,
+       "page": 2,
+       "quote": "A4 copy paper, 5-ream box, lot 7 2 £29.45 £58.90"
+      }
+     },
+     {
+      "description": {
+       "value": "Toner cartridge, black, lot 8",
+       "page": 2,
+       "quote": "Toner cartridge, black, lot 8 9 £100.27 £902.43"
+      },
+      "quantity": {
+       "value": 9,
+       "page": 2,
+       "quote": "Toner cartridge, black, lot 8 9 £100.27 £902.43"
+      },
+      "unit_price": {
+       "value": 100.27,
+       "page": 2,
+       "quote": "Toner cartridge, black, lot 8 9 £100.27 £902.43"
+      },
+      "amount": {
+       "value": 902.43,
+       "page": 2,
+       "quote": "Toner cartridge, black, lot 8 9 £100.27 £902.43"
+      }
+     },
+     {
+      "description": {
+       "value": "A4 copy paper, 5-ream box, lot 9",
+       "page": 2,
+       "quote": "A4 copy paper, 5-ream box, lot 9 2 £35.31 £70.62"
+      },
+      "quantity": {
+       "value": 2,
+       "page": 2,
+       "quote": "A4 copy paper, 5-ream box, lot 9 2 £35.31 £70.62"
+      },
+      "unit_price": {
+       "value": 35.31,
+       "page": 2,
+       "quote": "A4 copy paper, 5-ream box, lot 9 2 £35.31 £70.62"
+      },
+      "amount": {
+       "value": 70.62,
+       "page": 2,
+       "quote": "A4 copy paper, 5-ream box, lot 9 2 £35.31 £70.62"
+      }
+     },
+     {
+      "description": {
+       "value": "Toner cartridge, black, lot 10",
+       "page": 2,
+       "quote": "Toner cartridge, black, lot 10 11 £79.76 £877.36"
+      },
+      "quantity": {
+       "value": 11,
+       "page": 2,
+       "quote": "Toner cartridge, black, lot 10 11 £79.76 £877.36"
+      },
+      "unit_price": {
+       "value": 79.76,
+       "page": 2,
+       "quote": "Toner cartridge, black, lot 10 11 £79.76 £877.36"
+      },
+      "amount": {
+       "value": 877.36,
+       "page": 2,
+       "quote": "Toner cartridge, black, lot 10 11 £79.76 £877.36"
+      }
+     },
+     {
+      "description": {
+       "value": "Whiteboard markers, pack of 12, lot 11",
+       "page": 2,
+       "quote": "Whiteboard markers, pack of 12, lot 11 7 £13.08 £91.56"
+      },
+      "quantity": {
+       "value": 7,
+       "page": 2,
+       "quote": "Whiteboard markers, pack of 12, lot 11 7 £13.08 £91.56"
+      },
+      "unit_price": {
+       "value": 13.08,
+       "page": 2,
+       "quote": "Whiteboard markers, pack of 12, lot 11 7 £13.08 £91.56"
+      },
+      "amount": {
+       "value": 91.56,
+       "page": 2,
+       "quote": "Whiteboard markers, pack of 12, lot 11 7 £13.08 £91.56"
+      }
+     }
+    ],
+    "subtotal": {
+     "value": 5519.99,
+     "page": 2,
+     "quote": "Subtotal: £5,519.99"
+    },
+    "discount": {
+     "value": 828,
+     "page": 2,
+     "quote": "Discount (15%): -£828.00"
+    },
+    "tax": {
+     "value": 938.4,
+     "page": 2,
+     "quote": "Tax (20%): £938.40"
+    },
+    "total": {
+     "value": 5630.39,
+     "page": 2,
+     "quote": "Total payable: £5,630.39"
+    }
+   },
+   "text": null,
+   "model": "gemini-3.1-flash-lite",
+   "usage": {
+    "input_tokens": 689,
+    "output_tokens": 3400,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "seconds": 7.547
+  },
+  {
+   "data": {
+    "invoice_number": {
+     "value": "TI/2026/370",
+     "page": 1,
+     "quote": "Invoice number   TI/2026/370"
+    },
+    "invoice_date": {
+     "value": "2026-10-08",
+     "page": 1,
+     "quote": "Date of issue    8 October 2026"
+    },
+    "due_date": {
+     "value": "2026-11-07",
+     "page": 1,
+     "quote": "Payment due      7 November 2026"
+    },
+    "vendor_name": {
+     "value": "Kestrel Office Supply",
+     "page": 1,
+     "quote": "Kestrel Office Supply"
+    },
+    "vendor_address": {
+     "value": "41 Larkspur Road, Leeds LS2 7HD, United Kingdom",
+     "page": 1,
+     "quote": "41 Larkspur Road, Leeds LS2 7HD, United Kingdom"
+    },
+    "customer_name": {
+     "value": "Aurora Mobile Ltd",
+     "page": 1,
+     "quote": "Billed to        Aurora Mobile Ltd"
+    },
+    "currency": {
+     "value": "GBP",
+     "page": 1,
+     "quote": "Currency         GBP"
+    },
+    "line_items": [
+     {
+      "description": {
+       "value": "Desk lamp, LED, lot 1",
+       "page": 1,
+       "quote": "Desk lamp, LED, lot 1 8 £31.77 £254.16"
+      },
+      "quantity": {
+       "value": 8,
+       "page": 1,
+       "quote": "Desk lamp, LED, lot 1 8 £31.77 £254.16"
+      },
+      "unit_price": {
+       "value": 31.77,
+       "page": 1,
+       "quote": "Desk lamp, LED, lot 1 8 £31.77 £254.16"
+      },
+      "amount": {
+       "value": 254.16,
+       "page": 1,
+       "quote": "Desk lamp, LED, lot 1 8 £31.77 £254.16"
+      }
+     },
+     {
+      "description": {
+       "value": "Toner cartridge, black, lot 2",
+       "page": 1,
+       "quote": "Toner cartridge, black, lot 2 4 £107.69 £430.76"
+      },
+      "quantity": {
+       "value": 4,
+       "page": 1,
+       "quote": "Toner cartridge, black, lot 2 4 £107.69 £430.76"
+      },
+      "unit_price": {
+       "value": 107.69,
+       "page": 1,
+       "quote": "Toner cartridge, black, lot 2 4 £107.69 £430.76"
+      },
+      "amount": {
+       "value": 430.76,
+       "page": 1,
+       "quote": "Toner cartridge, black, lot 2 4 £107.69 £430.76"
+      }
+     },
+     {
+      "description": {
+       "value": "Desk lamp, LED, lot 3",
+       "page": 1,
+       "quote": "Desk lamp, LED, lot 3 10 £59.60 £596.00"
+      },
+      "quantity": {
+       "value": 10,
+       "page": 1,
+       "quote": "Desk lamp, LED, lot 3 10 £59.60 £596.00"
+      },
+      "unit_price": {
+       "value": 59.6,
+       "page": 1,
+       "quote": "Desk lamp, LED, lot 3 10 £59.60 £596.00"
+      },
+      "amount": {
+       "value": 596,
+       "page": 1,
+       "quote": "Desk lamp, LED, lot 3 10 £59.60 £596.00"
+      }
+     },
+     {
+      "description": {
+       "value": "Ergonomic office chair, lot 4",
+       "page": 1,
+       "quote": "Ergonomic office chair, lot 4 8 £225.21 £1,801.68"
+      },
+      "quantity": {
+       "value": 8,
+       "page": 1,
+       "quote": "Ergonomic office chair, lot 4 8 £225.21 £1,801.68"
+      },
+      "unit_price": {
+       "value": 225.21,
+       "page": 1,
+       "quote": "Ergonomic office chair, lot 4 8 £225.21 £1,801.68"
+      },
+      "amount": {
+       "value": 1801.68,
+       "page": 1,
+       "quote": "Ergonomic office chair, lot 4 8 £225.21 £1,801.68"
+      }
+     },
+     {
+      "description": {
+       "value": "Desk lamp, LED, lot 5",
+       "page": 1,
+       "quote": "Desk lamp, LED, lot 5 5 £41.64 £208.20"
+      },
+      "quantity": {
+       "value": 5,
+       "page": 1,
+       "quote": "Desk lamp, LED, lot 5 5 £41.64 £208.20"
+      },
+      "unit_price": {
+       "value": 41.64,
+       "page": 1,
+       "quote": "Desk lamp, LED, lot 5 5 £41.64 £208.20"
+      },
+      "amount": {
+       "value": 208.2,
+       "page": 1,
+       "quote": "Desk lamp, LED, lot 5 5 £41.64 £208.20"
+      }
+     },
+     {
+      "description": {
+       "value": "A4 copy paper, 5-ream box, lot 6",
+       "page": 2,
+       "quote": "A4 copy paper, 5-ream box, lot 6 8 £27.29 £218.32"
+      },
+      "quantity": {
+       "value": 8,
+       "page": 2,
+       "quote": "A4 copy paper, 5-ream box, lot 6 8 £27.29 £218.32"
+      },
+      "unit_price": {
+       "value": 27.29,
+       "page": 2,
+       "quote": "A4 copy paper, 5-ream box, lot 6 8 £27.29 £218.32"
+      },
+      "amount": {
+       "value": 218.32,
+       "page": 2,
+       "quote": "A4 copy paper, 5-ream box, lot 6 8 £27.29 £218.32"
+      }
+     },
+     {
+      "description": {
+       "value": "A4 copy paper, 5-ream box, lot 7",
+       "page": 2,
+       "quote": "A4 copy paper, 5-ream box, lot 7 2 £29.45 £58.90"
+      },
+      "quantity": {
+       "value": 2,
+       "page": 2,
+       "quote": "A4 copy paper, 5-ream box, lot 7 2 £29.45 £58.90"
+      },
+      "unit_price": {
+       "value": 29.45,
+       "page": 2,
+       "quote": "A4 copy paper, 5-ream box, lot 7 2 £29.45 £58.90"
+      },
+      "amount": {
+       "value": 58.9,
+       "page": 2,
+       "quote": "A4 copy paper, 5-ream box, lot 7 2 £29.45 £58.90"
+      }
+     },
+     {
+      "description": {
+       "value": "Toner cartridge, black, lot 8",
+       "page": 2,
+       "quote": "Toner cartridge, black, lot 8 9 £100.27 £902.43"
+      },
+      "quantity": {
+       "value": 9,
+       "page": 2,
+       "quote": "Toner cartridge, black, lot 8 9 £100.27 £902.43"
+      },
+      "unit_price": {
+       "value": 100.27,
+       "page": 2,
+       "quote": "Toner cartridge, black, lot 8 9 £100.27 £902.43"
+      },
+      "amount": {
+       "value": 902.43,
+       "page": 2,
+       "quote": "Toner cartridge, black, lot 8 9 £100.27 £902.43"
+      }
+     },
+     {
+      "description": {
+       "value": "A4 copy paper, 5-ream box, lot 9",
+       "page": 2,
+       "quote": "A4 copy paper, 5-ream box, lot 9 2 £35.31 £70.62"
+      },
+      "quantity": {
+       "value": 2,
+       "page": 2,
+       "quote": "A4 copy paper, 5-ream box, lot 9 2 £35.31 £70.62"
+      },
+      "unit_price": {
+       "value": 35.31,
+       "page": 2,
+       "quote": "A4 copy paper, 5-ream box, lot 9 2 £35.31 £70.62"
+      },
+      "amount": {
+       "value": 70.62,
+       "page": 2,
+       "quote": "A4 copy paper, 5-ream box, lot 9 2 £35.31 £70.62"
+      }
+     },
+     {
+      "description": {
+       "value": "Toner cartridge, black, lot 10",
+       "page": 2,
+       "quote": "Toner cartridge, black, lot 10 11 £79.76 £877.36"
+      },
+      "quantity": {
+       "value": 11,
+       "page": 2,
+       "quote": "Toner cartridge, black, lot 10 11 £79.76 £877.36"
+      },
+      "unit_price": {
+       "value": 79.76,
+       "page": 2,
+       "quote": "Toner cartridge, black, lot 10 11 £79.76 £877.36"
+      },
+      "amount": {
+       "value": 877.36,
+       "page": 2,
+       "quote": "Toner cartridge, black, lot 10 11 £79.76 £877.36"
+      }
+     },
+     {
+      "description": {
+       "value": "Whiteboard markers, pack of 12, lot 11",
+       "page": 2,
+       "quote": "Whiteboard markers, pack of 12, lot 11 7 £13.08 £91.56"
+      },
+      "quantity": {
+       "value": 7,
+       "page": 2,
+       "quote": "Whiteboard markers, pack of 12, lot 11 7 £13.08 £91.56"
+      },
+      "unit_price": {
+       "value": 13.08,
+       "page": 2,
+       "quote": "Whiteboard markers, pack of 12, lot 11 7 £13.08 £91.56"
+      },
+      "amount": {
+       "value": 91.56,
+       "page": 2,
+       "quote": "Whiteboard markers, pack of 12, lot 11 7 £13.08 £91.56"
+      }
+     }
+    ],
+    "subtotal": {
+     "value": 5519.99,
+     "page": 2,
+     "quote": "Subtotal: £5,519.99"
+    },
+    "discount": {
+     "value": 828,
+     "page": 2,
+     "quote": "Discount (15%): -£828.00"
+    },
+    "tax": {
+     "value": 938.4,
+     "page": 2,
+     "quote": "Tax (20%): £938.40"
+    },
+    "total": {
+     "value": 5630.39,
+     "page": 2,
+     "quote": "Total payable: £5,630.39"
+    }
+   },
+   "text": null,
+   "model": "gemini-3.1-flash-lite",
+   "usage": {
+    "input_tokens": 4743,
+    "output_tokens": 3400,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "seconds": 9.515
+  }
+ ]
+}

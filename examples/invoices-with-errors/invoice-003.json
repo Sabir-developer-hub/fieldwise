@@ -18,5 +18,8 @@
   "discount": null,
   "tax": 751.76,
   "total": 4510.56,
-  "_printed_error": "subtotal_sum"
+  "_printed_error": "subtotal_sum",
+  "_expected_violations": [
+    "line items add up to the subtotal"
+  ]
 }

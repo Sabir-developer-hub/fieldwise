@@ -1,0 +1,1110 @@
+{
+ "document": "invoice-004.pdf",
+ "data": {
+  "invoice_number": "TI/2026/408",
+  "invoice_date": "2026-09-05",
+  "due_date": "2026-10-05",
+  "vendor_name": "Saffron Print House",
+  "vendor_address": "Plot 14, I-9/2, Islamabad 44000, Pakistan",
+  "customer_name": "Ravenwood Analytics",
+  "currency": "PKR",
+  "line_items": [
+   {
+    "description": "Brochure, tri-fold, 1000 pcs, lot 1",
+    "quantity": 6.0,
+    "unit_price": 30900.0,
+    "amount": 185400.0
+   },
+   {
+    "description": "Banner, vinyl, lot 2",
+    "quantity": 6.0,
+    "unit_price": 11950.0,
+    "amount": 71710.0
+   },
+   {
+    "description": "Brochure, tri-fold, 1000 pcs, lot 3",
+    "quantity": 10.0,
+    "unit_price": 20700.0,
+    "amount": 207000.0
+   },
+   {
+    "description": "Banner, vinyl, lot 4",
+    "quantity": 11.0,
+    "unit_price": 12350.0,
+    "amount": 135850.0
+   },
+   {
+    "description": "Banner, vinyl, lot 5",
+    "quantity": 9.0,
+    "unit_price": 12450.0,
+    "amount": 112050.0
+   },
+   {
+    "description": "A1 poster print, lot 6",
+    "quantity": 10.0,
+    "unit_price": 2050.0,
+    "amount": 20500.0
+   },
+   {
+    "description": "A1 poster print, lot 7",
+    "quantity": 9.0,
+    "unit_price": 1400.0,
+    "amount": 12600.0
+   },
+   {
+    "description": "A1 poster print, lot 8",
+    "quantity": 4.0,
+    "unit_price": 1250.0,
+    "amount": 5000.0
+   },
+   {
+    "description": "Brochure, tri-fold, 1000 pcs, lot 9",
+    "quantity": 3.0,
+    "unit_price": 41050.0,
+    "amount": 123150.0
+   },
+   {
+    "description": "Design proof revision, lot 10",
+    "quantity": 3.0,
+    "unit_price": 2850.0,
+    "amount": 8550.0
+   }
+  ],
+  "subtotal": 881810.0,
+  "discount": 44090.5,
+  "tax": 142412.32,
+  "total": 980131.82
+ },
+ "fields": [
+  {
+   "path": "invoice_number",
+   "value": "TI/2026/408",
+   "page": 1,
+   "quote": "Invoice number   TI/2026/408",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "invoice_date",
+   "value": "2026-09-05",
+   "page": 1,
+   "quote": "Date of issue    5 September 2026",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "due_date",
+   "value": "2026-10-05",
+   "page": 1,
+   "quote": "Payment due      5 October 2026",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "vendor_name",
+   "value": "Saffron Print House",
+   "page": 1,
+   "quote": "Saffron Print House",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "vendor_address",
+   "value": "Plot 14, I-9/2, Islamabad 44000, Pakistan",
+   "page": 1,
+   "quote": "Plot 14, I-9/2, Islamabad 44000, Pakistan",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "customer_name",
+   "value": "Ravenwood Analytics",
+   "page": 1,
+   "quote": "Billed to        Ravenwood Analytics",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "currency",
+   "value": "PKR",
+   "page": 1,
+   "quote": "Currency         PKR",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].description",
+   "value": "Brochure, tri-fold, 1000 pcs, lot 1",
+   "page": 1,
+   "quote": "Brochure, tri-fold, 1000 pcs, lot 1 6 Rs. 30,900.00 Rs. 185,400.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].quantity",
+   "value": 6.0,
+   "page": 1,
+   "quote": "Brochure, tri-fold, 1000 pcs, lot 1 6 Rs. 30,900.00 Rs. 185,400.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].unit_price",
+   "value": 30900.0,
+   "page": 1,
+   "quote": "Brochure, tri-fold, 1000 pcs, lot 1 6 Rs. 30,900.00 Rs. 185,400.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].amount",
+   "value": 185400.0,
+   "page": 1,
+   "quote": "Brochure, tri-fold, 1000 pcs, lot 1 6 Rs. 30,900.00 Rs. 185,400.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].description",
+   "value": "Banner, vinyl, lot 2",
+   "page": 1,
+   "quote": "Banner, vinyl, lot 2 6 Rs. 11,950.00 Rs. 71,710.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].quantity",
+   "value": 6.0,
+   "page": 1,
+   "quote": "Banner, vinyl, lot 2 6 Rs. 11,950.00 Rs. 71,710.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].unit_price",
+   "value": 11950.0,
+   "page": 1,
+   "quote": "Banner, vinyl, lot 2 6 Rs. 11,950.00 Rs. 71,710.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].amount",
+   "value": 71710.0,
+   "page": 1,
+   "quote": "Banner, vinyl, lot 2 6 Rs. 11,950.00 Rs. 71,710.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[2].description",
+   "value": "Brochure, tri-fold, 1000 pcs, lot 3",
+   "page": 1,
+   "quote": "Brochure, tri-fold, 1000 pcs, lot 3 10 Rs. 20,700.00 Rs. 207,000.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[2].quantity",
+   "value": 10.0,
+   "page": 1,
+   "quote": "Brochure, tri-fold, 1000 pcs, lot 3 10 Rs. 20,700.00 Rs. 207,000.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[2].unit_price",
+   "value": 20700.0,
+   "page": 1,
+   "quote": "Brochure, tri-fold, 1000 pcs, lot 3 10 Rs. 20,700.00 Rs. 207,000.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[2].amount",
+   "value": 207000.0,
+   "page": 1,
+   "quote": "Brochure, tri-fold, 1000 pcs, lot 3 10 Rs. 20,700.00 Rs. 207,000.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[3].description",
+   "value": "Banner, vinyl, lot 4",
+   "page": 1,
+   "quote": "Banner, vinyl, lot 4 11 Rs. 12,350.00 Rs. 135,850.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[3].quantity",
+   "value": 11.0,
+   "page": 1,
+   "quote": "Banner, vinyl, lot 4 11 Rs. 12,350.00 Rs. 135,850.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[3].unit_price",
+   "value": 12350.0,
+   "page": 1,
+   "quote": "Banner, vinyl, lot 4 11 Rs. 12,350.00 Rs. 135,850.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[3].amount",
+   "value": 135850.0,
+   "page": 1,
+   "quote": "Banner, vinyl, lot 4 11 Rs. 12,350.00 Rs. 135,850.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[4].description",
+   "value": "Banner, vinyl, lot 5",
+   "page": 1,
+   "quote": "Banner, vinyl, lot 5 9 Rs. 12,450.00 Rs. 112,050.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[4].quantity",
+   "value": 9.0,
+   "page": 1,
+   "quote": "Banner, vinyl, lot 5 9 Rs. 12,450.00 Rs. 112,050.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[4].unit_price",
+   "value": 12450.0,
+   "page": 1,
+   "quote": "Banner, vinyl, lot 5 9 Rs. 12,450.00 Rs. 112,050.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[4].amount",
+   "value": 112050.0,
+   "page": 1,
+   "quote": "Banner, vinyl, lot 5 9 Rs. 12,450.00 Rs. 112,050.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[5].description",
+   "value": "A1 poster print, lot 6",
+   "page": 2,
+   "quote": "A1 poster print, lot 6 10 Rs. 2,050.00 Rs. 20,500.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[5].quantity",
+   "value": 10.0,
+   "page": 2,
+   "quote": "A1 poster print, lot 6 10 Rs. 2,050.00 Rs. 20,500.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[5].unit_price",
+   "value": 2050.0,
+   "page": 2,
+   "quote": "A1 poster print, lot 6 10 Rs. 2,050.00 Rs. 20,500.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[5].amount",
+   "value": 20500.0,
+   "page": 2,
+   "quote": "A1 poster print, lot 6 10 Rs. 2,050.00 Rs. 20,500.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[6].description",
+   "value": "A1 poster print, lot 7",
+   "page": 2,
+   "quote": "A1 poster print, lot 7 9 Rs. 1,400.00 Rs. 12,600.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[6].quantity",
+   "value": 9.0,
+   "page": 2,
+   "quote": "A1 poster print, lot 7 9 Rs. 1,400.00 Rs. 12,600.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[6].unit_price",
+   "value": 1400.0,
+   "page": 2,
+   "quote": "A1 poster print, lot 7 9 Rs. 1,400.00 Rs. 12,600.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[6].amount",
+   "value": 12600.0,
+   "page": 2,
+   "quote": "A1 poster print, lot 7 9 Rs. 1,400.00 Rs. 12,600.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[7].description",
+   "value": "A1 poster print, lot 8",
+   "page": 2,
+   "quote": "A1 poster print, lot 8 4 Rs. 1,250.00 Rs. 5,000.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[7].quantity",
+   "value": 4.0,
+   "page": 2,
+   "quote": "A1 poster print, lot 8 4 Rs. 1,250.00 Rs. 5,000.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[7].unit_price",
+   "value": 1250.0,
+   "page": 2,
+   "quote": "A1 poster print, lot 8 4 Rs. 1,250.00 Rs. 5,000.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[7].amount",
+   "value": 5000.0,
+   "page": 2,
+   "quote": "A1 poster print, lot 8 4 Rs. 1,250.00 Rs. 5,000.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[8].description",
+   "value": "Brochure, tri-fold, 1000 pcs, lot 9",
+   "page": 2,
+   "quote": "Brochure, tri-fold, 1000 pcs, lot 9 3 Rs. 41,050.00 Rs. 123,150.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[8].quantity",
+   "value": 3.0,
+   "page": 2,
+   "quote": "Brochure, tri-fold, 1000 pcs, lot 9 3 Rs. 41,050.00 Rs. 123,150.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[8].unit_price",
+   "value": 41050.0,
+   "page": 2,
+   "quote": "Brochure, tri-fold, 1000 pcs, lot 9 3 Rs. 41,050.00 Rs. 123,150.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[8].amount",
+   "value": 123150.0,
+   "page": 2,
+   "quote": "Brochure, tri-fold, 1000 pcs, lot 9 3 Rs. 41,050.00 Rs. 123,150.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[9].description",
+   "value": "Design proof revision, lot 10",
+   "page": 2,
+   "quote": "Design proof revision, lot 10 3 Rs. 2,850.00 Rs. 8,550.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[9].quantity",
+   "value": 3.0,
+   "page": 2,
+   "quote": "Design proof revision, lot 10 3 Rs. 2,850.00 Rs. 8,550.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[9].unit_price",
+   "value": 2850.0,
+   "page": 2,
+   "quote": "Design proof revision, lot 10 3 Rs. 2,850.00 Rs. 8,550.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[9].amount",
+   "value": 8550.0,
+   "page": 2,
+   "quote": "Design proof revision, lot 10 3 Rs. 2,850.00 Rs. 8,550.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "subtotal",
+   "value": 881810.0,
+   "page": 2,
+   "quote": "Subtotal: Rs. 881,810.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "discount",
+   "value": 44090.5,
+   "page": 2,
+   "quote": "Discount (5%): -Rs. 44,090.50",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "tax",
+   "value": 142412.32,
+   "page": 2,
+   "quote": "Tax (17%): Rs. 142,412.32",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "total",
+   "value": 980131.82,
+   "page": 2,
+   "quote": "Total payable: Rs. 980,131.82",
+   "status": "ok",
+   "detail": ""
+  }
+ ],
+ "problems": [],
+ "rules": {
+  "checked": 13,
+  "violations": [
+   {
+    "rule": "quantity x unit price = amount",
+    "message": "line_items[1]: 6.00 x 11,950.00 = 71,700.00, but amount is 71,710.00",
+    "paths": [
+     "line_items[1].quantity",
+     "line_items[1].unit_price",
+     "line_items[1].amount"
+    ],
+    "as_printed": true
+   }
+  ]
+ },
+ "repair": {
+  "rounds": 1,
+  "accepted": false,
+  "first_data": null,
+  "issues_before": 1,
+  "issues_after": 1
+ },
+ "stats": {
+  "model": "gemini-3.1-flash-lite",
+  "calls": 2,
+  "input_tokens": 5342,
+  "output_tokens": 7222,
+  "cost_usd": 0.0121685,
+  "seconds": 15.66,
+  "pages": 2,
+  "fields_filled": 51,
+  "fields_grounded": 51,
+  "needs_review": 3
+ },
+ "review": [
+  "line_items[1].quantity",
+  "line_items[1].unit_price",
+  "line_items[1].amount"
+ ],
+ "recording": [
+  {
+   "data": {
+    "invoice_number": {
+     "value": "TI/2026/408",
+     "page": 1,
+     "quote": "Invoice number   TI/2026/408"
+    },
+    "invoice_date": {
+     "value": "2026-09-05",
+     "page": 1,
+     "quote": "Date of issue    5 September 2026"
+    },
+    "due_date": {
+     "value": "2026-10-05",
+     "page": 1,
+     "quote": "Payment due      5 October 2026"
+    },
+    "vendor_name": {
+     "value": "Saffron Print House",
+     "page": 1,
+     "quote": "Saffron Print House"
+    },
+    "vendor_address": {
+     "value": "Plot 14, I-9/2, Islamabad 44000, Pakistan",
+     "page": 1,
+     "quote": "Plot 14, I-9/2, Islamabad 44000, Pakistan"
+    },
+    "customer_name": {
+     "value": "Ravenwood Analytics",
+     "page": 1,
+     "quote": "Billed to        Ravenwood Analytics"
+    },
+    "currency": {
+     "value": "PKR",
+     "page": 1,
+     "quote": "Currency         PKR"
+    },
+    "line_items": [
+     {
+      "description": {
+       "value": "Brochure, tri-fold, 1000 pcs, lot 1",
+       "page": 1,
+       "quote": "Brochure, tri-fold, 1000 pcs, lot 1 6 Rs. 30,900.00 Rs. 185,400.00"
+      },
+      "quantity": {
+       "value": 6,
+       "page": 1,
+       "quote": "Brochure, tri-fold, 1000 pcs, lot 1 6 Rs. 30,900.00 Rs. 185,400.00"
+      },
+      "unit_price": {
+       "value": 30900,
+       "page": 1,
+       "quote": "Brochure, tri-fold, 1000 pcs, lot 1 6 Rs. 30,900.00 Rs. 185,400.00"
+      },
+      "amount": {
+       "value": 185400,
+       "page": 1,
+       "quote": "Brochure, tri-fold, 1000 pcs, lot 1 6 Rs. 30,900.00 Rs. 185,400.00"
+      }
+     },
+     {
+      "description": {
+       "value": "Banner, vinyl, lot 2",
+       "page": 1,
+       "quote": "Banner, vinyl, lot 2 6 Rs. 11,950.00 Rs. 71,710.00"
+      },
+      "quantity": {
+       "value": 6,
+       "page": 1,
+       "quote": "Banner, vinyl, lot 2 6 Rs. 11,950.00 Rs. 71,710.00"
+      },
+      "unit_price": {
+       "value": 11950,
+       "page": 1,
+       "quote": "Banner, vinyl, lot 2 6 Rs. 11,950.00 Rs. 71,710.00"
+      },
+      "amount": {
+       "value": 71710,
+       "page": 1,
+       "quote": "Banner, vinyl, lot 2 6 Rs. 11,950.00 Rs. 71,710.00"
+      }
+     },
+     {
+      "description": {
+       "value": "Brochure, tri-fold, 1000 pcs, lot 3",
+       "page": 1,
+       "quote": "Brochure, tri-fold, 1000 pcs, lot 3 10 Rs. 20,700.00 Rs. 207,000.00"
+      },
+      "quantity": {
+       "value": 10,
+       "page": 1,
+       "quote": "Brochure, tri-fold, 1000 pcs, lot 3 10 Rs. 20,700.00 Rs. 207,000.00"
+      },
+      "unit_price": {
+       "value": 20700,
+       "page": 1,
+       "quote": "Brochure, tri-fold, 1000 pcs, lot 3 10 Rs. 20,700.00 Rs. 207,000.00"
+      },
+      "amount": {
+       "value": 207000,
+       "page": 1,
+       "quote": "Brochure, tri-fold, 1000 pcs, lot 3 10 Rs. 20,700.00 Rs. 207,000.00"
+      }
+     },
+     {
+      "description": {
+       "value": "Banner, vinyl, lot 4",
+       "page": 1,
+       "quote": "Banner, vinyl, lot 4 11 Rs. 12,350.00 Rs. 135,850.00"
+      },
+      "quantity": {
+       "value": 11,
+       "page": 1,
+       "quote": "Banner, vinyl, lot 4 11 Rs. 12,350.00 Rs. 135,850.00"
+      },
+      "unit_price": {
+       "value": 12350,
+       "page": 1,
+       "quote": "Banner, vinyl, lot 4 11 Rs. 12,350.00 Rs. 135,850.00"
+      },
+      "amount": {
+       "value": 135850,
+       "page": 1,
+       "quote": "Banner, vinyl, lot 4 11 Rs. 12,350.00 Rs. 135,850.00"
+      }
+     },
+     {
+      "description": {
+       "value": "Banner, vinyl, lot 5",
+       "page": 1,
+       "quote": "Banner, vinyl, lot 5 9 Rs. 12,450.00 Rs. 112,050.00"
+      },
+      "quantity": {
+       "value": 9,
+       "page": 1,
+       "quote": "Banner, vinyl, lot 5 9 Rs. 12,450.00 Rs. 112,050.00"
+      },
+      "unit_price": {
+       "value": 12450,
+       "page": 1,
+       "quote": "Banner, vinyl, lot 5 9 Rs. 12,450.00 Rs. 112,050.00"
+      },
+      "amount": {
+       "value": 112050,
+       "page": 1,
+       "quote": "Banner, vinyl, lot 5 9 Rs. 12,450.00 Rs. 112,050.00"
+      }
+     },
+     {
+      "description": {
+       "value": "A1 poster print, lot 6",
+       "page": 2,
+       "quote": "A1 poster print, lot 6 10 Rs. 2,050.00 Rs. 20,500.00"
+      },
+      "quantity": {
+       "value": 10,
+       "page": 2,
+       "quote": "A1 poster print, lot 6 10 Rs. 2,050.00 Rs. 20,500.00"
+      },
+      "unit_price": {
+       "value": 2050,
+       "page": 2,
+       "quote": "A1 poster print, lot 6 10 Rs. 2,050.00 Rs. 20,500.00"
+      },
+      "amount": {
+       "value": 20500,
+       "page": 2,
+       "quote": "A1 poster print, lot 6 10 Rs. 2,050.00 Rs. 20,500.00"
+      }
+     },
+     {
+      "description": {
+       "value": "A1 poster print, lot 7",
+       "page": 2,
+       "quote": "A1 poster print, lot 7 9 Rs. 1,400.00 Rs. 12,600.00"
+      },
+      "quantity": {
+       "value": 9,
+       "page": 2,
+       "quote": "A1 poster print, lot 7 9 Rs. 1,400.00 Rs. 12,600.00"
+      },
+      "unit_price": {
+       "value": 1400,
+       "page": 2,
+       "quote": "A1 poster print, lot 7 9 Rs. 1,400.00 Rs. 12,600.00"
+      },
+      "amount": {
+       "value": 12600,
+       "page": 2,
+       "quote": "A1 poster print, lot 7 9 Rs. 1,400.00 Rs. 12,600.00"
+      }
+     },
+     {
+      "description": {
+       "value": "A1 poster print, lot 8",
+       "page": 2,
+       "quote": "A1 poster print, lot 8 4 Rs. 1,250.00 Rs. 5,000.00"
+      },
+      "quantity": {
+       "value": 4,
+       "page": 2,
+       "quote": "A1 poster print, lot 8 4 Rs. 1,250.00 Rs. 5,000.00"
+      },
+      "unit_price": {
+       "value": 1250,
+       "page": 2,
+       "quote": "A1 poster print, lot 8 4 Rs. 1,250.00 Rs. 5,000.00"
+      },
+      "amount": {
+       "value": 5000,
+       "page": 2,
+       "quote": "A1 poster print, lot 8 4 Rs. 1,250.00 Rs. 5,000.00"
+      }
+     },
+     {
+      "description": {
+       "value": "Brochure, tri-fold, 1000 pcs, lot 9",
+       "page": 2,
+       "quote": "Brochure, tri-fold, 1000 pcs, lot 9 3 Rs. 41,050.00 Rs. 123,150.00"
+      },
+      "quantity": {
+       "value": 3,
+       "page": 2,
+       "quote": "Brochure, tri-fold, 1000 pcs, lot 9 3 Rs. 41,050.00 Rs. 123,150.00"
+      },
+      "unit_price": {
+       "value": 41050,
+       "page": 2,
+       "quote": "Brochure, tri-fold, 1000 pcs, lot 9 3 Rs. 41,050.00 Rs. 123,150.00"
+      },
+      "amount": {
+       "value": 123150,
+       "page": 2,
+       "quote": "Brochure, tri-fold, 1000 pcs, lot 9 3 Rs. 41,050.00 Rs. 123,150.00"
+      }
+     },
+     {
+      "description": {
+       "value": "Design proof revision, lot 10",
+       "page": 2,
+       "quote": "Design proof revision, lot 10 3 Rs. 2,850.00 Rs. 8,550.00"
+      },
+      "quantity": {
+       "value": 3,
+       "page": 2,
+       "quote": "Design proof revision, lot 10 3 Rs. 2,850.00 Rs. 8,550.00"
+      },
+      "unit_price": {
+       "value": 2850,
+       "page": 2,
+       "quote": "Design proof revision, lot 10 3 Rs. 2,850.00 Rs. 8,550.00"
+      },
+      "amount": {
+       "value": 8550,
+       "page": 2,
+       "quote": "Design proof revision, lot 10 3 Rs. 2,850.00 Rs. 8,550.00"
+      }
+     }
+    ],
+    "subtotal": {
+     "value": 881810,
+     "page": 2,
+     "quote": "Subtotal: Rs. 881,810.00"
+    },
+    "discount": {
+     "value": 44090.5,
+     "page": 2,
+     "quote": "Discount (5%): -Rs. 44,090.50"
+    },
+    "tax": {
+     "value": 142412.32,
+     "page": 2,
+     "quote": "Tax (17%): Rs. 142,412.32"
+    },
+    "total": {
+     "value": 980131.82,
+     "page": 2,
+     "quote": "Total payable: Rs. 980,131.82"
+    }
+   },
+   "text": null,
+   "model": "gemini-3.1-flash-lite",
+   "usage": {
+    "input_tokens": 795,
+    "output_tokens": 3611,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "seconds": 6.875
+  },
+  {
+   "data": {
+    "invoice_number": {
+     "value": "TI/2026/408",
+     "page": 1,
+     "quote": "Invoice number   TI/2026/408"
+    },
+    "invoice_date": {
+     "value": "2026-09-05",
+     "page": 1,
+     "quote": "Date of issue    5 September 2026"
+    },
+    "due_date": {
+     "value": "2026-10-05",
+     "page": 1,
+     "quote": "Payment due      5 October 2026"
+    },
+    "vendor_name": {
+     "value": "Saffron Print House",
+     "page": 1,
+     "quote": "Saffron Print House"
+    },
+    "vendor_address": {
+     "value": "Plot 14, I-9/2, Islamabad 44000, Pakistan",
+     "page": 1,
+     "quote": "Plot 14, I-9/2, Islamabad 44000, Pakistan"
+    },
+    "customer_name": {
+     "value": "Ravenwood Analytics",
+     "page": 1,
+     "quote": "Billed to        Ravenwood Analytics"
+    },
+    "currency": {
+     "value": "PKR",
+     "page": 1,
+     "quote": "Currency         PKR"
+    },
+    "line_items": [
+     {
+      "description": {
+       "value": "Brochure, tri-fold, 1000 pcs, lot 1",
+       "page": 1,
+       "quote": "Brochure, tri-fold, 1000 pcs, lot 1 6 Rs. 30,900.00 Rs. 185,400.00"
+      },
+      "quantity": {
+       "value": 6,
+       "page": 1,
+       "quote": "Brochure, tri-fold, 1000 pcs, lot 1 6 Rs. 30,900.00 Rs. 185,400.00"
+      },
+      "unit_price": {
+       "value": 30900,
+       "page": 1,
+       "quote": "Brochure, tri-fold, 1000 pcs, lot 1 6 Rs. 30,900.00 Rs. 185,400.00"
+      },
+      "amount": {
+       "value": 185400,
+       "page": 1,
+       "quote": "Brochure, tri-fold, 1000 pcs, lot 1 6 Rs. 30,900.00 Rs. 185,400.00"
+      }
+     },
+     {
+      "description": {
+       "value": "Banner, vinyl, lot 2",
+       "page": 1,
+       "quote": "Banner, vinyl, lot 2 6 Rs. 11,950.00 Rs. 71,710.00"
+      },
+      "quantity": {
+       "value": 6,
+       "page": 1,
+       "quote": "Banner, vinyl, lot 2 6 Rs. 11,950.00 Rs. 71,710.00"
+      },
+      "unit_price": {
+       "value": 11950,
+       "page": 1,
+       "quote": "Banner, vinyl, lot 2 6 Rs. 11,950.00 Rs. 71,710.00"
+      },
+      "amount": {
+       "value": 71710,
+       "page": 1,
+       "quote": "Banner, vinyl, lot 2 6 Rs. 11,950.00 Rs. 71,710.00"
+      }
+     },
+     {
+      "description": {
+       "value": "Brochure, tri-fold, 1000 pcs, lot 3",
+       "page": 1,
+       "quote": "Brochure, tri-fold, 1000 pcs, lot 3 10 Rs. 20,700.00 Rs. 207,000.00"
+      },
+      "quantity": {
+       "value": 10,
+       "page": 1,
+       "quote": "Brochure, tri-fold, 1000 pcs, lot 3 10 Rs. 20,700.00 Rs. 207,000.00"
+      },
+      "unit_price": {
+       "value": 20700,
+       "page": 1,
+       "quote": "Brochure, tri-fold, 1000 pcs, lot 3 10 Rs. 20,700.00 Rs. 207,000.00"
+      },
+      "amount": {
+       "value": 207000,
+       "page": 1,
+       "quote": "Brochure, tri-fold, 1000 pcs, lot 3 10 Rs. 20,700.00 Rs. 207,000.00"
+      }
+     },
+     {
+      "description": {
+       "value": "Banner, vinyl, lot 4",
+       "page": 1,
+       "quote": "Banner, vinyl, lot 4 11 Rs. 12,350.00 Rs. 135,850.00"
+      },
+      "quantity": {
+       "value": 11,
+       "page": 1,
+       "quote": "Banner, vinyl, lot 4 11 Rs. 12,350.00 Rs. 135,850.00"
+      },
+      "unit_price": {
+       "value": 12350,
+       "page": 1,
+       "quote": "Banner, vinyl, lot 4 11 Rs. 12,350.00 Rs. 135,850.00"
+      },
+      "amount": {
+       "value": 135850,
+       "page": 1,
+       "quote": "Banner, vinyl, lot 4 11 Rs. 12,350.00 Rs. 135,850.00"
+      }
+     },
+     {
+      "description": {
+       "value": "Banner, vinyl, lot 5",
+       "page": 1,
+       "quote": "Banner, vinyl, lot 5 9 Rs. 12,450.00 Rs. 112,050.00"
+      },
+      "quantity": {
+       "value": 9,
+       "page": 1,
+       "quote": "Banner, vinyl, lot 5 9 Rs. 12,450.00 Rs. 112,050.00"
+      },
+      "unit_price": {
+       "value": 12450,
+       "page": 1,
+       "quote": "Banner, vinyl, lot 5 9 Rs. 12,450.00 Rs. 112,050.00"
+      },
+      "amount": {
+       "value": 112050,
+       "page": 1,
+       "quote": "Banner, vinyl, lot 5 9 Rs. 12,450.00 Rs. 112,050.00"
+      }
+     },
+     {
+      "description": {
+       "value": "A1 poster print, lot 6",
+       "page": 2,
+       "quote": "A1 poster print, lot 6 10 Rs. 2,050.00 Rs. 20,500.00"
+      },
+      "quantity": {
+       "value": 10,
+       "page": 2,
+       "quote": "A1 poster print, lot 6 10 Rs. 2,050.00 Rs. 20,500.00"
+      },
+      "unit_price": {
+       "value": 2050,
+       "page": 2,
+       "quote": "A1 poster print, lot 6 10 Rs. 2,050.00 Rs. 20,500.00"
+      },
+      "amount": {
+       "value": 20500,
+       "page": 2,
+       "quote": "A1 poster print, lot 6 10 Rs. 2,050.00 Rs. 20,500.00"
+      }
+     },
+     {
+      "description": {
+       "value": "A1 poster print, lot 7",
+       "page": 2,
+       "quote": "A1 poster print, lot 7 9 Rs. 1,400.00 Rs. 12,600.00"
+      },
+      "quantity": {
+       "value": 9,
+       "page": 2,
+       "quote": "A1 poster print, lot 7 9 Rs. 1,400.00 Rs. 12,600.00"
+      },
+      "unit_price": {
+       "value": 1400,
+       "page": 2,
+       "quote": "A1 poster print, lot 7 9 Rs. 1,400.00 Rs. 12,600.00"
+      },
+      "amount": {
+       "value": 12600,
+       "page": 2,
+       "quote": "A1 poster print, lot 7 9 Rs. 1,400.00 Rs. 12,600.00"
+      }
+     },
+     {
+      "description": {
+       "value": "A1 poster print, lot 8",
+       "page": 2,
+       "quote": "A1 poster print, lot 8 4 Rs. 1,250.00 Rs. 5,000.00"
+      },
+      "quantity": {
+       "value": 4,
+       "page": 2,
+       "quote": "A1 poster print, lot 8 4 Rs. 1,250.00 Rs. 5,000.00"
+      },
+      "unit_price": {
+       "value": 1250,
+       "page": 2,
+       "quote": "A1 poster print, lot 8 4 Rs. 1,250.00 Rs. 5,000.00"
+      },
+      "amount": {
+       "value": 5000,
+       "page": 2,
+       "quote": "A1 poster print, lot 8 4 Rs. 1,250.00 Rs. 5,000.00"
+      }
+     },
+     {
+      "description": {
+       "value": "Brochure, tri-fold, 1000 pcs, lot 9",
+       "page": 2,
+       "quote": "Brochure, tri-fold, 1000 pcs, lot 9 3 Rs. 41,050.00 Rs. 123,150.00"
+      },
+      "quantity": {
+       "value": 3,
+       "page": 2,
+       "quote": "Brochure, tri-fold, 1000 pcs, lot 9 3 Rs. 41,050.00 Rs. 123,150.00"
+      },
+      "unit_price": {
+       "value": 41050,
+       "page": 2,
+       "quote": "Brochure, tri-fold, 1000 pcs, lot 9 3 Rs. 41,050.00 Rs. 123,150.00"
+      },
+      "amount": {
+       "value": 123150,
+       "page": 2,
+       "quote": "Brochure, tri-fold, 1000 pcs, lot 9 3 Rs. 41,050.00 Rs. 123,150.00"
+      }
+     },
+     {
+      "description": {
+       "value": "Design proof revision, lot 10",
+       "page": 2,
+       "quote": "Design proof revision, lot 10 3 Rs. 2,850.00 Rs. 8,550.00"
+      },
+      "quantity": {
+       "value": 3,
+       "page": 2,
+       "quote": "Design proof revision, lot 10 3 Rs. 2,850.00 Rs. 8,550.00"
+      },
+      "unit_price": {
+       "value": 2850,
+       "page": 2,
+       "quote": "Design proof revision, lot 10 3 Rs. 2,850.00 Rs. 8,550.00"
+      },
+      "amount": {
+       "value": 8550,
+       "page": 2,
+       "quote": "Design proof revision, lot 10 3 Rs. 2,850.00 Rs. 8,550.00"
+      }
+     }
+    ],
+    "subtotal": {
+     "value": 881810,
+     "page": 2,
+     "quote": "Subtotal: Rs. 881,810.00"
+    },
+    "discount": {
+     "value": 44090.5,
+     "page": 2,
+     "quote": "Discount (5%): -Rs. 44,090.50"
+    },
+    "tax": {
+     "value": 142412.32,
+     "page": 2,
+     "quote": "Tax (17%): Rs. 142,412.32"
+    },
+    "total": {
+     "value": 980131.82,
+     "page": 2,
+     "quote": "Total payable: Rs. 980,131.82"
+    }
+   },
+   "text": null,
+   "model": "gemini-3.1-flash-lite",
+   "usage": {
+    "input_tokens": 4547,
+    "output_tokens": 3611,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "seconds": 8.781
+  }
+ ]
+}

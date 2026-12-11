@@ -72,5 +72,8 @@
   "discount": 44090.5,
   "tax": 142412.32,
   "total": 980131.82,
-  "_printed_error": "line_math"
+  "_printed_error": "line_math",
+  "_expected_violations": [
+    "quantity x unit price = amount"
+  ]
 }

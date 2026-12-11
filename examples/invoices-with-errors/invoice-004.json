@@ -1,0 +1,76 @@
+{
+  "invoice_number": "TI/2026/408",
+  "invoice_date": "2026-09-05",
+  "due_date": "2026-10-05",
+  "vendor_name": "Saffron Print House",
+  "vendor_address": "Plot 14, I-9/2, Islamabad 44000, Pakistan",
+  "customer_name": "Ravenwood Analytics",
+  "currency": "PKR",
+  "line_items": [
+    {
+      "description": "Brochure, tri-fold, 1000 pcs, lot 1",
+      "quantity": 6.0,
+      "unit_price": 30900.0,
+      "amount": 185400.0
+    },
+    {
+      "description": "Banner, vinyl, lot 2",
+      "quantity": 6.0,
+      "unit_price": 11950.0,
+      "amount": 71710.0
+    },
+    {
+      "description": "Brochure, tri-fold, 1000 pcs, lot 3",
+      "quantity": 10.0,
+      "unit_price": 20700.0,
+      "amount": 207000.0
+    },
+    {
+      "description": "Banner, vinyl, lot 4",
+      "quantity": 11.0,
+      "unit_price": 12350.0,
+      "amount": 135850.0
+    },
+    {
+      "description": "Banner, vinyl, lot 5",
+      "quantity": 9.0,
+      "unit_price": 12450.0,
+      "amount": 112050.0
+    },
+    {
+      "description": "A1 poster print, lot 6",
+      "quantity": 10.0,
+      "unit_price": 2050.0,
+      "amount": 20500.0
+    },
+    {
+      "description": "A1 poster print, lot 7",
+      "quantity": 9.0,
+      "unit_price": 1400.0,
+      "amount": 12600.0
+    },
+    {
+      "description": "A1 poster print, lot 8",
+      "quantity": 4.0,
+      "unit_price": 1250.0,
+      "amount": 5000.0
+    },
+    {
+      "description": "Brochure, tri-fold, 1000 pcs, lot 9",
+      "quantity": 3.0,
+      "unit_price": 41050.0,
+      "amount": 123150.0
+    },
+    {
+      "description": "Design proof revision, lot 10",
+      "quantity": 3.0,
+      "unit_price": 2850.0,
+      "amount": 8550.0
+    }
+  ],
+  "subtotal": 881810.0,
+  "discount": 44090.5,
+  "tax": 142412.32,
+  "total": 980131.82,
+  "_printed_error": "line_math"
+}

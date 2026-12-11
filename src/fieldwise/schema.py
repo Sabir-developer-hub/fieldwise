@@ -79,11 +79,22 @@ def load_schema(name_or_path: str) -> dict:
 
 
 def check_schema(schema: dict, path: str = "$") -> None:
+    _check_shape(schema, path)
+    if path == "$":
+        from fieldwise.rules import RuleError, check_rules
+
+        try:
+            check_rules(schema)
+        except RuleError as e:
+            raise SchemaError(str(e)) from e
+
+
+def _check_shape(schema: dict, path: str) -> None:
     if not isinstance(schema, dict):
         raise SchemaError(f"{path}: expected an object")
     if path == "$" and schema.get("type") != "object":
         raise SchemaError("the top level of a schema must be {\"type\": \"object\"}")
-    extra = set(schema) - _KEYS - {"$schema"}
+    extra = set(schema) - _KEYS - ({"$schema", "rules"} if path == "$" else set())
     if extra:
         raise SchemaError(f"{path}: unsupported keys {sorted(extra)}")
     t = schema.get("type")
@@ -97,13 +108,13 @@ def check_schema(schema: dict, path: str = "$") -> None:
         for k, sub in props.items():
             if not re.fullmatch(r"[A-Za-z_][A-Za-z0-9_]*", k):
                 raise SchemaError(f"{path}.{k}: property names must be identifiers")
-            check_schema(sub, f"{path}.{k}")
+            _check_shape(sub, f"{path}.{k}")
     elif t == "array":
         if "items" not in schema:
             raise SchemaError(f"{path}: an array needs \"items\"")
         if schema["items"].get("type") == "array":
             raise SchemaError(f"{path}: arrays of arrays are not supported")
-        check_schema(schema["items"], f"{path}[]")
+        _check_shape(schema["items"], f"{path}[]")
     elif t in SCALARS:
         fmt = schema.get("format")
         if fmt not in (None, "date") or (fmt and t != "string"):

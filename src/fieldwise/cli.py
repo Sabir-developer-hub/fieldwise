@@ -39,6 +39,16 @@ def summary(x: Extraction) -> str:
         lines.append(f"  [{MARK.get(f.status, '  ')}] {f.path:<{width}}  {shown}{note}")
     for p in x.problems:
         lines.append(f"  problem: {p}")
+    for v in x.violations:
+        why = ("every value is printed this way: the document itself may not add up"
+               if v.as_printed else "check these fields")
+        lines.append(f"  rule failed: {v.message}\n               ({why})")
+    if x.rules_checked:
+        lines.append(f"  rules: {x.rules_checked - len(x.violations)}/{x.rules_checked} passed")
+    if x.repairs:
+        outcome = "accepted" if x.repaired else "not better, first answer kept"
+        lines.append(f"  repair: {x.issues_before} issue(s) found, {x.repairs} round(s), "
+                     f"{outcome}")
     cost = f"${x.cost:.5f}" if x.cost is not None else "cost unknown"
     lines.append(f"  {len(x.filled)} fields filled, {x.grounded} grounded in the document, "
                  f"{len(x.needs_review)} to review | {x.model}, {x.calls} call(s), "
@@ -55,7 +65,7 @@ def cmd_extract(args) -> int:
         out_dir.mkdir(parents=True, exist_ok=True)
     results = []
     for path, doc in docs:
-        x = extract(doc, schema, provider)
+        x = extract(doc, schema, provider, repairs=args.repairs)
         print(summary(x), file=sys.stderr)
         results.append(x.to_json() if args.full else x.data)
         if out_dir:
@@ -68,7 +78,7 @@ def cmd_extract(args) -> int:
 def cmd_generate(args) -> int:
     from fieldwise.synth import generate
 
-    paths = generate(Path(args.out), args.count, args.seed)
+    paths = generate(Path(args.out), args.count, args.seed, args.errors)
     print(f"wrote {len(paths)} invoices (PDF + answer-key JSON) to {args.out}", file=sys.stderr)
     return 0
 
@@ -99,11 +109,15 @@ def main(argv: list[str] | None = None) -> int:
     ex.add_argument("--full", action="store_true",
                     help="print evidence and stats too, not just the data")
     ex.add_argument("--out", help="also write one full result JSON per document here")
+    ex.add_argument("--repairs", type=int, default=1,
+                    help="repair rounds when checks fail (default 1; 0 turns repair off)")
 
     gen = sub.add_parser("generate", help="make synthetic invoices with answer keys")
     gen.add_argument("--out", required=True)
     gen.add_argument("--count", type=int, default=10)
     gen.add_argument("--seed", type=int, default=1)
+    gen.add_argument("--errors", type=float, default=0.0,
+                     help="fraction of invoices (0-1) whose printed numbers do not add up")
 
     sc = sub.add_parser("schema", help="list built-in schemas or print one")
     sc.add_argument("name", nargs="?")

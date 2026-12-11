@@ -1,0 +1,75 @@
+{
+  "invoice_number": "TI/2026/212",
+  "invoice_date": "2026-05-15",
+  "due_date": null,
+  "vendor_name": "Copperleaf Catering Co.",
+  "vendor_address": "88 Wharf Street, Portland, OR 97209, USA",
+  "customer_name": "Aurora Mobile Ltd",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Dessert platter, lot 1",
+      "quantity": 4.0,
+      "unit_price": 111.35,
+      "amount": 445.4
+    },
+    {
+      "description": "Dessert platter, lot 2",
+      "quantity": 4.0,
+      "unit_price": 77.94,
+      "amount": 311.76
+    },
+    {
+      "description": "Equipment rental, lot 3",
+      "quantity": 8.0,
+      "unit_price": 130.18,
+      "amount": 1041.44
+    },
+    {
+      "description": "Lunch buffet, per guest, lot 4",
+      "quantity": 1.0,
+      "unit_price": 16.45,
+      "amount": 16.45
+    },
+    {
+      "description": "Staffing, per hour, lot 5",
+      "quantity": 10.0,
+      "unit_price": 38.26,
+      "amount": 382.6
+    },
+    {
+      "description": "Dessert platter, lot 6",
+      "quantity": 1.0,
+      "unit_price": 136.77,
+      "amount": 136.77
+    },
+    {
+      "description": "Equipment rental, lot 7",
+      "quantity": 11.0,
+      "unit_price": 253.27,
+      "amount": 2785.97
+    },
+    {
+      "description": "Coffee service, per hour, lot 8",
+      "quantity": 1.5,
+      "unit_price": 43.08,
+      "amount": 64.62
+    },
+    {
+      "description": "Equipment rental, lot 9",
+      "quantity": 10.0,
+      "unit_price": 271.39,
+      "amount": 2713.9
+    },
+    {
+      "description": "Staffing, per hour, lot 10",
+      "quantity": 1.5,
+      "unit_price": 39.33,
+      "amount": 58.99
+    }
+  ],
+  "subtotal": 7957.9,
+  "discount": 795.79,
+  "tax": 590.87,
+  "total": 7752.98
+}

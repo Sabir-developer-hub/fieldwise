@@ -143,7 +143,7 @@ def test_extract_end_to_end_with_evidence():
             {"name": evidence("Widget", "2 x Widget", 2), "qty": evidence(2, "2 x Widget", 2)},
             {"name": evidence("Gizmo", "1 x Gizmo", 2), "qty": evidence(1, "1 x Gizmo", 2)}],
     }])
-    x = extract(DOC, SMALL, p)
+    x = extract(DOC, SMALL, p, repairs=0)
     assert x.data["total"] == 1234.5 and x.calls == 1 and x.cost == 0.0
     assert "=== page 2 ===" in p.prompts[0]
     assert p.schemas[0]["properties"]["total"]["required"] == ["value", "page", "quote"]
@@ -154,17 +154,17 @@ def test_extract_end_to_end_with_evidence():
 
 def test_extract_reports_type_problems_and_missing_required():
     x = extract(DOC, SMALL, FakeProvider([{"number": evidence("A-17", "Invoice No: A-17"),
-                                           "total": evidence(None)}]))
+                                           "total": evidence(None)}]), repairs=0)
     assert x.problems == ["total: required value is missing"]
     assert [y.path for y in x.needs_review] == ["total"]
 
 
 def test_extract_retries_bad_json_then_gives_up():
     p = FakeProvider(["not json", {"total": evidence(None)}])
-    x = extract(DOC, SMALL, p)
+    x = extract(DOC, SMALL, p, repairs=0)
     assert x.calls == 2 and "not a valid JSON object" in p.prompts[1]
     with pytest.raises(ExtractionError, match="2 attempts"):
-        extract(DOC, SMALL, FakeProvider(["nope", "```json\n[1]\n```"]))
+        extract(DOC, SMALL, FakeProvider(["nope", "```json\n[1]\n```"]), repairs=0)
 
 
 # --- documents and synthetic invoices --------------------------------------------------
@@ -209,7 +209,7 @@ def test_synthetic_invoices_are_fully_groundable(tmp_path):
         x = extract(doc, schema, FakeProvider([_perfect(truth, schema, doc)]))
         assert x.data == truth, p.name
         assert not x.needs_review, [(y.path, y.status) for y in x.needs_review]
-    assert len(paths) == 12 and len(LAYOUTS) == 3  # 12 invoices cover each layout 4 times
+    assert len(paths) == 12 and len(LAYOUTS) == 4  # 12 invoices cover each layout 3 times
 
 
 def test_generation_is_reproducible(tmp_path):

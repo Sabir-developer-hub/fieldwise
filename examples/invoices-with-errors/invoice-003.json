@@ -1,0 +1,22 @@
+{
+  "invoice_number": "BL300746",
+  "invoice_date": "2026-02-28",
+  "due_date": "2026-03-30",
+  "vendor_name": "Bluegate Logistics Ltd",
+  "vendor_address": "Unit 9, Harbour Park, Felixstowe IP11 3QR, United Kingdom",
+  "customer_name": "Tamarind Health Clinic",
+  "currency": "GBP",
+  "line_items": [
+    {
+      "description": "Container drayage",
+      "quantity": 5.0,
+      "unit_price": 731.76,
+      "amount": 3658.8
+    }
+  ],
+  "subtotal": 3758.8,
+  "discount": null,
+  "tax": 751.76,
+  "total": 4510.56,
+  "_printed_error": "subtotal_sum"
+}

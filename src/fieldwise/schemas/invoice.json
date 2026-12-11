@@ -22,8 +22,19 @@
         }
       }
     },
-    "subtotal": {"type": "number", "description": "total before tax"},
+    "subtotal": {"type": "number", "description": "sum of the line items, before discount and tax"},
+    "discount": {"type": "number", "description": "discount amount, as a positive number"},
     "tax": {"type": "number", "description": "tax amount (VAT, GST or sales tax)"},
-    "total": {"type": "number", "description": "total amount due, tax included"}
-  }
+    "total": {"type": "number", "description": "total amount due, after discount, tax included"}
+  },
+  "rules": [
+    {"name": "line items add up to the subtotal",
+     "sum": ["line_items[].amount"], "equals": "subtotal"},
+    {"name": "subtotal - discount + tax = total",
+     "sum": ["subtotal", "tax"], "minus": ["discount"], "equals": "total"},
+    {"name": "quantity x unit price = amount",
+     "row": "line_items", "product": ["quantity", "unit_price"], "equals": "amount"},
+    {"name": "due date is not before the invoice date",
+     "date_order": ["invoice_date", "due_date"]}
+  ]
 }

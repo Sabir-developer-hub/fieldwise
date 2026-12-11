@@ -4,23 +4,34 @@
 
 [![CI](https://github.com/Sabir-developer-hub/fieldwise/actions/workflows/ci.yml/badge.svg)](https://github.com/Sabir-developer-hub/fieldwise/actions/workflows/ci.yml)
 
-> Status: early development (milestone 1 of 7). See the roadmap below.
+> Status: early development (milestone 2 of 7). See the roadmap below.
 
-Give fieldwise a PDF and a schema (or use the built-in invoice schema), and it returns clean JSON. Every value comes with the **page and exact text it was read from**, and fieldwise checks that text against the document before you see the result. Values it cannot verify are flagged for review instead of silently passing as correct.
+Give fieldwise a PDF and a schema (or use the built-in invoice schema), and it returns clean JSON. Every value comes with the **page and exact text it was read from**, and fieldwise checks that text against the document before you see the result. It also checks that the numbers agree with each other (line items add up to the subtotal, and so on). Values it cannot verify are flagged for review instead of silently passing as correct.
 
 ```text
-$ fieldwise extract examples/invoices/invoice-002.pdf
-invoice-002.pdf
-  [ok] invoice_number             "KE827376"
-  [ok] invoice_date               "2026-10-09"
+$ fieldwise extract examples/invoices/invoice-003.pdf
+invoice-003.pdf
+  [ok] invoice_number             "KE545358"
+  [ok] invoice_date               "2026-06-18"
+  [ok] due_date                   "2026-08-02"
   [ok] vendor_name                "Kestrel Office Supply"
   [ok] vendor_address             "41 Larkspur Road, Leeds LS2 7HD, United Kingdom"
-  [ok] line_items[0].description  "Ergonomic office chair"
-  [ok] line_items[0].quantity     7.0
-  [ok] line_items[0].unit_price   221.29
-  ...
-  [ok] total                      2277.4
-  22 fields filled, 22 grounded in the document, 0 to review | gemini-3.1-flash-lite, 1 call(s), 1,658 tokens, $0.00198, 3.3s
+  [ok] customer_name              "Ravenwood Analytics"
+  [ok] currency                   "GBP"
+  [ok] line_items[0].description  "A4 copy paper, 5-ream box"
+  [ok] line_items[0].quantity     2.0
+  [ok] line_items[0].unit_price   25.87
+  [ok] line_items[0].amount       51.74
+  [ok] line_items[1].description  "Toner cartridge, black"
+  [ok] line_items[1].quantity     3.0
+  [ok] line_items[1].unit_price   77.3
+  [ok] line_items[1].amount       231.9
+  [ok] subtotal                   283.64
+  [--] discount
+  [ok] tax                        56.73
+  [ok] total                      340.37
+  rules: 5/5 passed
+  18 fields filled, 18 grounded in the document, 0 to review | gemini-3.1-flash-lite, 1 call(s), 1,392 tokens, $0.00162, 3.4s
 ```
 
 The JSON goes to stdout and the check summary goes to stderr, so `fieldwise extract a.pdf > a.json` gives you just the data.
@@ -42,7 +53,7 @@ fieldwise asks the model for a quote next to every value and then checks two thi
 | `quote_not_found` | the quote is not in the document (invented or paraphrased) |
 | `value_not_in_quote` | the quote is real but doesn't contain the value |
 
-This runs on every document at no extra model cost and needs no labelled data. It cannot catch a value that is really printed but belongs to a different field (the subtotal reported as the total). That needs field-level evals, which come in milestone 3.
+This runs on every document at no extra model cost and needs no labelled data. On its own it cannot catch a value that is really printed but belongs to a different field (the subtotal reported as the total). The business rules below catch many of those, and field-level evals (milestone 3) measure the rest.
 
 ## Before you start: you need an API key
 
@@ -74,34 +85,90 @@ fieldwise extract examples/invoices/*.pdf --out results/   # one full JSON per d
 fieldwise generate --out my-invoices --count 20            # more synthetic test invoices
 ```
 
+## Business rules and repair
+
+Grounding checks each value against the page. Rules check the values against each other. The built-in invoice schema has four:
+
+| rule | catches |
+|---|---|
+| line items add up to the subtotal | a missed or duplicated row, a misread amount |
+| subtotal - discount + tax = total | the subtotal or tax read from the wrong line |
+| quantity x unit price = amount, per row | a number taken from the neighbouring column |
+| due date is not before the invoice date | swapped or misread dates |
+
+When a rule fails, or a value is ungrounded, fieldwise runs **one targeted repair round**. It tells the model exactly which fields disagree and by how much, shows it its previous answer, and asks it to re-read those fields. Two safeguards keep the repair honest:
+
+- The model is told to keep numbers exactly as printed and **never change a value just to make the arithmetic work**. If it does anyway, the invented number fails grounding, because it isn't on the page.
+- A repaired answer replaces the first one **only if it has fewer issues**, so a repair round can never make the result worse.
+
+When a rule still fails and every value in it was verified against the page, fieldwise says so: the document itself doesn't add up. That's a vendor error for a person to look at, not a misread.
+
+```text
+  rule failed: line_items[1]: 9.00 x 13.76 = 123.84, but amount is 133.84
+               (every value is printed this way: the document itself may not add up)
+  rules: 4/5 passed
+  repair: 1 issue(s) found, 1 round(s), not better, first answer kept
+```
+
+Rules live in the schema, so your own schemas can have them too:
+
+```json
+"rules": [
+  {"name": "items add up", "sum": ["items[].amount"], "equals": "total"},
+  {"sum": ["subtotal", "tax"], "minus": ["discount"], "equals": "total", "tolerance": 0.05},
+  {"row": "items", "product": ["qty", "price"], "equals": "amount"},
+  {"date_order": ["order_date", "ship_date"]}
+]
+```
+
+`[]` means every item of a list. A missing optional value never causes a false alarm: a null term in a sum counts as 0, and rows or dates with missing values are skipped. Rules that point at fields that don't exist, or at the wrong type, are rejected when the schema loads.
+
 ## Results so far
 
-Six synthetic invoices (`examples/invoices`, three different layouts), extracted live with Gemini 3.1 Flash-Lite on the free tier and compared with their answer keys:
+All live runs used Gemini 3.1 Flash-Lite on the free tier. Each extraction was compared with the invoice's answer key.
+
+**12 clean invoices** (`examples/invoices`, four layouts including two-page invoices with up to 14 line items):
 
 | | result |
 |---|---|
-| fields matching the answer key exactly | **118 / 120** |
-| filled fields grounded in the document | **117 / 117** |
-| fields flagged for review | 0 |
-| cost per invoice (paid-tier price) | ~$0.0016 |
-| time per invoice | 2–6 s |
+| fields matching the answer key | **353 / 356 exact**, 356 / 356 ignoring letter case |
+| fields grounded in the document | 356 / 356 |
+| rules passed | all, on every invoice; no repair needed |
+| cost per invoice (paid-tier price) | ~$0.0026 (up to $0.006 for the two-page ones) |
+| time per invoice | 2–8 s |
 
-Both mismatches are the same case: one layout prints the vendor name in capitals (`MERIDIAN LAB EQUIPMENT`), and the model copied it exactly as printed. Whether that counts as an error is a scoring decision, made in milestone 3. These are clean, digital, synthetic PDFs: a starting point, not a claim about real-world documents. Scans, photos and public receipt datasets come in milestone 4.
+The 3 inexact fields are vendor names that one layout prints in capitals (`MERIDIAN LAB EQUIPMENT`); the model copied them as printed.
+
+**8 invoices whose printed numbers don't add up** (`examples/invoices-with-errors`): 3 with a line priced wrong, 2 with a wrong subtotal and 3 with a typo in the total:
+
+| | result |
+|---|---|
+| invoices flagged for review | **8 / 8, each by the rule matching its mistake** |
+| failures marked "the document itself may not add up" | 8 / 8 |
+| values reported as printed | 234 / 236 exact, 236 / 236 ignoring letter case |
+| repairs that changed the printed numbers | 0 |
+| cost per invoice | ~$0.0056: the repair round doubles the cost of a flagged document |
+
+What this shows, honestly: on clean digital invoices this model rarely makes the arithmetic mistakes the repair round is built for, so here its value is as a safety net. The rules found every printed error, and the repair never "fixed" a vendor's mistake by changing what the document says. The repair mechanics (a missed row fixed in the second round, an invented number rejected) are covered by offline tests. Scans and photos (milestone 4) are where first-pass errors should show up. On clean documents, `--repairs 0` saves the second call.
+
+These are synthetic, digital PDFs: a starting point, not a claim about real-world documents.
 
 ## Synthetic invoices with an answer key
 
 `fieldwise generate` writes realistic invoices as PDFs, each with a JSON answer key that matches the `invoice` schema exactly. The invoices are random but reproducible (`--seed`), and all companies are invented. They vary the way real invoices do:
 
-- **Three layouts:** a classic table, a European style (`1.234,50`, ISO dates, uppercase vendor) and a statement with one line per item.
+- **Four layouts:** a classic table, a European style (`1.234,50`, ISO dates, uppercase vendor), a statement with one line per item, and a two-page tax invoice with 8 to 14 items, the table split across the page break and a discount line.
 - **Different labels** for the same field: "Invoice No", "Reference", "Rechnung / Invoice".
 - **Different date formats:** `14/03/2026`, `14 Mar 2026`, `March 14, 2026`, `2026-03-14`.
 - **Four currencies**, fractional quantities, and optional fields that are sometimes missing (no due date, no tax).
+
+`--errors 0.25` makes a quarter of them contain a printed mistake (a line priced wrong, a wrong subtotal or a typo in the total); the answer key records the values as printed plus the kind of mistake.
 
 Because every value is known, accuracy can be measured field by field with no hand labelling. A test generates 12 invoices and checks that every answer-key value can be found in its PDF's text, so the generator and the checker can't drift apart.
 
 ## Schemas
 
-The built-in `invoice` schema covers number, dates, vendor, customer, currency, line items, subtotal, tax and total (`fieldwise schema invoice`). Your own schema is a small, strict subset of JSON Schema:
+The built-in `invoice` schema covers number, dates, vendor, customer, currency, line items, subtotal, discount, tax and total, plus the rules above (`fieldwise schema invoice`). Your own schema is a small, strict subset of JSON Schema:
 
 ```json
 {"type": "object", "required": ["total"], "properties": {
@@ -116,7 +183,7 @@ The built-in `invoice` schema covers number, dates, vendor, customer, currency, 
 fieldwise extract order.pdf --schema my-schema.json
 ```
 
-Supported features: `object`, `array`, `string` (with optional `"format": "date"`), `number`, `integer`, `boolean`, plus `description` and `required`. Anything else is rejected up front, so a schema never silently means something different from what the model was asked for.
+Supported features: `object`, `array`, `string` (with optional `"format": "date"`), `number`, `integer`, `boolean`, plus `description`, `required` and top-level `rules`. Anything else is rejected up front, so a schema never silently means something different from what the model was asked for.
 
 Behind the scenes every value in the schema is wrapped as `{value, page, quote}` before it goes to the model. Each provider uses its native structured-output mechanism: a Gemini response schema, an OpenAI `json_schema` response format, or a Claude forced tool call. Near-misses are normalised (`"1,234.50"` becomes `1234.5`; an unambiguous `"March 4, 2026"` becomes `2026-03-04`), and type problems and missing required fields are reported. A reply that isn't valid JSON is retried once.
 
@@ -124,14 +191,14 @@ Behind the scenes every value in the schema is wrapped as `{value, page, quote}`
 
 | command | what it does |
 |---|---|
-| `fieldwise extract <files> [--schema invoice\|file.json] [--provider gemini\|openai\|claude] [--model M] [--full] [--out DIR]` | Extract and check; `--full` prints evidence and stats too. |
-| `fieldwise generate --out DIR [--count N] [--seed S]` | Synthetic invoices with answer keys. |
+| `fieldwise extract <files> [--schema invoice\|file.json] [--provider gemini\|openai\|claude] [--model M] [--repairs N] [--full] [--out DIR]` | Extract and check; `--full` prints evidence, rules and stats too; `--repairs 0` turns repair off. |
+| `fieldwise generate --out DIR [--count N] [--seed S] [--errors F]` | Synthetic invoices with answer keys; `--errors` adds printed mistakes. |
 | `fieldwise schema [name]` | List built-in schemas or print one. |
 
 ## Roadmap
 
 - [x] **M1 Core extraction**: schema subset, evidence for every field, grounding checks, Gemini/OpenAI/Claude structured output, synthetic invoice generator, CLI, tests, CI
-- [ ] **M2 Validation and repair**: business rules (line items add up to the subtotal, tax + subtotal = total, dates in order) and a targeted retry when one fails
+- [x] **M2 Validation and repair**: business rules in the schema (sums, per-row products, date order), a targeted repair round that can't make results worse, "document doesn't add up" detection, invoices with printed mistakes
 - [ ] **M3 Field-level evals**: exact and normalised match per field, whole-document accuracy, cost per page, CI regression gate
 - [ ] **M4 Scans and photos**: OCR route vs vision-model route, on public receipt and form datasets
 - [ ] **M5 Confidence and review**: check that confidence means something, plus a review page where corrections become new test data
@@ -143,7 +210,7 @@ Behind the scenes every value in the schema is wrapped as `{value, page, quote}`
 ```bash
 pip install -e ".[dev]"
 ruff check src tests
-pytest -q          # 34 offline tests, no API key needed
+pytest -q          # 55 offline tests, no API key needed
 ```
 
 ## License

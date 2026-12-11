@@ -1,10 +1,10 @@
 {
-  "invoice_number": "KE827376",
+  "invoice_number": "61/26-6037",
   "invoice_date": "2026-10-09",
   "due_date": "2026-10-23",
   "vendor_name": "Kestrel Office Supply",
   "vendor_address": "41 Larkspur Road, Leeds LS2 7HD, United Kingdom",
-  "customer_name": "Fernhill Primary School",
+  "customer_name": "Pinecrest Property Management",
   "currency": "GBP",
   "line_items": [
     {
@@ -27,6 +27,7 @@
     }
   ],
   "subtotal": 1897.83,
+  "discount": null,
   "tax": 379.57,
   "total": 2277.4
 }

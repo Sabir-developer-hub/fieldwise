@@ -1,0 +1,39 @@
+{
+  "invoice_number": "SA386758",
+  "invoice_date": "2026-01-06",
+  "due_date": "2026-02-05",
+  "vendor_name": "Saffron Print House",
+  "vendor_address": "Plot 14, I-9/2, Islamabad 44000, Pakistan",
+  "customer_name": "Ironbridge Robotics",
+  "currency": "PKR",
+  "line_items": [
+    {
+      "description": "Business cards, 500 pcs",
+      "quantity": 2.0,
+      "unit_price": 4700.0,
+      "amount": 9400.0
+    },
+    {
+      "description": "A1 poster print",
+      "quantity": 3.0,
+      "unit_price": 2200.0,
+      "amount": 6600.0
+    },
+    {
+      "description": "Brochure, tri-fold, 1000 pcs",
+      "quantity": 6.0,
+      "unit_price": 27850.0,
+      "amount": 167100.0
+    },
+    {
+      "description": "Design proof revision",
+      "quantity": 8.0,
+      "unit_price": 2000.0,
+      "amount": 16000.0
+    }
+  ],
+  "subtotal": 199100.0,
+  "discount": null,
+  "tax": null,
+  "total": 199100.0
+}

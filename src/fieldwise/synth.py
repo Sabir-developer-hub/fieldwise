@@ -57,7 +57,7 @@ ITEMS = {
 CURRENCY = {"United Kingdom": ("GBP", "£"), "USA": ("USD", "$"), "Germany": ("EUR", "EUR "),
             "Pakistan": ("PKR", "Rs. "), "Netherlands": ("EUR", "EUR ")}
 TAX_RATE = {"GBP": 0.20, "USD": 0.0825, "EUR": 0.19, "PKR": 0.17}
-LAYOUTS = ("classic", "modern", "statement")
+LAYOUTS = ("classic", "modern", "statement", "detailed")
 
 
 @dataclass
@@ -67,6 +67,7 @@ class Invoice:
     vendor_lines: list[str]
     prefix: str
     tax_rate: float
+    discount_rate: float = 0.0
 
 
 def _money(v: float, layout: str) -> str:
@@ -79,10 +80,28 @@ def _money(v: float, layout: str) -> str:
 def _date(d: date, layout: str) -> str:
     return {"classic": d.strftime("%d/%m/%Y") if d.day > 12 else d.strftime("%d %b %Y"),
             "modern": d.isoformat(),
-            "statement": d.strftime("%B %d, %Y").replace(" 0", " ")}[layout]
+            "statement": d.strftime("%B %d, %Y").replace(" 0", " "),
+            "detailed": d.strftime("%d %B %Y").lstrip("0")}[layout]
 
 
-def make_invoice(seed: int) -> Invoice:
+ERRORS = ("line_math", "subtotal_sum", "total_typo")
+
+
+def _typo(v: float, r: random.Random) -> float:
+    """Swap two adjacent different digits, like a keying mistake: 1,234.56 -> 1,324.56."""
+    digits = list(f"{v:.2f}".replace(".", ""))
+    spots = [i for i in range(len(digits) - 1) if digits[i] != digits[i + 1]]
+    i = r.choice(spots)
+    digits[i], digits[i + 1] = digits[i + 1], digits[i]
+    return int("".join(digits)) / 100
+
+
+def make_invoice(seed: int, error: str | None = None) -> Invoice:
+    """A consistent invoice, or with `error` one the vendor got wrong (see ERRORS).
+
+    The answer key always holds what is printed: extraction should report the document,
+    and the rules should flag that it does not add up.
+    """
     r = random.Random(seed)
     vendor, address, kind = r.choice(VENDORS)
     code, prefix = CURRENCY[address[-1]]
@@ -91,23 +110,39 @@ def make_invoice(seed: int) -> Invoice:
     due = issued + timedelta(days=r.choice([14, 30, 45])) if r.random() < 0.75 else None
     tax_rate = TAX_RATE[code] if r.random() < 0.8 else 0.0
     items = []
-    for desc, lo, hi in r.sample(ITEMS[kind], r.randint(1, 4)):
+    if layout == "detailed":  # long invoices: repeat catalogue items as separate lots
+        picks = [r.choice(ITEMS[kind]) for _ in range(r.randint(8, 14))]
+        picks = [(f"{d}, lot {i + 1}", lo, hi) for i, (d, lo, hi) in enumerate(picks)]
+    else:
+        picks = r.sample(ITEMS[kind], r.randint(1, 4))
+    for desc, lo, hi in picks:
         hourly = "hour" in desc and r.random() < 0.5
         qty = r.choice([1.5, 2.5, 7.5, 12.5]) if hourly else float(r.randint(1, 12))
         price = round(r.uniform(lo, hi), 2) if code != "PKR" else float(r.randrange(lo, hi, 50))
         items.append({"description": desc, "quantity": qty, "unit_price": price,
                       "amount": round(qty * price, 2)})
+    if error == "line_math":  # one line's amount does not match quantity x price
+        bad = r.randrange(len(items))
+        items[bad]["amount"] = round(items[bad]["amount"] + r.choice([1.0, 10.0, 0.9]), 2)
     subtotal = round(sum(i["amount"] for i in items), 2)
-    tax = round(subtotal * tax_rate, 2)
+    if error == "subtotal_sum":  # the subtotal is not the sum of the lines
+        subtotal = round(subtotal + r.choice([10.0, 100.0]), 2)
+    discount_rate = r.choice([0.05, 0.1, 0.15]) if layout == "detailed" else 0.0
+    discount = round(subtotal * discount_rate, 2)
+    tax = round((subtotal - discount) * tax_rate, 2)
     number = {"classic": f"INV-{issued.year}-{r.randint(100, 9999):04d}",
               "modern": f"{r.randint(10, 99)}/{issued.strftime('%y')}-{r.randint(1000, 9999)}",
-              "statement": f"{vendor[:2].upper()}{r.randint(100000, 999999)}"}[layout]
+              "statement": f"{vendor[:2].upper()}{r.randint(100000, 999999)}",
+              "detailed": f"TI/{issued.year}/{r.randint(1, 999):03d}"}[layout]
     truth = {"invoice_number": number, "invoice_date": issued.isoformat(),
              "due_date": due.isoformat() if due else None, "vendor_name": vendor,
              "vendor_address": ", ".join(address), "customer_name": r.choice(CUSTOMERS),
              "currency": code, "line_items": items, "subtotal": subtotal,
-             "tax": tax if tax_rate else None, "total": round(subtotal + tax, 2)}
-    return Invoice(truth, layout, address, prefix, tax_rate)
+             "discount": discount if discount_rate else None,
+             "tax": tax if tax_rate else None, "total": round(subtotal - discount + tax, 2)}
+    if error == "total_typo":
+        truth["total"] = _typo(truth["total"], r)
+    return Invoice(truth, layout, address, prefix, tax_rate, discount_rate)
 
 
 def render_pdf(inv: Invoice, path: Path) -> None:
@@ -124,9 +159,20 @@ def render_pdf(inv: Invoice, path: Path) -> None:
         pdf.cell(0, h, text, align=align, new_x="LMARGIN", new_y="NEXT")
 
     def m(v: float) -> str:
-        return inv.prefix + _money(v, lay)
+        return ("-" if v < 0 else "") + inv.prefix + _money(abs(v), lay)
 
-    if lay == "classic":
+    if lay == "detailed":
+        line("TAX INVOICE", 18, "B", h=9)
+        line(t["vendor_name"], 11, "B")
+        line(", ".join(inv.vendor_lines), 9)
+        pdf.ln(3)
+        line(f"Invoice number   {t['invoice_number']}")
+        line(f"Date of issue    {_date(date.fromisoformat(t['invoice_date']), lay)}")
+        if t["due_date"]:
+            line(f"Payment due      {_date(date.fromisoformat(t['due_date']), lay)}")
+        line(f"Billed to        {t['customer_name']}")
+        line(f"Currency         {t['currency']}")
+    elif lay == "classic":
         line("INVOICE", 20, "B", h=10)
         line(t["vendor_name"], 12, "B")
         for a in inv.vendor_lines:
@@ -171,14 +217,25 @@ def render_pdf(inv: Invoice, path: Path) -> None:
             line(f"{q} x {it['description']} @ {m(it['unit_price'])} = {m(it['amount'])}")
     else:
         widths = (90, 20, 35, 35)
-        heads = ("Description", "Qty", "Unit price", "Amount") if lay == "classic" else \
-            ("Item", "Qty", "Rate", "Line total")
-        pdf.set_font("Helvetica", "B", 10)
-        for w, h in zip(widths, heads, strict=True):
-            pdf.cell(w, 7, h, border="B", align="L" if h in ("Description", "Item") else "R")
-        pdf.ln()
-        pdf.set_font("Helvetica", "", 10)
-        for it in t["line_items"]:
+        heads = ("Description", "Qty", "Unit price", "Amount") if lay in ("classic", "detailed") \
+            else ("Item", "Qty", "Rate", "Line total")
+
+        def header() -> None:
+            pdf.set_font("Helvetica", "B", 10)
+            for w, h in zip(widths, heads, strict=True):
+                pdf.cell(w, 7, h, border="B", align="L" if h in ("Description", "Item") else "R")
+            pdf.ln()
+            pdf.set_font("Helvetica", "", 10)
+
+        header()
+        split = len(t["line_items"]) // 2 if lay == "detailed" else None
+        for n, it in enumerate(t["line_items"]):
+            if n == split:  # the table continues on page 2, header repeated
+                line("Continued on page 2", 8, "I")
+                pdf.add_page()
+                line(f"Invoice {t['invoice_number']} (continued), page 2 of 2", 9, "I")
+                pdf.ln(2)
+                header()
             qty = f"{it['quantity']:g}"
             cells = (it["description"], qty.replace(".", ",") if lay == "modern" else qty,
                      m(it["unit_price"]),
@@ -189,10 +246,13 @@ def render_pdf(inv: Invoice, path: Path) -> None:
     pdf.ln(4)
 
     labels = {"classic": ("Subtotal", "VAT" if t["currency"] == "GBP" else "Tax", "Total Due"),
+              "detailed": ("Subtotal", "Tax", "Total payable"),
               "modern": ("Net", "VAT", "Gross total"),
               "statement": ("Sum of charges", "Sales tax", "Amount due")}[lay]
     rate = f" ({inv.tax_rate * 100:g}%)"
     rows = [(labels[0], t["subtotal"])]
+    if t["discount"] is not None:
+        rows.append((f"Discount ({inv.discount_rate * 100:g}%)", -t["discount"]))
     if t["tax"] is not None:
         rows.append((labels[1] + rate, t["tax"]))
     rows.append((labels[2], t["total"]))
@@ -203,14 +263,21 @@ def render_pdf(inv: Invoice, path: Path) -> None:
     pdf.output(str(path))
 
 
-def generate(out: Path, count: int, seed: int = 1) -> list[Path]:
+def generate(out: Path, count: int, seed: int = 1, errors: float = 0.0) -> list[Path]:
+    """Write invoices and answer keys; a fraction `errors` of them contain a printed mistake.
+
+    The kind of mistake is recorded in the answer key as "_printed_error" (keys starting
+    with "_" are not part of the schema).
+    """
     out.mkdir(parents=True, exist_ok=True)
     paths = []
     for i in range(count):
-        inv = make_invoice(seed * 1000 + i)
+        r = random.Random(seed * 7919 + i)
+        error = r.choice(ERRORS) if r.random() < errors else None
+        inv = make_invoice(seed * 1000 + i, error)
         pdf = out / f"invoice-{i + 1:03d}.pdf"
         render_pdf(inv, pdf)
-        pdf.with_suffix(".json").write_text(json.dumps(inv.truth, indent=2) + "\n",
-                                            encoding="utf-8")
+        key = {**inv.truth, **({"_printed_error": error} if error else {})}
+        pdf.with_suffix(".json").write_text(json.dumps(key, indent=2) + "\n", encoding="utf-8")
         paths.append(pdf)
     return paths

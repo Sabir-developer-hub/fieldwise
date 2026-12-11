@@ -1,5 +1,5 @@
 {
-  "invoice_number": "NO352226",
+  "invoice_number": "INV-2026-9994",
   "invoice_date": "2026-10-27",
   "due_date": "2026-11-10",
   "vendor_name": "Northgate Design Studio",
@@ -21,6 +21,7 @@
     }
   ],
   "subtotal": 17908.66,
+  "discount": null,
   "tax": null,
   "total": 17908.66
 }

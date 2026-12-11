@@ -74,7 +74,8 @@ def value_in_quote(f: Field, quote: str) -> bool:
         return False  # wrong type: reported by type_problem, never "grounded"
     if f.type in ("number", "integer"):
         nums = (parse_number(m) for m in _NUMBER.findall(quote))
-        return any(n is not None and abs(n - v) < 0.005 for n in nums)
+        # sign is a printing convention: a discount shown as -12.00 is stored as 12.0
+        return any(n is not None and abs(abs(n) - abs(v)) < 0.005 for n in nums)
     if f.format == "date":
         found = set()
         for m in _DATE.findall(quote):

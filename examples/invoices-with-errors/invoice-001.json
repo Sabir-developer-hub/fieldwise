@@ -1,0 +1,28 @@
+{
+  "invoice_number": "INV-2026-5966",
+  "invoice_date": "2026-07-09",
+  "due_date": "2026-08-08",
+  "vendor_name": "Northgate Design Studio",
+  "vendor_address": "Keizersgracht 210, 1016 DZ Amsterdam, Netherlands",
+  "customer_name": "Tamarind Health Clinic",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Brand guidelines document",
+      "quantity": 6.0,
+      "unit_price": 1145.95,
+      "amount": 6875.7
+    },
+    {
+      "description": "Stock image licence",
+      "quantity": 6.0,
+      "unit_price": 48.45,
+      "amount": 290.7
+    }
+  ],
+  "subtotal": 7166.4,
+  "discount": null,
+  "tax": 1361.62,
+  "total": 8258.02,
+  "_printed_error": "total_typo"
+}

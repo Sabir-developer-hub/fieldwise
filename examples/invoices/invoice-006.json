@@ -1,5 +1,5 @@
 {
-  "invoice_number": "INV-2026-8125",
+  "invoice_number": "33/26-2347",
   "invoice_date": "2026-07-27",
   "due_date": null,
   "vendor_name": "Bluegate Logistics Ltd",
@@ -27,6 +27,7 @@
     }
   ],
   "subtotal": 437.24,
+  "discount": null,
   "tax": null,
   "total": 437.24
 }

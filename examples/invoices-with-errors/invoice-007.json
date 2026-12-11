@@ -1,0 +1,40 @@
+{
+  "invoice_number": "SA310101",
+  "invoice_date": "2026-06-28",
+  "due_date": "2026-07-12",
+  "vendor_name": "Saffron Print House",
+  "vendor_address": "Plot 14, I-9/2, Islamabad 44000, Pakistan",
+  "customer_name": "Lakeshore Dental Group",
+  "currency": "PKR",
+  "line_items": [
+    {
+      "description": "Brochure, tri-fold, 1000 pcs",
+      "quantity": 7.0,
+      "unit_price": 25450.0,
+      "amount": 178150.0
+    },
+    {
+      "description": "A1 poster print",
+      "quantity": 1.0,
+      "unit_price": 1350.0,
+      "amount": 1350.0
+    },
+    {
+      "description": "Design proof revision",
+      "quantity": 10.0,
+      "unit_price": 2400.0,
+      "amount": 24001.0
+    },
+    {
+      "description": "Business cards, 500 pcs",
+      "quantity": 6.0,
+      "unit_price": 4600.0,
+      "amount": 27600.0
+    }
+  ],
+  "subtotal": 231101.0,
+  "discount": null,
+  "tax": null,
+  "total": 231101.0,
+  "_printed_error": "line_math"
+}

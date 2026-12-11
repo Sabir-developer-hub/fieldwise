@@ -1,0 +1,82 @@
+{
+  "invoice_number": "TI/2026/370",
+  "invoice_date": "2026-10-08",
+  "due_date": "2026-11-07",
+  "vendor_name": "Kestrel Office Supply",
+  "vendor_address": "41 Larkspur Road, Leeds LS2 7HD, United Kingdom",
+  "customer_name": "Aurora Mobile Ltd",
+  "currency": "GBP",
+  "line_items": [
+    {
+      "description": "Desk lamp, LED, lot 1",
+      "quantity": 8.0,
+      "unit_price": 31.77,
+      "amount": 254.16
+    },
+    {
+      "description": "Toner cartridge, black, lot 2",
+      "quantity": 4.0,
+      "unit_price": 107.69,
+      "amount": 430.76
+    },
+    {
+      "description": "Desk lamp, LED, lot 3",
+      "quantity": 10.0,
+      "unit_price": 59.6,
+      "amount": 596.0
+    },
+    {
+      "description": "Ergonomic office chair, lot 4",
+      "quantity": 8.0,
+      "unit_price": 225.21,
+      "amount": 1801.68
+    },
+    {
+      "description": "Desk lamp, LED, lot 5",
+      "quantity": 5.0,
+      "unit_price": 41.64,
+      "amount": 208.2
+    },
+    {
+      "description": "A4 copy paper, 5-ream box, lot 6",
+      "quantity": 8.0,
+      "unit_price": 27.29,
+      "amount": 218.32
+    },
+    {
+      "description": "A4 copy paper, 5-ream box, lot 7",
+      "quantity": 2.0,
+      "unit_price": 29.45,
+      "amount": 58.9
+    },
+    {
+      "description": "Toner cartridge, black, lot 8",
+      "quantity": 9.0,
+      "unit_price": 100.27,
+      "amount": 902.43
+    },
+    {
+      "description": "A4 copy paper, 5-ream box, lot 9",
+      "quantity": 2.0,
+      "unit_price": 35.31,
+      "amount": 70.62
+    },
+    {
+      "description": "Toner cartridge, black, lot 10",
+      "quantity": 11.0,
+      "unit_price": 79.76,
+      "amount": 877.36
+    },
+    {
+      "description": "Whiteboard markers, pack of 12, lot 11",
+      "quantity": 7.0,
+      "unit_price": 13.08,
+      "amount": 91.56
+    }
+  ],
+  "subtotal": 5519.99,
+  "discount": 828.0,
+  "tax": 938.4,
+  "total": 5630.39,
+  "_printed_error": "subtotal_sum"
+}

@@ -1,10 +1,10 @@
 {
-  "invoice_number": "51/26-9328",
+  "invoice_number": "INV-2026-0917",
   "invoice_date": "2026-11-17",
   "due_date": "2026-12-01",
   "vendor_name": "Meridian Lab Equipment",
   "vendor_address": "Industriestrasse 18, 70565 Stuttgart, Germany",
-  "customer_name": "Hollis & Grant LLP",
+  "customer_name": "Orchid Bay Hotel",
   "currency": "EUR",
   "line_items": [
     {
@@ -27,6 +27,7 @@
     }
   ],
   "subtotal": 5682.71,
+  "discount": null,
   "tax": 1079.71,
   "total": 6762.42
 }

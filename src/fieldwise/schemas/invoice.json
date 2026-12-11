@@ -1,0 +1,29 @@
+{
+  "title": "invoice",
+  "type": "object",
+  "required": ["invoice_number", "invoice_date", "vendor_name", "total"],
+  "properties": {
+    "invoice_number": {"type": "string", "description": "the invoice's own number or reference"},
+    "invoice_date": {"type": "string", "format": "date", "description": "date the invoice was issued"},
+    "due_date": {"type": "string", "format": "date", "description": "payment due date"},
+    "vendor_name": {"type": "string", "description": "company that issued the invoice"},
+    "vendor_address": {"type": "string", "description": "issuer's postal address, lines joined with ', '"},
+    "customer_name": {"type": "string", "description": "company or person being billed"},
+    "currency": {"type": "string", "description": "ISO 4217 code such as USD, EUR, GBP or PKR"},
+    "line_items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "description": {"type": "string"},
+          "quantity": {"type": "number"},
+          "unit_price": {"type": "number"},
+          "amount": {"type": "number", "description": "line total"}
+        }
+      }
+    },
+    "subtotal": {"type": "number", "description": "total before tax"},
+    "tax": {"type": "number", "description": "tax amount (VAT, GST or sales tax)"},
+    "total": {"type": "number", "description": "total amount due, tax included"}
+  }
+}

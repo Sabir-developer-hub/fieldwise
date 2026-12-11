@@ -1,0 +1,32 @@
+{
+  "invoice_number": "51/26-9328",
+  "invoice_date": "2026-11-17",
+  "due_date": "2026-12-01",
+  "vendor_name": "Meridian Lab Equipment",
+  "vendor_address": "Industriestrasse 18, 70565 Stuttgart, Germany",
+  "customer_name": "Hollis & Grant LLP",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Benchtop pH meter",
+      "quantity": 11.0,
+      "unit_price": 379.21,
+      "amount": 4171.31
+    },
+    {
+      "description": "Nitrile gloves, box of 100",
+      "quantity": 6.0,
+      "unit_price": 8.84,
+      "amount": 53.04
+    },
+    {
+      "description": "Calibration service",
+      "quantity": 6.0,
+      "unit_price": 243.06,
+      "amount": 1458.36
+    }
+  ],
+  "subtotal": 5682.71,
+  "tax": 1079.71,
+  "total": 6762.42
+}

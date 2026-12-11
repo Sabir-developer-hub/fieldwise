@@ -1,0 +1,26 @@
+{
+  "invoice_number": "28/26-2548",
+  "invoice_date": "2026-05-05",
+  "due_date": "2026-06-04",
+  "vendor_name": "Northgate Design Studio",
+  "vendor_address": "Keizersgracht 210, 1016 DZ Amsterdam, Netherlands",
+  "customer_name": "Aurora Mobile Ltd",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Logo design",
+      "quantity": 6.0,
+      "unit_price": 835.82,
+      "amount": 5014.92
+    },
+    {
+      "description": "Design hours",
+      "quantity": 1.5,
+      "unit_price": 70.44,
+      "amount": 105.66
+    }
+  ],
+  "subtotal": 5120.58,
+  "tax": 972.91,
+  "total": 6093.49
+}

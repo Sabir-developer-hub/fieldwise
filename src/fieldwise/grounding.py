@@ -10,8 +10,13 @@ due date, a number misread from a neighbouring column) without any labelled data
 document, at no extra model cost. It cannot catch a quote and value that agree but are the
 wrong field (the subtotal reported as the total); field-level evals do that.
 
+On scans and photos the page text comes from OCR, which makes mistakes ("£25.87" read as
+"f25.87", spaces dropped). There a quote that is not found exactly may still match the OCR
+text approximately: that field is "fuzzy", counted as grounded but reported separately.
+
 Statuses:
   ok                  quote found and the value is in it
+  fuzzy               the same, but the quote only approximately matches OCR text
   empty               no value: the document does not show this field (fine if optional)
   no_quote            a value without a quote: unverifiable
   quote_not_found     the quote is not in the document (invented or paraphrased)
@@ -21,11 +26,15 @@ Statuses:
 from __future__ import annotations
 
 import re
+from datetime import date
 
 from fieldwise.document import Document
-from fieldwise.schema import Field, parse_dates, parse_number
+from fieldwise.schema import _DATE_FORMATS, Field, parse_dates, parse_number
 
-GROUNDED = {"ok", "empty"}
+GROUNDED = {"ok", "fuzzy", "empty"}
+VERIFIED = {"ok", "fuzzy"}  # a value backed by text on the page
+FUZZY_MIN_SCORE = 85  # rapidfuzz partial_ratio, 0-100, on punctuation-free text
+FUZZY_MIN_LENGTH = 6  # shorter quotes must match exactly: too easy to match by chance
 
 _NUMBER = re.compile(r"\(?-?\d[\d.,]*\d\)?|\d")
 _DATE = re.compile(
@@ -67,6 +76,54 @@ def find_quote(quote: str, doc: Document, page: int | None) -> int | None:
     return None
 
 
+def _digits(text: str) -> str:
+    return re.sub(r"\D", "", text)
+
+
+def fuzzy_find_quote(quote: str, doc: Document, page: int | None) -> tuple[int, float] | None:
+    """(page, score) where the quote approximately matches the OCR text, or None.
+
+    Letters may differ (OCR noise), digits may not: "lot 3" never matches "lot 9", and a
+    number the OCR read differently from the model is left for a person to check. The
+    best-scoring page wins; on a tie, the cited page.
+    """
+    try:
+        from rapidfuzz import fuzz
+    except ImportError:  # pragma: no cover - installed with the scans extra
+        return None
+    q = _bare(quote)
+    if len(q) < FUZZY_MIN_LENGTH:
+        return None
+    found = []
+    for n, text in enumerate(doc.pages, 1):
+        t = _bare(text)
+        a = fuzz.partial_ratio_alignment(q, t)
+        # the aligned window can clip a digit at its edge: look a few characters further
+        near = t[max(0, a.dest_start - 3):a.dest_end + 3] if a else ""
+        if a and a.score >= FUZZY_MIN_SCORE and _digits(q) in _digits(near):
+            found.append((a.score, n == page, n))
+    if not found:
+        return None
+    score, _, n = max(found)
+    return n, score
+
+
+def _date_squashed(iso: str, quote: str) -> bool:
+    """The date printed in any supported format, ignoring spaces and punctuation, which
+    OCR often loses ("5May2026", "June18,2026")."""
+    try:
+        d = date.fromisoformat(iso)
+    except ValueError:
+        return False
+    q = _bare(quote)
+    for fmt in _DATE_FORMATS:
+        s = d.strftime(fmt)
+        for form in (s, re.sub(r"\b0(\d)", r"\1", s)):  # 05 May and 5 May
+            if (b := _bare(form)) and b in q:
+                return True
+    return False
+
+
 def value_in_quote(f: Field, quote: str) -> bool:
     v = f.value
     if f.type in ("number", "integer", "boolean") and not isinstance(v, (int, float)) \
@@ -80,7 +137,7 @@ def value_in_quote(f: Field, quote: str) -> bool:
         found = set()
         for m in _DATE.findall(quote):
             found |= parse_dates(re.sub(r"([A-Za-z]{3,9})\.", r"\1", m))
-        return any(d.isoformat() == v for d in found)
+        return any(d.isoformat() == v for d in found) or _date_squashed(v, quote)
     if f.type == "boolean":
         return True  # a yes/no is read from context, not copied: the quote is the evidence
     w = _words(str(v))
@@ -93,7 +150,9 @@ def check_field(f: Field, doc: Document) -> Field:
     elif not f.quote:
         f.status, f.detail = "no_quote", "a value with no quote cannot be verified"
     else:
-        found = find_quote(f.quote, doc, f.page)
+        found, fuzzy = find_quote(f.quote, doc, f.page), None
+        if found is None and doc.ocr and (approx := fuzzy_find_quote(f.quote, doc, f.page)):
+            found, fuzzy = approx
         if found is None:
             f.status, f.detail = "quote_not_found", "quote is not in the document"
         else:
@@ -101,7 +160,10 @@ def check_field(f: Field, doc: Document) -> Field:
                 f.detail = f"quote is on page {found}, not page {f.page}"
                 f.page = found
             if value_in_quote(f, f.quote):
-                f.status = "ok"
+                f.status = "ok" if fuzzy is None else "fuzzy"
+                if fuzzy is not None:
+                    f.detail = (f.detail + "; " if f.detail else "") + \
+                        f"quote matches the OCR text {fuzzy:.0f}%"
             else:
                 f.status = "value_not_in_quote"
                 f.detail = f"{f.value!r} does not appear in the quote"

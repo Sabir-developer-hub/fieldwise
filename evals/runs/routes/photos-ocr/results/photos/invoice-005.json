@@ -1,0 +1,331 @@
+{
+ "document": "invoice-005.jpg",
+ "data": {
+  "invoice_number": "INV-2026-9994",
+  "invoice_date": "2026-10-27",
+  "due_date": "2026-11-10",
+  "vendor_name": "Northgate Design Studio",
+  "vendor_address": "Keizersgracht210, 1016DZAmsterdam, Netherlands",
+  "customer_name": "PinecrestProperty Management",
+  "currency": "EUR",
+  "line_items": [
+   {
+    "description": "Logo design",
+    "quantity": 4.0,
+    "unit_price": 1234.64,
+    "amount": 4938.56
+   },
+   {
+    "description": "Brand guidelinesdocument",
+    "quantity": 5.0,
+    "unit_price": 2594.02,
+    "amount": 12970.1
+   }
+  ],
+  "subtotal": 17908.66,
+  "discount": null,
+  "tax": null,
+  "total": 17908.66
+ },
+ "fields": [
+  {
+   "path": "invoice_number",
+   "value": "INV-2026-9994",
+   "page": 1,
+   "quote": "InvoiceNo:INV-2026-9994",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "invoice_date",
+   "value": "2026-10-27",
+   "page": 1,
+   "quote": "InvoiceDate:27/10/2026",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "due_date",
+   "value": "2026-11-10",
+   "page": 1,
+   "quote": "Due Date:10 Nov 2026",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "vendor_name",
+   "value": "Northgate Design Studio",
+   "page": 1,
+   "quote": "Northgate Design Studio",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "vendor_address",
+   "value": "Keizersgracht210, 1016DZAmsterdam, Netherlands",
+   "page": 1,
+   "quote": "Keizersgracht210\n1016DZAmsterdam\nNetherlands",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "customer_name",
+   "value": "PinecrestProperty Management",
+   "page": 1,
+   "quote": "PinecrestProperty Management",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "currency",
+   "value": "EUR",
+   "page": 1,
+   "quote": "Currency:EUR",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].description",
+   "value": "Logo design",
+   "page": 1,
+   "quote": "Logo design",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].quantity",
+   "value": 4.0,
+   "page": 1,
+   "quote": "4",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].unit_price",
+   "value": 1234.64,
+   "page": 1,
+   "quote": "1,234.64",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].amount",
+   "value": 4938.56,
+   "page": 1,
+   "quote": "4,938.56",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].description",
+   "value": "Brand guidelinesdocument",
+   "page": 1,
+   "quote": "Brand guidelinesdocument",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].quantity",
+   "value": 5.0,
+   "page": 1,
+   "quote": "5",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].unit_price",
+   "value": 2594.02,
+   "page": 1,
+   "quote": "2,594.02",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].amount",
+   "value": 12970.1,
+   "page": 1,
+   "quote": "12,970.10",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "subtotal",
+   "value": 17908.66,
+   "page": 1,
+   "quote": "Subtotal:EUR 17,908.66",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "discount",
+   "value": null,
+   "page": null,
+   "quote": null,
+   "status": "empty",
+   "detail": ""
+  },
+  {
+   "path": "tax",
+   "value": null,
+   "page": null,
+   "quote": null,
+   "status": "empty",
+   "detail": ""
+  },
+  {
+   "path": "total",
+   "value": 17908.66,
+   "page": 1,
+   "quote": "Total Due:EUR 17,908.66",
+   "status": "ok",
+   "detail": ""
+  }
+ ],
+ "problems": [],
+ "rules": {
+  "checked": 5,
+  "violations": []
+ },
+ "repair": {
+  "rounds": 0,
+  "accepted": false,
+  "first_data": null,
+  "issues_before": 0,
+  "issues_after": 0
+ },
+ "stats": {
+  "model": "gemini-3.1-flash-lite",
+  "calls": 1,
+  "input_tokens": 382,
+  "output_tokens": 871,
+  "cost_usd": 0.001402,
+  "seconds": 2.88,
+  "pages": 1,
+  "fields_filled": 17,
+  "fields_grounded": 17,
+  "needs_review": 0
+ },
+ "review": [],
+ "input": {
+  "route": "ocr",
+  "pages": [
+   "INVOICE\nNorthgate Design Studio\nKeizersgracht210\n1016DZAmsterdam\nNetherlands\nInvoiceNo:INV-2026-9994\nInvoiceDate:27/10/2026\nDue Date:10 Nov 2026\nCurrency:EUR\nBill To:\nPinecrestProperty Management\nDescription\nLogo design  Qty  Unit price  Amount\nBrand guidelinesdocument  4 EUR1,234.64 EUR4,938.56\n5 EUR2,594.02 EUR12,970.10\nSubtotal:EUR 17,908.66\nTotal Due:EUR 17,908.66\nThank you foryourbusiness."
+  ]
+ },
+ "recording": [
+  {
+   "data": {
+    "invoice_number": {
+     "value": "INV-2026-9994",
+     "page": 1,
+     "quote": "InvoiceNo:INV-2026-9994"
+    },
+    "invoice_date": {
+     "value": "2026-10-27",
+     "page": 1,
+     "quote": "InvoiceDate:27/10/2026"
+    },
+    "due_date": {
+     "value": "2026-11-10",
+     "page": 1,
+     "quote": "Due Date:10 Nov 2026"
+    },
+    "vendor_name": {
+     "value": "Northgate Design Studio",
+     "page": 1,
+     "quote": "Northgate Design Studio"
+    },
+    "vendor_address": {
+     "value": "Keizersgracht210, 1016DZAmsterdam, Netherlands",
+     "page": 1,
+     "quote": "Keizersgracht210\n1016DZAmsterdam\nNetherlands"
+    },
+    "customer_name": {
+     "value": "PinecrestProperty Management",
+     "page": 1,
+     "quote": "PinecrestProperty Management"
+    },
+    "currency": {
+     "value": "EUR",
+     "page": 1,
+     "quote": "Currency:EUR"
+    },
+    "line_items": [
+     {
+      "description": {
+       "value": "Logo design",
+       "page": 1,
+       "quote": "Logo design"
+      },
+      "quantity": {
+       "value": 4,
+       "page": 1,
+       "quote": "4"
+      },
+      "unit_price": {
+       "value": 1234.64,
+       "page": 1,
+       "quote": "1,234.64"
+      },
+      "amount": {
+       "value": 4938.56,
+       "page": 1,
+       "quote": "4,938.56"
+      }
+     },
+     {
+      "description": {
+       "value": "Brand guidelinesdocument",
+       "page": 1,
+       "quote": "Brand guidelinesdocument"
+      },
+      "quantity": {
+       "value": 5,
+       "page": 1,
+       "quote": "5"
+      },
+      "unit_price": {
+       "value": 2594.02,
+       "page": 1,
+       "quote": "2,594.02"
+      },
+      "amount": {
+       "value": 12970.1,
+       "page": 1,
+       "quote": "12,970.10"
+      }
+     }
+    ],
+    "subtotal": {
+     "value": 17908.66,
+     "page": 1,
+     "quote": "Subtotal:EUR 17,908.66"
+    },
+    "discount": {
+     "value": null,
+     "page": null,
+     "quote": null
+    },
+    "tax": {
+     "value": null,
+     "page": null,
+     "quote": null
+    },
+    "total": {
+     "value": 17908.66,
+     "page": 1,
+     "quote": "Total Due:EUR 17,908.66"
+    }
+   },
+   "text": null,
+   "model": "gemini-3.1-flash-lite",
+   "usage": {
+    "input_tokens": 382,
+    "output_tokens": 871,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "seconds": 2.875
+  }
+ ]
+}

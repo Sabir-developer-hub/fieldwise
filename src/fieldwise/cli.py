@@ -9,13 +9,13 @@ import sys
 from datetime import date
 from pathlib import Path
 
-from fieldwise.document import DocumentError, load_document
+from fieldwise.document import ROUTES, Document, DocumentError, load_document
 from fieldwise.extract import Extraction, ExtractionError, extract
 from fieldwise.providers import PROVIDERS, get_provider
 from fieldwise.providers.replay import ReplayError
 from fieldwise.schema import SchemaError, builtin_names, load_schema
 
-MARK = {"ok": "ok", "empty": "--", "no_quote": "??", "quote_not_found": "XX",
+MARK = {"ok": "ok", "fuzzy": "~~", "empty": "--", "no_quote": "??", "quote_not_found": "XX",
         "value_not_in_quote": "XX"}
 
 
@@ -33,7 +33,7 @@ def load_dotenv(path: str | Path = ".env") -> None:
 
 
 def summary(x: Extraction) -> str:
-    lines = [f"{x.document}"]
+    lines = [x.document if x.route == "text" else f"{x.document} (route: {x.route})"]
     width = max((len(f.path) for f in x.fields), default=10)
     for f in x.fields:
         shown = "" if f.value is None else json.dumps(f.value, ensure_ascii=False)
@@ -52,7 +52,9 @@ def summary(x: Extraction) -> str:
         lines.append(f"  repair: {x.issues_before} issue(s) found, {x.repairs} round(s), "
                      f"{outcome}")
     cost = f"${x.cost:.5f}" if x.cost is not None else "cost unknown"
-    lines.append(f"  {len(x.filled)} fields filled, {x.grounded} grounded in the document, "
+    fuzzy = sum(f.status == "fuzzy" for f in x.fields)
+    approx = f" ({fuzzy} approximately, via OCR)" if fuzzy else ""
+    lines.append(f"  {len(x.filled)} fields filled, {x.grounded} grounded in the document{approx}, "
                  f"{len(x.needs_review)} to review | {x.model}, {x.calls} call(s), "
                  f"{x.usage.total:,} tokens, {cost}, {x.seconds:.1f}s")
     return "\n".join(lines)
@@ -60,7 +62,7 @@ def summary(x: Extraction) -> str:
 
 def cmd_extract(args) -> int:
     schema = load_schema(args.schema)
-    docs = [(path, load_document(path)) for path in args.files]  # bad input fails fast
+    docs = [(path, load_document(path, args.route)) for path in args.files]  # fail fast
     provider = get_provider(args.provider, args.model)
     out_dir = Path(args.out) if args.out else None
     if out_dir:
@@ -93,6 +95,7 @@ def cmd_eval(args) -> int:
     else:
         provider = get_provider(args.provider, args.model)
     repairs = args.repairs if args.repairs is not None else recorded.get("repairs", 1)
+    route = args.route or recorded.get("route", "auto")
 
     docs = []
     for case, doc_path, key_path in cases:
@@ -101,7 +104,7 @@ def cmd_eval(args) -> int:
         if saved and saved.is_file() and not args.fresh and not replay:
             result = json.loads(saved.read_text(encoding="utf-8"))  # resume an interrupted run
         else:
-            result = _run_case(case, doc_path, schema, repairs, provider, replay, out)
+            result = _run_case(case, doc_path, schema, repairs, route, provider, replay, out)
             if saved:
                 saved.parent.mkdir(parents=True, exist_ok=True)
                 saved.write_text(json.dumps(result, indent=1, ensure_ascii=False) + "\n",
@@ -119,7 +122,7 @@ def cmd_eval(args) -> int:
     run = {"schema": args.schema,
            "provider": recorded.get("provider", "replay") if replay else args.provider,
            "model": recorded.get("model", "replay") if replay else provider.model,
-           "repairs": repairs, "documents": [c for c, _, _ in cases],
+           "repairs": repairs, "route": route, "documents": [c for c, _, _ in cases],
            "date": recorded.get("date") if replay else date.today().isoformat()}
     title = f"fieldwise eval: {run['model']}, {len(docs)} documents"
     text = evals.report(summary, docs, title)
@@ -146,7 +149,7 @@ def cmd_eval(args) -> int:
     return 0
 
 
-def _run_case(case, doc_path, schema, repairs, provider, replay, out) -> dict:
+def _run_case(case, doc_path, schema, repairs, route, provider, replay, out) -> dict:
     from fieldwise.providers.replay import ReplayProvider
 
     if replay:
@@ -157,8 +160,13 @@ def _run_case(case, doc_path, schema, repairs, provider, replay, out) -> dict:
         if rec.get("error") and not rec.get("recording"):
             return rec  # it failed live too; nothing to replay
         provider = ReplayProvider(rec.get("recording", []), case)
+        given = rec.get("input") or {}
+        if given.get("pages") is not None:  # recorded OCR text: replay needs no OCR
+            doc = Document(doc_path.name, given["pages"], [], given["route"])
+            return extract(doc, schema, provider, repairs=repairs).to_json()
     try:
-        return extract(load_document(doc_path), schema, provider, repairs=repairs).to_json()
+        doc = load_document(doc_path, route)
+        return extract(doc, schema, provider, repairs=repairs).to_json()
     except ExtractionError as e:
         return {"document": doc_path.name, "error": str(e)}
     except Exception:
@@ -171,8 +179,10 @@ def _run_case(case, doc_path, schema, repairs, provider, replay, out) -> dict:
 def cmd_generate(args) -> int:
     from fieldwise.synth import generate
 
-    paths = generate(Path(args.out), args.count, args.seed, args.errors)
-    print(f"wrote {len(paths)} invoices (PDF + answer-key JSON) to {args.out}", file=sys.stderr)
+    paths = generate(Path(args.out), args.count, args.seed, args.errors, args.look)
+    kind = {"pdf": "digital PDFs", "scan": "scanned PDFs", "photo": "photos"}[args.look]
+    print(f"wrote {len(paths)} invoices ({kind} + answer-key JSON) to {args.out}",
+          file=sys.stderr)
     return 0
 
 
@@ -202,6 +212,9 @@ def main(argv: list[str] | None = None) -> int:
     ex.add_argument("--full", action="store_true",
                     help="print evidence and stats too, not just the data")
     ex.add_argument("--out", help="also write one full result JSON per document here")
+    ex.add_argument("--route", choices=ROUTES, default="auto",
+                    help="what the model sees: text layer, OCR text, page images, or "
+                    "images + OCR (default auto: text if the PDF has it, else vision)")
     ex.add_argument("--repairs", type=int, default=1,
                     help="repair rounds when checks fail (default 1; 0 turns repair off)")
 
@@ -213,6 +226,7 @@ def main(argv: list[str] | None = None) -> int:
                     choices=PROVIDERS)
     ev.add_argument("--model")
     ev.add_argument("--repairs", type=int, help="repair rounds (default 1)")
+    ev.add_argument("--route", choices=ROUTES, help="as for extract (default auto)")
     ev.add_argument("--out", help="save results, scores.json and report.md here; "
                     "re-running resumes")
     ev.add_argument("--fresh", action="store_true", help="with --out: redo saved documents")
@@ -230,6 +244,8 @@ def main(argv: list[str] | None = None) -> int:
     gen.add_argument("--seed", type=int, default=1)
     gen.add_argument("--errors", type=float, default=0.0,
                      help="fraction of invoices (0-1) whose printed numbers do not add up")
+    gen.add_argument("--look", choices=("pdf", "scan", "photo"), default="pdf",
+                     help="digital PDF, scanned image-only PDF, or phone photo")
 
     sc = sub.add_parser("schema", help="list built-in schemas or print one")
     sc.add_argument("name", nargs="?")

@@ -1,7 +1,8 @@
 """Structured-output providers.
 
 Every provider does one thing: send a system prompt and a document, get back a JSON
-object shaped like the given JSON Schema. Each uses its API's native mechanism
+object shaped like the given JSON Schema. Page images, when given, go with the prompt
+(scans and photos on the vision and hybrid routes). Each uses its API's native mechanism
 (Gemini response schema, OpenAI json_schema response format, Claude forced tool call),
 and all of them may still return broken JSON, which extract.py handles.
 """
@@ -9,8 +10,10 @@ and all of them may still return broken JSON, which extract.py handles.
 from __future__ import annotations
 
 import json
+from collections.abc import Sequence
 from typing import Any, Protocol
 
+from fieldwise.images import PageImage
 from fieldwise.types import Completion
 
 PROVIDERS = ("gemini", "openai", "claude")
@@ -20,7 +23,8 @@ class Provider(Protocol):
     name: str
     model: str
 
-    def complete(self, system: str, prompt: str, schema: dict) -> Completion: ...
+    def complete(self, system: str, prompt: str, schema: dict,
+                 images: Sequence[PageImage] = ()) -> Completion: ...
 
 
 def parse_object(text: str) -> dict[str, Any] | None:

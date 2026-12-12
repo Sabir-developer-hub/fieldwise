@@ -9,8 +9,10 @@ fails the build.
 from __future__ import annotations
 
 import json
+from collections.abc import Sequence
 from typing import Any
 
+from fieldwise.images import PageImage
 from fieldwise.types import Completion, Usage
 
 
@@ -26,7 +28,8 @@ class ReplayProvider:
         self.source = source
         self.model = recording[0]["model"] if recording else "replay"
 
-    def complete(self, system: str, prompt: str, schema: dict) -> Completion:
+    def complete(self, system: str, prompt: str, schema: dict,
+                 images: Sequence[PageImage] = ()) -> Completion:
         if not self.calls:
             raise ReplayError(
                 f"{self.source}: the code asked for more model calls than were recorded "

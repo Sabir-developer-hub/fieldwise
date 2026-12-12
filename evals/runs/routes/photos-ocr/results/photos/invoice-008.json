@@ -1,0 +1,1123 @@
+{
+ "document": "invoice-008.pdf",
+ "data": {
+  "invoice_number": "T/2026/212",
+  "invoice_date": "2026-05-15",
+  "due_date": null,
+  "vendor_name": "Copperleaf Catering Co.",
+  "vendor_address": "88Whatand709A",
+  "customer_name": "Aurora Mobile Ltd",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Dessert platter,lot1",
+    "quantity": 4.0,
+    "unit_price": 111.35,
+    "amount": 445.4
+   },
+   {
+    "description": "Dessertlatter,ot",
+    "quantity": 4.0,
+    "unit_price": 77.94,
+    "amount": 311.76
+   },
+   {
+    "description": "Equipmentrental,lot3",
+    "quantity": 8.0,
+    "unit_price": 130.18,
+    "amount": 1041.44
+   },
+   {
+    "description": "unchbuftgt",
+    "quantity": null,
+    "unit_price": 16.45,
+    "amount": 16.45
+   },
+   {
+    "description": "Staffing,perhour,ot",
+    "quantity": 10.0,
+    "unit_price": 38.26,
+    "amount": 382.6
+   },
+   {
+    "description": "Dessertlattr",
+    "quantity": 1.0,
+    "unit_price": 136.77,
+    "amount": 136.77
+   },
+   {
+    "description": "Equipmentrental,lot7",
+    "quantity": 11.0,
+    "unit_price": 253.27,
+    "amount": 2785.97
+   },
+   {
+    "description": "Coffeesrvicerour,lo",
+    "quantity": 1.5,
+    "unit_price": 43.08,
+    "amount": 64.62
+   },
+   {
+    "description": "Equipmentrental,lot9",
+    "quantity": 10.0,
+    "unit_price": 271.39,
+    "amount": 2713.9
+   },
+   {
+    "description": "Staffingeouro0",
+    "quantity": 1.5,
+    "unit_price": 39.33,
+    "amount": 58.99
+   }
+  ],
+  "subtotal": 7957.9,
+  "discount": 795.79,
+  "tax": 590.87,
+  "total": 7752.98
+ },
+ "fields": [
+  {
+   "path": "invoice_number",
+   "value": "T/2026/212",
+   "page": 1,
+   "quote": "InvoicenumberT/2026/212",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "invoice_date",
+   "value": "2026-05-15",
+   "page": 1,
+   "quote": "Dateof issue15May2026",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "due_date",
+   "value": null,
+   "page": null,
+   "quote": null,
+   "status": "empty",
+   "detail": ""
+  },
+  {
+   "path": "vendor_name",
+   "value": "Copperleaf Catering Co.",
+   "page": 1,
+   "quote": "Copperleaf Catering Co.",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "vendor_address",
+   "value": "88Whatand709A",
+   "page": 1,
+   "quote": "88Whatand709A",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "customer_name",
+   "value": "Aurora Mobile Ltd",
+   "page": 1,
+   "quote": "Billed to Aurora Mobile Ltd",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "currency",
+   "value": "USD",
+   "page": 1,
+   "quote": "Currency USD",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].description",
+   "value": "Dessert platter,lot1",
+   "page": 1,
+   "quote": "Dessert platter,lot1  4  $111.35  $445.40",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].quantity",
+   "value": 4.0,
+   "page": 1,
+   "quote": "Dessert platter,lot1  4  $111.35  $445.40",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].unit_price",
+   "value": 111.35,
+   "page": 1,
+   "quote": "Dessert platter,lot1  4  $111.35  $445.40",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].amount",
+   "value": 445.4,
+   "page": 1,
+   "quote": "Dessert platter,lot1  4  $111.35  $445.40",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].description",
+   "value": "Dessertlatter,ot",
+   "page": 1,
+   "quote": "Dessertlatter,ot  4  $77.94  $311.76",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].quantity",
+   "value": 4.0,
+   "page": 1,
+   "quote": "Dessertlatter,ot  4  $77.94  $311.76",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].unit_price",
+   "value": 77.94,
+   "page": 1,
+   "quote": "Dessertlatter,ot  4  $77.94  $311.76",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].amount",
+   "value": 311.76,
+   "page": 1,
+   "quote": "Dessertlatter,ot  4  $77.94  $311.76",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[2].description",
+   "value": "Equipmentrental,lot3",
+   "page": 1,
+   "quote": "Equipmentrental,lot3  8  $130.18  $1,041.44",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[2].quantity",
+   "value": 8.0,
+   "page": 1,
+   "quote": "Equipmentrental,lot3  8  $130.18  $1,041.44",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[2].unit_price",
+   "value": 130.18,
+   "page": 1,
+   "quote": "Equipmentrental,lot3  8  $130.18  $1,041.44",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[2].amount",
+   "value": 1041.44,
+   "page": 1,
+   "quote": "Equipmentrental,lot3  8  $130.18  $1,041.44",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[3].description",
+   "value": "unchbuftgt",
+   "page": 1,
+   "quote": "unchbuftgt  $16.45  $16.45",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[3].quantity",
+   "value": null,
+   "page": 1,
+   "quote": "unchbuftgt  $16.45  $16.45",
+   "status": "empty",
+   "detail": ""
+  },
+  {
+   "path": "line_items[3].unit_price",
+   "value": 16.45,
+   "page": 1,
+   "quote": "unchbuftgt  $16.45  $16.45",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[3].amount",
+   "value": 16.45,
+   "page": 1,
+   "quote": "unchbuftgt  $16.45  $16.45",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[4].description",
+   "value": "Staffing,perhour,ot",
+   "page": 1,
+   "quote": "Staffing,perhour,ot  10  $38.26  $382.60",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[4].quantity",
+   "value": 10.0,
+   "page": 1,
+   "quote": "Staffing,perhour,ot  10  $38.26  $382.60",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[4].unit_price",
+   "value": 38.26,
+   "page": 1,
+   "quote": "Staffing,perhour,ot  10  $38.26  $382.60",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[4].amount",
+   "value": 382.6,
+   "page": 1,
+   "quote": "Staffing,perhour,ot  10  $38.26  $382.60",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[5].description",
+   "value": "Dessertlattr",
+   "page": 2,
+   "quote": "Dessertlattr  1  $136.77  $136.77",
+   "status": "quote_not_found",
+   "detail": "quote is not in the document"
+  },
+  {
+   "path": "line_items[5].quantity",
+   "value": 1.0,
+   "page": 2,
+   "quote": "Dessertlattr  1  $136.77  $136.77",
+   "status": "quote_not_found",
+   "detail": "quote is not in the document"
+  },
+  {
+   "path": "line_items[5].unit_price",
+   "value": 136.77,
+   "page": 2,
+   "quote": "Dessertlattr  1  $136.77  $136.77",
+   "status": "quote_not_found",
+   "detail": "quote is not in the document"
+  },
+  {
+   "path": "line_items[5].amount",
+   "value": 136.77,
+   "page": 2,
+   "quote": "Dessertlattr  1  $136.77  $136.77",
+   "status": "quote_not_found",
+   "detail": "quote is not in the document"
+  },
+  {
+   "path": "line_items[6].description",
+   "value": "Equipmentrental,lot7",
+   "page": 2,
+   "quote": "Equipmentrental,lot7  11  $253.27  $2,785.97",
+   "status": "quote_not_found",
+   "detail": "quote is not in the document"
+  },
+  {
+   "path": "line_items[6].quantity",
+   "value": 11.0,
+   "page": 2,
+   "quote": "Equipmentrental,lot7  11  $253.27  $2,785.97",
+   "status": "quote_not_found",
+   "detail": "quote is not in the document"
+  },
+  {
+   "path": "line_items[6].unit_price",
+   "value": 253.27,
+   "page": 2,
+   "quote": "Equipmentrental,lot7  11  $253.27  $2,785.97",
+   "status": "quote_not_found",
+   "detail": "quote is not in the document"
+  },
+  {
+   "path": "line_items[6].amount",
+   "value": 2785.97,
+   "page": 2,
+   "quote": "Equipmentrental,lot7  11  $253.27  $2,785.97",
+   "status": "quote_not_found",
+   "detail": "quote is not in the document"
+  },
+  {
+   "path": "line_items[7].description",
+   "value": "Coffeesrvicerour,lo",
+   "page": 2,
+   "quote": "Coffeesrvicerour,lo  1.5  $43.08  $64.62",
+   "status": "quote_not_found",
+   "detail": "quote is not in the document"
+  },
+  {
+   "path": "line_items[7].quantity",
+   "value": 1.5,
+   "page": 2,
+   "quote": "Coffeesrvicerour,lo  1.5  $43.08  $64.62",
+   "status": "quote_not_found",
+   "detail": "quote is not in the document"
+  },
+  {
+   "path": "line_items[7].unit_price",
+   "value": 43.08,
+   "page": 2,
+   "quote": "Coffeesrvicerour,lo  1.5  $43.08  $64.62",
+   "status": "quote_not_found",
+   "detail": "quote is not in the document"
+  },
+  {
+   "path": "line_items[7].amount",
+   "value": 64.62,
+   "page": 2,
+   "quote": "Coffeesrvicerour,lo  1.5  $43.08  $64.62",
+   "status": "quote_not_found",
+   "detail": "quote is not in the document"
+  },
+  {
+   "path": "line_items[8].description",
+   "value": "Equipmentrental,lot9",
+   "page": 2,
+   "quote": "Equipmentrental,lot9  10  $271.39  $2,713.90",
+   "status": "quote_not_found",
+   "detail": "quote is not in the document"
+  },
+  {
+   "path": "line_items[8].quantity",
+   "value": 10.0,
+   "page": 2,
+   "quote": "Equipmentrental,lot9  10  $271.39  $2,713.90",
+   "status": "quote_not_found",
+   "detail": "quote is not in the document"
+  },
+  {
+   "path": "line_items[8].unit_price",
+   "value": 271.39,
+   "page": 2,
+   "quote": "Equipmentrental,lot9  10  $271.39  $2,713.90",
+   "status": "quote_not_found",
+   "detail": "quote is not in the document"
+  },
+  {
+   "path": "line_items[8].amount",
+   "value": 2713.9,
+   "page": 2,
+   "quote": "Equipmentrental,lot9  10  $271.39  $2,713.90",
+   "status": "quote_not_found",
+   "detail": "quote is not in the document"
+  },
+  {
+   "path": "line_items[9].description",
+   "value": "Staffingeouro0",
+   "page": 2,
+   "quote": "Staffingeouro0  1.5  $39.33  $58.99",
+   "status": "quote_not_found",
+   "detail": "quote is not in the document"
+  },
+  {
+   "path": "line_items[9].quantity",
+   "value": 1.5,
+   "page": 2,
+   "quote": "Staffingeouro0  1.5  $39.33  $58.99",
+   "status": "quote_not_found",
+   "detail": "quote is not in the document"
+  },
+  {
+   "path": "line_items[9].unit_price",
+   "value": 39.33,
+   "page": 2,
+   "quote": "Staffingeouro0  1.5  $39.33  $58.99",
+   "status": "quote_not_found",
+   "detail": "quote is not in the document"
+  },
+  {
+   "path": "line_items[9].amount",
+   "value": 58.99,
+   "page": 2,
+   "quote": "Staffingeouro0  1.5  $39.33  $58.99",
+   "status": "quote_not_found",
+   "detail": "quote is not in the document"
+  },
+  {
+   "path": "subtotal",
+   "value": 7957.9,
+   "page": 2,
+   "quote": "Subtotal:$7,957.90",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "discount",
+   "value": 795.79,
+   "page": 2,
+   "quote": "Discount(10%):-$795.79",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "tax",
+   "value": 590.87,
+   "page": 2,
+   "quote": "Tax(8.25%):$590.87",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "total",
+   "value": 7752.98,
+   "page": 2,
+   "quote": "Totalpayable:$7,752.98",
+   "status": "ok",
+   "detail": ""
+  }
+ ],
+ "problems": [],
+ "rules": {
+  "checked": 11,
+  "violations": []
+ },
+ "repair": {
+  "rounds": 1,
+  "accepted": false,
+  "first_data": null,
+  "issues_before": 20,
+  "issues_after": 20
+ },
+ "stats": {
+  "model": "gemini-3.1-flash-lite",
+  "calls": 2,
+  "input_tokens": 5372,
+  "output_tokens": 5936,
+  "cost_usd": 0.010247,
+  "seconds": 12.31,
+  "pages": 2,
+  "fields_filled": 49,
+  "fields_grounded": 29,
+  "needs_review": 20
+ },
+ "review": [
+  "line_items[5].description",
+  "line_items[5].quantity",
+  "line_items[5].unit_price",
+  "line_items[5].amount",
+  "line_items[6].description",
+  "line_items[6].quantity",
+  "line_items[6].unit_price",
+  "line_items[6].amount",
+  "line_items[7].description",
+  "line_items[7].quantity",
+  "line_items[7].unit_price",
+  "line_items[7].amount",
+  "line_items[8].description",
+  "line_items[8].quantity",
+  "line_items[8].unit_price",
+  "line_items[8].amount",
+  "line_items[9].description",
+  "line_items[9].quantity",
+  "line_items[9].unit_price",
+  "line_items[9].amount"
+ ],
+ "input": {
+  "route": "ocr",
+  "pages": [
+   "TAX INVOICE\nCopperleaf Catering Co.\n88Whatand709A\nInvoicenumberT/2026/212\nDateof issue15May2026\nBilled to Aurora Mobile Ltd\nCurrency USD\nDescription  Qty  Unit price  Amount\nDessert platter,lot1  4  $111.35  $445.40\nDessertlatter,ot  4  $77.94  $311.76\nEquipmentrental,lot3  8  $130.18  $1,041.44\nunchbuftgt  $16.45  $16.45\nStaffing,perhour,ot  10  $38.26  $382.60\nContinued on page2",
+   "InvoiceT/2026/212（continued）.page2of2  Unit price  Amount\nDescription  Qty  $136.77  $136.77\nDessertlattr  1  $253.27  $2,785.97\nEquipmentrental,lot7  11  $43.08  $64.62\nCoffeesrvicerour,lo  1.5  $271.39  $2,713.90\n10\nEquipmentrental,lot9  1.5  $39.33  $58.99\nStaffingeouro0  Subtotal:$7,957.90\nDiscount(10%):-$795.79\nTax(8.25%):$590.87\nTotalpayable:$7,752.98\nThank you foryourbusiness."
+  ]
+ },
+ "recording": [
+  {
+   "data": {
+    "invoice_number": {
+     "value": "T/2026/212",
+     "page": 1,
+     "quote": "InvoicenumberT/2026/212"
+    },
+    "invoice_date": {
+     "value": "2026-05-15",
+     "page": 1,
+     "quote": "Dateof issue15May2026"
+    },
+    "due_date": {
+     "value": null,
+     "page": null,
+     "quote": null
+    },
+    "vendor_name": {
+     "value": "Copperleaf Catering Co.",
+     "page": 1,
+     "quote": "Copperleaf Catering Co."
+    },
+    "vendor_address": {
+     "value": "88Whatand709A",
+     "page": 1,
+     "quote": "88Whatand709A"
+    },
+    "customer_name": {
+     "value": "Aurora Mobile Ltd",
+     "page": 1,
+     "quote": "Billed to Aurora Mobile Ltd"
+    },
+    "currency": {
+     "value": "USD",
+     "page": 1,
+     "quote": "Currency USD"
+    },
+    "line_items": [
+     {
+      "description": {
+       "value": "Dessert platter,lot1",
+       "page": 1,
+       "quote": "Dessert platter,lot1  4  $111.35  $445.40"
+      },
+      "quantity": {
+       "value": 4,
+       "page": 1,
+       "quote": "Dessert platter,lot1  4  $111.35  $445.40"
+      },
+      "unit_price": {
+       "value": 111.35,
+       "page": 1,
+       "quote": "Dessert platter,lot1  4  $111.35  $445.40"
+      },
+      "amount": {
+       "value": 445.4,
+       "page": 1,
+       "quote": "Dessert platter,lot1  4  $111.35  $445.40"
+      }
+     },
+     {
+      "description": {
+       "value": "Dessertlatter,ot",
+       "page": 1,
+       "quote": "Dessertlatter,ot  4  $77.94  $311.76"
+      },
+      "quantity": {
+       "value": 4,
+       "page": 1,
+       "quote": "Dessertlatter,ot  4  $77.94  $311.76"
+      },
+      "unit_price": {
+       "value": 77.94,
+       "page": 1,
+       "quote": "Dessertlatter,ot  4  $77.94  $311.76"
+      },
+      "amount": {
+       "value": 311.76,
+       "page": 1,
+       "quote": "Dessertlatter,ot  4  $77.94  $311.76"
+      }
+     },
+     {
+      "description": {
+       "value": "Equipmentrental,lot3",
+       "page": 1,
+       "quote": "Equipmentrental,lot3  8  $130.18  $1,041.44"
+      },
+      "quantity": {
+       "value": 8,
+       "page": 1,
+       "quote": "Equipmentrental,lot3  8  $130.18  $1,041.44"
+      },
+      "unit_price": {
+       "value": 130.18,
+       "page": 1,
+       "quote": "Equipmentrental,lot3  8  $130.18  $1,041.44"
+      },
+      "amount": {
+       "value": 1041.44,
+       "page": 1,
+       "quote": "Equipmentrental,lot3  8  $130.18  $1,041.44"
+      }
+     },
+     {
+      "description": {
+       "value": "unchbuftgt",
+       "page": 1,
+       "quote": "unchbuftgt  $16.45  $16.45"
+      },
+      "quantity": {
+       "value": null,
+       "page": 1,
+       "quote": "unchbuftgt  $16.45  $16.45"
+      },
+      "unit_price": {
+       "value": 16.45,
+       "page": 1,
+       "quote": "unchbuftgt  $16.45  $16.45"
+      },
+      "amount": {
+       "value": 16.45,
+       "page": 1,
+       "quote": "unchbuftgt  $16.45  $16.45"
+      }
+     },
+     {
+      "description": {
+       "value": "Staffing,perhour,ot",
+       "page": 1,
+       "quote": "Staffing,perhour,ot  10  $38.26  $382.60"
+      },
+      "quantity": {
+       "value": 10,
+       "page": 1,
+       "quote": "Staffing,perhour,ot  10  $38.26  $382.60"
+      },
+      "unit_price": {
+       "value": 38.26,
+       "page": 1,
+       "quote": "Staffing,perhour,ot  10  $38.26  $382.60"
+      },
+      "amount": {
+       "value": 382.6,
+       "page": 1,
+       "quote": "Staffing,perhour,ot  10  $38.26  $382.60"
+      }
+     },
+     {
+      "description": {
+       "value": "Dessertlattr",
+       "page": 2,
+       "quote": "Dessertlattr  1  $136.77  $136.77"
+      },
+      "quantity": {
+       "value": 1,
+       "page": 2,
+       "quote": "Dessertlattr  1  $136.77  $136.77"
+      },
+      "unit_price": {
+       "value": 136.77,
+       "page": 2,
+       "quote": "Dessertlattr  1  $136.77  $136.77"
+      },
+      "amount": {
+       "value": 136.77,
+       "page": 2,
+       "quote": "Dessertlattr  1  $136.77  $136.77"
+      }
+     },
+     {
+      "description": {
+       "value": "Equipmentrental,lot7",
+       "page": 2,
+       "quote": "Equipmentrental,lot7  11  $253.27  $2,785.97"
+      },
+      "quantity": {
+       "value": 11,
+       "page": 2,
+       "quote": "Equipmentrental,lot7  11  $253.27  $2,785.97"
+      },
+      "unit_price": {
+       "value": 253.27,
+       "page": 2,
+       "quote": "Equipmentrental,lot7  11  $253.27  $2,785.97"
+      },
+      "amount": {
+       "value": 2785.97,
+       "page": 2,
+       "quote": "Equipmentrental,lot7  11  $253.27  $2,785.97"
+      }
+     },
+     {
+      "description": {
+       "value": "Coffeesrvicerour,lo",
+       "page": 2,
+       "quote": "Coffeesrvicerour,lo  1.5  $43.08  $64.62"
+      },
+      "quantity": {
+       "value": 1.5,
+       "page": 2,
+       "quote": "Coffeesrvicerour,lo  1.5  $43.08  $64.62"
+      },
+      "unit_price": {
+       "value": 43.08,
+       "page": 2,
+       "quote": "Coffeesrvicerour,lo  1.5  $43.08  $64.62"
+      },
+      "amount": {
+       "value": 64.62,
+       "page": 2,
+       "quote": "Coffeesrvicerour,lo  1.5  $43.08  $64.62"
+      }
+     },
+     {
+      "description": {
+       "value": "Equipmentrental,lot9",
+       "page": 2,
+       "quote": "Equipmentrental,lot9  10  $271.39  $2,713.90"
+      },
+      "quantity": {
+       "value": 10,
+       "page": 2,
+       "quote": "Equipmentrental,lot9  10  $271.39  $2,713.90"
+      },
+      "unit_price": {
+       "value": 271.39,
+       "page": 2,
+       "quote": "Equipmentrental,lot9  10  $271.39  $2,713.90"
+      },
+      "amount": {
+       "value": 2713.9,
+       "page": 2,
+       "quote": "Equipmentrental,lot9  10  $271.39  $2,713.90"
+      }
+     },
+     {
+      "description": {
+       "value": "Staffingeouro0",
+       "page": 2,
+       "quote": "Staffingeouro0  1.5  $39.33  $58.99"
+      },
+      "quantity": {
+       "value": 1.5,
+       "page": 2,
+       "quote": "Staffingeouro0  1.5  $39.33  $58.99"
+      },
+      "unit_price": {
+       "value": 39.33,
+       "page": 2,
+       "quote": "Staffingeouro0  1.5  $39.33  $58.99"
+      },
+      "amount": {
+       "value": 58.99,
+       "page": 2,
+       "quote": "Staffingeouro0  1.5  $39.33  $58.99"
+      }
+     }
+    ],
+    "subtotal": {
+     "value": 7957.9,
+     "page": 2,
+     "quote": "Subtotal:$7,957.90"
+    },
+    "discount": {
+     "value": 795.79,
+     "page": 2,
+     "quote": "Discount(10%):-$795.79"
+    },
+    "tax": {
+     "value": 590.87,
+     "page": 2,
+     "quote": "Tax(8.25%):$590.87"
+    },
+    "total": {
+     "value": 7752.98,
+     "page": 2,
+     "quote": "Totalpayable:$7,752.98"
+    }
+   },
+   "text": null,
+   "model": "gemini-3.1-flash-lite",
+   "usage": {
+    "input_tokens": 619,
+    "output_tokens": 2970,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "seconds": 5.828
+  },
+  {
+   "data": {
+    "invoice_number": {
+     "value": "T/2026/212",
+     "page": 1,
+     "quote": "InvoicenumberT/2026/212"
+    },
+    "invoice_date": {
+     "value": "2026-05-15",
+     "page": 1,
+     "quote": "Dateof issue15May2026"
+    },
+    "due_date": {
+     "value": null,
+     "page": null,
+     "quote": null
+    },
+    "vendor_name": {
+     "value": "Copperleaf Catering Co.",
+     "page": 1,
+     "quote": "Copperleaf Catering Co."
+    },
+    "vendor_address": {
+     "value": "88Whatand709A",
+     "page": 1,
+     "quote": "88Whatand709A"
+    },
+    "customer_name": {
+     "value": "Aurora Mobile Ltd",
+     "page": 1,
+     "quote": "Billed to Aurora Mobile Ltd"
+    },
+    "currency": {
+     "value": "USD",
+     "page": 1,
+     "quote": "Currency USD"
+    },
+    "line_items": [
+     {
+      "description": {
+       "value": "Dessert platter,lot1",
+       "page": 1,
+       "quote": "Dessert platter,lot1  4  $111.35  $445.40"
+      },
+      "quantity": {
+       "value": 4,
+       "page": 1,
+       "quote": "Dessert platter,lot1  4  $111.35  $445.40"
+      },
+      "unit_price": {
+       "value": 111.35,
+       "page": 1,
+       "quote": "Dessert platter,lot1  4  $111.35  $445.40"
+      },
+      "amount": {
+       "value": 445.4,
+       "page": 1,
+       "quote": "Dessert platter,lot1  4  $111.35  $445.40"
+      }
+     },
+     {
+      "description": {
+       "value": "Dessertlatter,ot",
+       "page": 1,
+       "quote": "Dessertlatter,ot  4  $77.94  $311.76"
+      },
+      "quantity": {
+       "value": 4,
+       "page": 1,
+       "quote": "Dessertlatter,ot  4  $77.94  $311.76"
+      },
+      "unit_price": {
+       "value": 77.94,
+       "page": 1,
+       "quote": "Dessertlatter,ot  4  $77.94  $311.76"
+      },
+      "amount": {
+       "value": 311.76,
+       "page": 1,
+       "quote": "Dessertlatter,ot  4  $77.94  $311.76"
+      }
+     },
+     {
+      "description": {
+       "value": "Equipmentrental,lot3",
+       "page": 1,
+       "quote": "Equipmentrental,lot3  8  $130.18  $1,041.44"
+      },
+      "quantity": {
+       "value": 8,
+       "page": 1,
+       "quote": "Equipmentrental,lot3  8  $130.18  $1,041.44"
+      },
+      "unit_price": {
+       "value": 130.18,
+       "page": 1,
+       "quote": "Equipmentrental,lot3  8  $130.18  $1,041.44"
+      },
+      "amount": {
+       "value": 1041.44,
+       "page": 1,
+       "quote": "Equipmentrental,lot3  8  $130.18  $1,041.44"
+      }
+     },
+     {
+      "description": {
+       "value": "unchbuftgt",
+       "page": 1,
+       "quote": "unchbuftgt  $16.45  $16.45"
+      },
+      "quantity": {
+       "value": null,
+       "page": 1,
+       "quote": "unchbuftgt  $16.45  $16.45"
+      },
+      "unit_price": {
+       "value": 16.45,
+       "page": 1,
+       "quote": "unchbuftgt  $16.45  $16.45"
+      },
+      "amount": {
+       "value": 16.45,
+       "page": 1,
+       "quote": "unchbuftgt  $16.45  $16.45"
+      }
+     },
+     {
+      "description": {
+       "value": "Staffing,perhour,ot",
+       "page": 1,
+       "quote": "Staffing,perhour,ot  10  $38.26  $382.60"
+      },
+      "quantity": {
+       "value": 10,
+       "page": 1,
+       "quote": "Staffing,perhour,ot  10  $38.26  $382.60"
+      },
+      "unit_price": {
+       "value": 38.26,
+       "page": 1,
+       "quote": "Staffing,perhour,ot  10  $38.26  $382.60"
+      },
+      "amount": {
+       "value": 382.6,
+       "page": 1,
+       "quote": "Staffing,perhour,ot  10  $38.26  $382.60"
+      }
+     },
+     {
+      "description": {
+       "value": "Dessertlattr",
+       "page": 2,
+       "quote": "Dessertlattr  1  $136.77  $136.77"
+      },
+      "quantity": {
+       "value": 1,
+       "page": 2,
+       "quote": "Dessertlattr  1  $136.77  $136.77"
+      },
+      "unit_price": {
+       "value": 136.77,
+       "page": 2,
+       "quote": "Dessertlattr  1  $136.77  $136.77"
+      },
+      "amount": {
+       "value": 136.77,
+       "page": 2,
+       "quote": "Dessertlattr  1  $136.77  $136.77"
+      }
+     },
+     {
+      "description": {
+       "value": "Equipmentrental,lot7",
+       "page": 2,
+       "quote": "Equipmentrental,lot7  11  $253.27  $2,785.97"
+      },
+      "quantity": {
+       "value": 11,
+       "page": 2,
+       "quote": "Equipmentrental,lot7  11  $253.27  $2,785.97"
+      },
+      "unit_price": {
+       "value": 253.27,
+       "page": 2,
+       "quote": "Equipmentrental,lot7  11  $253.27  $2,785.97"
+      },
+      "amount": {
+       "value": 2785.97,
+       "page": 2,
+       "quote": "Equipmentrental,lot7  11  $253.27  $2,785.97"
+      }
+     },
+     {
+      "description": {
+       "value": "Coffeesrvicerour,lo",
+       "page": 2,
+       "quote": "Coffeesrvicerour,lo  1.5  $43.08  $64.62"
+      },
+      "quantity": {
+       "value": 1.5,
+       "page": 2,
+       "quote": "Coffeesrvicerour,lo  1.5  $43.08  $64.62"
+      },
+      "unit_price": {
+       "value": 43.08,
+       "page": 2,
+       "quote": "Coffeesrvicerour,lo  1.5  $43.08  $64.62"
+      },
+      "amount": {
+       "value": 64.62,
+       "page": 2,
+       "quote": "Coffeesrvicerour,lo  1.5  $43.08  $64.62"
+      }
+     },
+     {
+      "description": {
+       "value": "Equipmentrental,lot9",
+       "page": 2,
+       "quote": "Equipmentrental,lot9  10  $271.39  $2,713.90"
+      },
+      "quantity": {
+       "value": 10,
+       "page": 2,
+       "quote": "Equipmentrental,lot9  10  $271.39  $2,713.90"
+      },
+      "unit_price": {
+       "value": 271.39,
+       "page": 2,
+       "quote": "Equipmentrental,lot9  10  $271.39  $2,713.90"
+      },
+      "amount": {
+       "value": 2713.9,
+       "page": 2,
+       "quote": "Equipmentrental,lot9  10  $271.39  $2,713.90"
+      }
+     },
+     {
+      "description": {
+       "value": "Staffingeouro0",
+       "page": 2,
+       "quote": "Staffingeouro0  1.5  $39.33  $58.99"
+      },
+      "quantity": {
+       "value": 1.5,
+       "page": 2,
+       "quote": "Staffingeouro0  1.5  $39.33  $58.99"
+      },
+      "unit_price": {
+       "value": 39.33,
+       "page": 2,
+       "quote": "Staffingeouro0  1.5  $39.33  $58.99"
+      },
+      "amount": {
+       "value": 58.99,
+       "page": 2,
+       "quote": "Staffingeouro0  1.5  $39.33  $58.99"
+      }
+     }
+    ],
+    "subtotal": {
+     "value": 7957.9,
+     "page": 2,
+     "quote": "Subtotal:$7,957.90"
+    },
+    "discount": {
+     "value": 795.79,
+     "page": 2,
+     "quote": "Discount(10%):-$795.79"
+    },
+    "tax": {
+     "value": 590.87,
+     "page": 2,
+     "quote": "Tax(8.25%):$590.87"
+    },
+    "total": {
+     "value": 7752.98,
+     "page": 2,
+     "quote": "Totalpayable:$7,752.98"
+    }
+   },
+   "text": null,
+   "model": "gemini-3.1-flash-lite",
+   "usage": {
+    "input_tokens": 4753,
+    "output_tokens": 2966,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "seconds": 6.485
+  }
+ ]
+}

@@ -1,0 +1,448 @@
+{
+ "document": "invoice-011.jpg",
+ "data": {
+  "invoice_number": "QU201424",
+  "invoice_date": "2026-05-24",
+  "due_date": null,
+  "vendor_name": "Quartzline Software Inc.",
+  "vendor_address": "2200CedarAvenue,Suite400,Austin,TX78701,USA",
+  "customer_name": "lronbridge Robotics",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "APIplatform subscription,monthly",
+    "quantity": 12.0,
+    "unit_price": 759.78,
+    "amount": 9117.36
+   },
+   {
+    "description": "Additionaluser seats",
+    "quantity": 1.0,
+    "unit_price": 28.32,
+    "amount": 28.32
+   }
+  ],
+  "subtotal": 9145.68,
+  "discount": null,
+  "tax": null,
+  "total": 9145.68
+ },
+ "fields": [
+  {
+   "path": "invoice_number",
+   "value": "QU201424",
+   "page": 1,
+   "quote": "Reference:QU201424",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "invoice_date",
+   "value": "2026-05-24",
+   "page": 1,
+   "quote": "Billing date:May24,2026",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "due_date",
+   "value": null,
+   "page": null,
+   "quote": null,
+   "status": "empty",
+   "detail": ""
+  },
+  {
+   "path": "vendor_name",
+   "value": "Quartzline Software Inc.",
+   "page": 1,
+   "quote": "Quartzline Software Inc.",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "vendor_address",
+   "value": "2200CedarAvenue,Suite400,Austin,TX78701,USA",
+   "page": 1,
+   "quote": "2200CedarAvenue,Suite400\nAustin,TX78701\nUSA",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "customer_name",
+   "value": "lronbridge Robotics",
+   "page": 1,
+   "quote": "Customer:lronbridge Robotics",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "currency",
+   "value": "USD",
+   "page": 1,
+   "quote": "Amounts inUSD",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].description",
+   "value": "APIplatform subscription,monthly",
+   "page": 1,
+   "quote": "12×APIplatform subscription,monthly",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].quantity",
+   "value": 12.0,
+   "page": 1,
+   "quote": "12×",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].unit_price",
+   "value": 759.78,
+   "page": 1,
+   "quote": "@$759.78",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].amount",
+   "value": 9117.36,
+   "page": 1,
+   "quote": "=$9.117.36",
+   "status": "value_not_in_quote",
+   "detail": "9117.36 does not appear in the quote"
+  },
+  {
+   "path": "line_items[1].description",
+   "value": "Additionaluser seats",
+   "page": 1,
+   "quote": "1xAdditionaluser seats",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].quantity",
+   "value": 1.0,
+   "page": 1,
+   "quote": "1x",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].unit_price",
+   "value": 28.32,
+   "page": 1,
+   "quote": "@$28.32",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].amount",
+   "value": 28.32,
+   "page": 1,
+   "quote": "=$28.32",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "subtotal",
+   "value": 9145.68,
+   "page": 1,
+   "quote": "Sum of charges:s9.145.68",
+   "status": "value_not_in_quote",
+   "detail": "9145.68 does not appear in the quote"
+  },
+  {
+   "path": "discount",
+   "value": null,
+   "page": null,
+   "quote": null,
+   "status": "empty",
+   "detail": ""
+  },
+  {
+   "path": "tax",
+   "value": null,
+   "page": null,
+   "quote": null,
+   "status": "empty",
+   "detail": ""
+  },
+  {
+   "path": "total",
+   "value": 9145.68,
+   "page": 1,
+   "quote": "Amount due:S9,145.68",
+   "status": "ok",
+   "detail": ""
+  }
+ ],
+ "problems": [],
+ "rules": {
+  "checked": 4,
+  "violations": []
+ },
+ "repair": {
+  "rounds": 1,
+  "accepted": false,
+  "first_data": null,
+  "issues_before": 2,
+  "issues_after": 2
+ },
+ "stats": {
+  "model": "gemini-3.1-flash-lite",
+  "calls": 2,
+  "input_tokens": 1762,
+  "output_tokens": 1714,
+  "cost_usd": 0.0030115,
+  "seconds": 4.42,
+  "pages": 1,
+  "fields_filled": 16,
+  "fields_grounded": 14,
+  "needs_review": 2
+ },
+ "review": [
+  "line_items[0].amount",
+  "subtotal"
+ ],
+ "input": {
+  "route": "ocr",
+  "pages": [
+   "Quartzline Software Inc.\n2200CedarAvenue,Suite400\nAustin,TX78701\nUSA\nSTATEMENTOF CHARGES\nReference:QU201424\nBilling date:May24,2026\nCustomer:lronbridge Robotics\nAmounts inUSD\n12×APIplatform subscription,monthly @$759.78=$9.117.36\n1xAdditionaluser seats @$28.32=$28.32\nSum of charges:s9.145.68\nAmount due:S9,145.68\nThank you for your business."
+  ]
+ },
+ "recording": [
+  {
+   "data": {
+    "invoice_number": {
+     "value": "QU201424",
+     "page": 1,
+     "quote": "Reference:QU201424"
+    },
+    "invoice_date": {
+     "value": "2026-05-24",
+     "page": 1,
+     "quote": "Billing date:May24,2026"
+    },
+    "due_date": {
+     "value": null,
+     "page": null,
+     "quote": null
+    },
+    "vendor_name": {
+     "value": "Quartzline Software Inc.",
+     "page": 1,
+     "quote": "Quartzline Software Inc."
+    },
+    "vendor_address": {
+     "value": "2200CedarAvenue,Suite400,Austin,TX78701,USA",
+     "page": 1,
+     "quote": "2200CedarAvenue,Suite400\nAustin,TX78701\nUSA"
+    },
+    "customer_name": {
+     "value": "lronbridge Robotics",
+     "page": 1,
+     "quote": "Customer:lronbridge Robotics"
+    },
+    "currency": {
+     "value": "USD",
+     "page": 1,
+     "quote": "Amounts inUSD"
+    },
+    "line_items": [
+     {
+      "description": {
+       "value": "APIplatform subscription,monthly",
+       "page": 1,
+       "quote": "12×APIplatform subscription,monthly"
+      },
+      "quantity": {
+       "value": 12,
+       "page": 1,
+       "quote": "12×"
+      },
+      "unit_price": {
+       "value": 759.78,
+       "page": 1,
+       "quote": "@$759.78"
+      },
+      "amount": {
+       "value": 9117.36,
+       "page": 1,
+       "quote": "=$9.117.36"
+      }
+     },
+     {
+      "description": {
+       "value": "Additionaluser seats",
+       "page": 1,
+       "quote": "1xAdditionaluser seats"
+      },
+      "quantity": {
+       "value": 1,
+       "page": 1,
+       "quote": "1x"
+      },
+      "unit_price": {
+       "value": 28.32,
+       "page": 1,
+       "quote": "@$28.32"
+      },
+      "amount": {
+       "value": 28.32,
+       "page": 1,
+       "quote": "=$28.32"
+      }
+     }
+    ],
+    "subtotal": {
+     "value": 9145.68,
+     "page": 1,
+     "quote": "Sum of charges:s9.145.68"
+    },
+    "discount": {
+     "value": null,
+     "page": null,
+     "quote": null
+    },
+    "tax": {
+     "value": null,
+     "page": null,
+     "quote": null
+    },
+    "total": {
+     "value": 9145.68,
+     "page": 1,
+     "quote": "Amount due:S9,145.68"
+    }
+   },
+   "text": null,
+   "model": "gemini-3.1-flash-lite",
+   "usage": {
+    "input_tokens": 355,
+    "output_tokens": 852,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "seconds": 2.25
+  },
+  {
+   "data": {
+    "invoice_number": {
+     "value": "QU201424",
+     "page": 1,
+     "quote": "Reference:QU201424"
+    },
+    "invoice_date": {
+     "value": "2026-05-24",
+     "page": 1,
+     "quote": "Billing date:May24,2026"
+    },
+    "due_date": {
+     "value": null,
+     "page": null,
+     "quote": null
+    },
+    "vendor_name": {
+     "value": "Quartzline Software Inc.",
+     "page": 1,
+     "quote": "Quartzline Software Inc."
+    },
+    "vendor_address": {
+     "value": "2200CedarAvenue,Suite400,Austin,TX78701,USA",
+     "page": 1,
+     "quote": "2200CedarAvenue,Suite400\nAustin,TX78701\nUSA"
+    },
+    "customer_name": {
+     "value": "lronbridge Robotics",
+     "page": 1,
+     "quote": "Customer:lronbridge Robotics"
+    },
+    "currency": {
+     "value": "USD",
+     "page": 1,
+     "quote": "Amounts inUSD"
+    },
+    "line_items": [
+     {
+      "description": {
+       "value": "APIplatform subscription,monthly",
+       "page": 1,
+       "quote": "12×APIplatform subscription,monthly"
+      },
+      "quantity": {
+       "value": 12,
+       "page": 1,
+       "quote": "12×"
+      },
+      "unit_price": {
+       "value": 759.78,
+       "page": 1,
+       "quote": "@$759.78"
+      },
+      "amount": {
+       "value": 9117.36,
+       "page": 1,
+       "quote": "=$9.117.36"
+      }
+     },
+     {
+      "description": {
+       "value": "Additionaluser seats",
+       "page": 1,
+       "quote": "1xAdditionaluser seats"
+      },
+      "quantity": {
+       "value": 1,
+       "page": 1,
+       "quote": "1x"
+      },
+      "unit_price": {
+       "value": 28.32,
+       "page": 1,
+       "quote": "@$28.32"
+      },
+      "amount": {
+       "value": 28.32,
+       "page": 1,
+       "quote": "=$28.32"
+      }
+     }
+    ],
+    "subtotal": {
+     "value": 9145.68,
+     "page": 1,
+     "quote": "Sum of charges:s9.145.68"
+    },
+    "discount": {
+     "value": null,
+     "page": null,
+     "quote": null
+    },
+    "tax": {
+     "value": null,
+     "page": null,
+     "quote": null
+    },
+    "total": {
+     "value": 9145.68,
+     "page": 1,
+     "quote": "Amount due:S9,145.68"
+    }
+   },
+   "text": null,
+   "model": "gemini-3.1-flash-lite",
+   "usage": {
+    "input_tokens": 1407,
+    "output_tokens": 862,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "seconds": 2.172
+  }
+ ]
+}

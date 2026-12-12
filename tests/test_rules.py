@@ -125,7 +125,7 @@ def test_repair_fixes_a_missed_row():
     repair_prompt = p.prompts[1]
     assert "the parts add up to 20.00 but total is 25.50" in repair_prompt
     assert "fields: items[0].amount, items[1].amount, total" in repair_prompt
-    assert "never change a value just to make the arithmetic" in repair_prompt
+    assert "never change a value just to make the arithmetic" in repair_prompt.replace("\n", " ")
     assert '"Coffee 12.00"' in repair_prompt  # the previous answer is shown
 
 

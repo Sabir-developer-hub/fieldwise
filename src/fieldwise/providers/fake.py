@@ -3,8 +3,10 @@
 from __future__ import annotations
 
 import json
+from collections.abc import Sequence
 from typing import Any
 
+from fieldwise.images import PageImage
 from fieldwise.providers import parse_object
 from fieldwise.types import Completion, Usage
 
@@ -17,10 +19,13 @@ class FakeProvider:
         self.replies = list(replies)
         self.prompts: list[str] = []
         self.schemas: list[dict] = []
+        self.images: list[list[PageImage]] = []
 
-    def complete(self, system: str, prompt: str, schema: dict) -> Completion:
+    def complete(self, system: str, prompt: str, schema: dict,
+                 images: Sequence[PageImage] = ()) -> Completion:
         self.prompts.append(prompt)
         self.schemas.append(schema)
+        self.images.append(list(images))
         if not self.replies:
             raise RuntimeError("FakeProvider ran out of scripted replies")
         r = self.replies.pop(0)

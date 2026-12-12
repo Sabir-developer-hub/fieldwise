@@ -1,0 +1,27 @@
+{
+  "invoice_number": "INV-2026-9994",
+  "invoice_date": "2026-10-27",
+  "due_date": "2026-11-10",
+  "vendor_name": "Northgate Design Studio",
+  "vendor_address": "Keizersgracht 210, 1016 DZ Amsterdam, Netherlands",
+  "customer_name": "Pinecrest Property Management",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Logo design",
+      "quantity": 4.0,
+      "unit_price": 1234.64,
+      "amount": 4938.56
+    },
+    {
+      "description": "Brand guidelines document",
+      "quantity": 5.0,
+      "unit_price": 2594.02,
+      "amount": 12970.1
+    }
+  ],
+  "subtotal": 17908.66,
+  "discount": null,
+  "tax": null,
+  "total": 17908.66
+}

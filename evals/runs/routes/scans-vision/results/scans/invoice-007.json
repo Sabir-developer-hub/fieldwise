@@ -1,0 +1,611 @@
+{
+ "document": "invoice-007.pdf",
+ "data": {
+  "invoice_number": "SA386758",
+  "invoice_date": "2026-01-06",
+  "due_date": "2026-02-05",
+  "vendor_name": "Saffron Print House",
+  "vendor_address": "Plot 14, I-9/2, Islamabad 44000, Pakistan",
+  "customer_name": "Ironbridge Robotics",
+  "currency": "PKR",
+  "line_items": [
+   {
+    "description": "Business cards, 500 pcs",
+    "quantity": 2.0,
+    "unit_price": 4700.0,
+    "amount": 9400.0
+   },
+   {
+    "description": "A1 poster print",
+    "quantity": 3.0,
+    "unit_price": 2200.0,
+    "amount": 6600.0
+   },
+   {
+    "description": "Brochure, tri-fold, 1000 pcs",
+    "quantity": 6.0,
+    "unit_price": 27850.0,
+    "amount": 167100.0
+   },
+   {
+    "description": "Design proof revision",
+    "quantity": 8.0,
+    "unit_price": 2000.0,
+    "amount": 16000.0
+   }
+  ],
+  "subtotal": 199100.0,
+  "discount": null,
+  "tax": null,
+  "total": 199100.0
+ },
+ "fields": [
+  {
+   "path": "invoice_number",
+   "value": "SA386758",
+   "page": 1,
+   "quote": "Reference: SA386758",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "invoice_date",
+   "value": "2026-01-06",
+   "page": 1,
+   "quote": "Billing date: January 6, 2026",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "due_date",
+   "value": "2026-02-05",
+   "page": 1,
+   "quote": "Please pay by February 5, 2026",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "vendor_name",
+   "value": "Saffron Print House",
+   "page": 1,
+   "quote": "Saffron Print House",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "vendor_address",
+   "value": "Plot 14, I-9/2, Islamabad 44000, Pakistan",
+   "page": 1,
+   "quote": "Plot 14, I-9/2\nIslamabad 44000\nPakistan",
+   "status": "quote_not_found",
+   "detail": "quote is not in the document"
+  },
+  {
+   "path": "customer_name",
+   "value": "Ironbridge Robotics",
+   "page": 1,
+   "quote": "Customer: Ironbridge Robotics",
+   "status": "fuzzy",
+   "detail": "quote matches the OCR text 96%"
+  },
+  {
+   "path": "currency",
+   "value": "PKR",
+   "page": 1,
+   "quote": "Amounts in PKR",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].description",
+   "value": "Business cards, 500 pcs",
+   "page": 1,
+   "quote": "2 x Business cards, 500 pcs @ Rs. 4,700.00 = Rs. 9,400.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].quantity",
+   "value": 2.0,
+   "page": 1,
+   "quote": "2 x Business cards, 500 pcs @ Rs. 4,700.00 = Rs. 9,400.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].unit_price",
+   "value": 4700.0,
+   "page": 1,
+   "quote": "2 x Business cards, 500 pcs @ Rs. 4,700.00 = Rs. 9,400.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].amount",
+   "value": 9400.0,
+   "page": 1,
+   "quote": "2 x Business cards, 500 pcs @ Rs. 4,700.00 = Rs. 9,400.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].description",
+   "value": "A1 poster print",
+   "page": 1,
+   "quote": "3 x A1 poster print @ Rs. 2,200.00 = Rs. 6,600.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].quantity",
+   "value": 3.0,
+   "page": 1,
+   "quote": "3 x A1 poster print @ Rs. 2,200.00 = Rs. 6,600.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].unit_price",
+   "value": 2200.0,
+   "page": 1,
+   "quote": "3 x A1 poster print @ Rs. 2,200.00 = Rs. 6,600.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].amount",
+   "value": 6600.0,
+   "page": 1,
+   "quote": "3 x A1 poster print @ Rs. 2,200.00 = Rs. 6,600.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[2].description",
+   "value": "Brochure, tri-fold, 1000 pcs",
+   "page": 1,
+   "quote": "6 x Brochure, tri-fold, 1000 pcs @ Rs. 27,850.00 = Rs. 167,100.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[2].quantity",
+   "value": 6.0,
+   "page": 1,
+   "quote": "6 x Brochure, tri-fold, 1000 pcs @ Rs. 27,850.00 = Rs. 167,100.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[2].unit_price",
+   "value": 27850.0,
+   "page": 1,
+   "quote": "6 x Brochure, tri-fold, 1000 pcs @ Rs. 27,850.00 = Rs. 167,100.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[2].amount",
+   "value": 167100.0,
+   "page": 1,
+   "quote": "6 x Brochure, tri-fold, 1000 pcs @ Rs. 27,850.00 = Rs. 167,100.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[3].description",
+   "value": "Design proof revision",
+   "page": 1,
+   "quote": "8 x Design proof revision @ Rs. 2,000.00 = Rs. 16,000.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[3].quantity",
+   "value": 8.0,
+   "page": 1,
+   "quote": "8 x Design proof revision @ Rs. 2,000.00 = Rs. 16,000.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[3].unit_price",
+   "value": 2000.0,
+   "page": 1,
+   "quote": "8 x Design proof revision @ Rs. 2,000.00 = Rs. 16,000.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[3].amount",
+   "value": 16000.0,
+   "page": 1,
+   "quote": "8 x Design proof revision @ Rs. 2,000.00 = Rs. 16,000.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "subtotal",
+   "value": 199100.0,
+   "page": 1,
+   "quote": "Sum of charges: Rs. 199,100.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "discount",
+   "value": null,
+   "page": null,
+   "quote": null,
+   "status": "empty",
+   "detail": ""
+  },
+  {
+   "path": "tax",
+   "value": null,
+   "page": null,
+   "quote": null,
+   "status": "empty",
+   "detail": ""
+  },
+  {
+   "path": "total",
+   "value": 199100.0,
+   "page": 1,
+   "quote": "Amount due: Rs. 199,100.00",
+   "status": "ok",
+   "detail": ""
+  }
+ ],
+ "problems": [],
+ "rules": {
+  "checked": 7,
+  "violations": []
+ },
+ "repair": {
+  "rounds": 1,
+  "accepted": false,
+  "first_data": null,
+  "issues_before": 1,
+  "issues_after": 1
+ },
+ "stats": {
+  "model": "gemini-3.1-flash-lite",
+  "calls": 2,
+  "input_tokens": 4488,
+  "output_tokens": 3340,
+  "cost_usd": 0.006132,
+  "seconds": 20.7,
+  "pages": 1,
+  "fields_filled": 25,
+  "fields_grounded": 24,
+  "needs_review": 1
+ },
+ "review": [
+  "vendor_address"
+ ],
+ "input": {
+  "route": "vision",
+  "pages": [
+   "Saffron PrintHouse\nPlot14,1-9/2\nIslamabad44000\nPakistan\nSTATEMENTOFCHARGES\nReference:SA386758\nBillingdate:January6,2026\nPleasepaybyFebruary5,2026\nCustomer:lronbridge Robotics\nAmounts inPKR\n2xBusiness cards,500pcs @Rs.4,700.00=Rs.9,400.00\n3xA1posterprint@Rs.2,200.00=Rs.6,600.00\n6xBrochure,tri-fold,1000pcs @Rs.27,850.00=Rs.167,100.00\n8xDesign proofrevision @Rs.2,000.00=Rs.16,000.00\nSum of charges:Rs.199,100.00\nAmount due:Rs.199,100.00\nThankyou foryourbusiness."
+  ]
+ },
+ "recording": [
+  {
+   "data": {
+    "invoice_number": {
+     "value": "SA386758",
+     "page": 1,
+     "quote": "Reference: SA386758"
+    },
+    "invoice_date": {
+     "value": "2026-01-06",
+     "page": 1,
+     "quote": "Billing date: January 6, 2026"
+    },
+    "due_date": {
+     "value": "2026-02-05",
+     "page": 1,
+     "quote": "Please pay by February 5, 2026"
+    },
+    "vendor_name": {
+     "value": "Saffron Print House",
+     "page": 1,
+     "quote": "Saffron Print House"
+    },
+    "vendor_address": {
+     "value": "Plot 14, I-9/2, Islamabad 44000, Pakistan",
+     "page": 1,
+     "quote": "Plot 14, I-9/2\nIslamabad 44000\nPakistan"
+    },
+    "customer_name": {
+     "value": "Ironbridge Robotics",
+     "page": 1,
+     "quote": "Customer: Ironbridge Robotics"
+    },
+    "currency": {
+     "value": "PKR",
+     "page": 1,
+     "quote": "Amounts in PKR"
+    },
+    "line_items": [
+     {
+      "description": {
+       "value": "Business cards, 500 pcs",
+       "page": 1,
+       "quote": "2 x Business cards, 500 pcs @ Rs. 4,700.00 = Rs. 9,400.00"
+      },
+      "quantity": {
+       "value": 2,
+       "page": 1,
+       "quote": "2 x Business cards, 500 pcs @ Rs. 4,700.00 = Rs. 9,400.00"
+      },
+      "unit_price": {
+       "value": 4700,
+       "page": 1,
+       "quote": "2 x Business cards, 500 pcs @ Rs. 4,700.00 = Rs. 9,400.00"
+      },
+      "amount": {
+       "value": 9400,
+       "page": 1,
+       "quote": "2 x Business cards, 500 pcs @ Rs. 4,700.00 = Rs. 9,400.00"
+      }
+     },
+     {
+      "description": {
+       "value": "A1 poster print",
+       "page": 1,
+       "quote": "3 x A1 poster print @ Rs. 2,200.00 = Rs. 6,600.00"
+      },
+      "quantity": {
+       "value": 3,
+       "page": 1,
+       "quote": "3 x A1 poster print @ Rs. 2,200.00 = Rs. 6,600.00"
+      },
+      "unit_price": {
+       "value": 2200,
+       "page": 1,
+       "quote": "3 x A1 poster print @ Rs. 2,200.00 = Rs. 6,600.00"
+      },
+      "amount": {
+       "value": 6600,
+       "page": 1,
+       "quote": "3 x A1 poster print @ Rs. 2,200.00 = Rs. 6,600.00"
+      }
+     },
+     {
+      "description": {
+       "value": "Brochure, tri-fold, 1000 pcs",
+       "page": 1,
+       "quote": "6 x Brochure, tri-fold, 1000 pcs @ Rs. 27,850.00 = Rs. 167,100.00"
+      },
+      "quantity": {
+       "value": 6,
+       "page": 1,
+       "quote": "6 x Brochure, tri-fold, 1000 pcs @ Rs. 27,850.00 = Rs. 167,100.00"
+      },
+      "unit_price": {
+       "value": 27850,
+       "page": 1,
+       "quote": "6 x Brochure, tri-fold, 1000 pcs @ Rs. 27,850.00 = Rs. 167,100.00"
+      },
+      "amount": {
+       "value": 167100,
+       "page": 1,
+       "quote": "6 x Brochure, tri-fold, 1000 pcs @ Rs. 27,850.00 = Rs. 167,100.00"
+      }
+     },
+     {
+      "description": {
+       "value": "Design proof revision",
+       "page": 1,
+       "quote": "8 x Design proof revision @ Rs. 2,000.00 = Rs. 16,000.00"
+      },
+      "quantity": {
+       "value": 8,
+       "page": 1,
+       "quote": "8 x Design proof revision @ Rs. 2,000.00 = Rs. 16,000.00"
+      },
+      "unit_price": {
+       "value": 2000,
+       "page": 1,
+       "quote": "8 x Design proof revision @ Rs. 2,000.00 = Rs. 16,000.00"
+      },
+      "amount": {
+       "value": 16000,
+       "page": 1,
+       "quote": "8 x Design proof revision @ Rs. 2,000.00 = Rs. 16,000.00"
+      }
+     }
+    ],
+    "subtotal": {
+     "value": 199100,
+     "page": 1,
+     "quote": "Sum of charges: Rs. 199,100.00"
+    },
+    "discount": {
+     "value": null,
+     "page": null,
+     "quote": null
+    },
+    "tax": {
+     "value": null,
+     "page": null,
+     "quote": null
+    },
+    "total": {
+     "value": 199100,
+     "page": 1,
+     "quote": "Amount due: Rs. 199,100.00"
+    }
+   },
+   "text": null,
+   "model": "gemini-3.1-flash-lite",
+   "usage": {
+    "input_tokens": 1330,
+    "output_tokens": 1670,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "seconds": 11.546
+  },
+  {
+   "data": {
+    "invoice_number": {
+     "value": "SA386758",
+     "page": 1,
+     "quote": "Reference: SA386758"
+    },
+    "invoice_date": {
+     "value": "2026-01-06",
+     "page": 1,
+     "quote": "Billing date: January 6, 2026"
+    },
+    "due_date": {
+     "value": "2026-02-05",
+     "page": 1,
+     "quote": "Please pay by February 5, 2026"
+    },
+    "vendor_name": {
+     "value": "Saffron Print House",
+     "page": 1,
+     "quote": "Saffron Print House"
+    },
+    "vendor_address": {
+     "value": "Plot 14, I-9/2, Islamabad 44000, Pakistan",
+     "page": 1,
+     "quote": "Plot 14, I-9/2\nIslamabad 44000\nPakistan"
+    },
+    "customer_name": {
+     "value": "Ironbridge Robotics",
+     "page": 1,
+     "quote": "Customer: Ironbridge Robotics"
+    },
+    "currency": {
+     "value": "PKR",
+     "page": 1,
+     "quote": "Amounts in PKR"
+    },
+    "line_items": [
+     {
+      "description": {
+       "value": "Business cards, 500 pcs",
+       "page": 1,
+       "quote": "2 x Business cards, 500 pcs @ Rs. 4,700.00 = Rs. 9,400.00"
+      },
+      "quantity": {
+       "value": 2,
+       "page": 1,
+       "quote": "2 x Business cards, 500 pcs @ Rs. 4,700.00 = Rs. 9,400.00"
+      },
+      "unit_price": {
+       "value": 4700,
+       "page": 1,
+       "quote": "2 x Business cards, 500 pcs @ Rs. 4,700.00 = Rs. 9,400.00"
+      },
+      "amount": {
+       "value": 9400,
+       "page": 1,
+       "quote": "2 x Business cards, 500 pcs @ Rs. 4,700.00 = Rs. 9,400.00"
+      }
+     },
+     {
+      "description": {
+       "value": "A1 poster print",
+       "page": 1,
+       "quote": "3 x A1 poster print @ Rs. 2,200.00 = Rs. 6,600.00"
+      },
+      "quantity": {
+       "value": 3,
+       "page": 1,
+       "quote": "3 x A1 poster print @ Rs. 2,200.00 = Rs. 6,600.00"
+      },
+      "unit_price": {
+       "value": 2200,
+       "page": 1,
+       "quote": "3 x A1 poster print @ Rs. 2,200.00 = Rs. 6,600.00"
+      },
+      "amount": {
+       "value": 6600,
+       "page": 1,
+       "quote": "3 x A1 poster print @ Rs. 2,200.00 = Rs. 6,600.00"
+      }
+     },
+     {
+      "description": {
+       "value": "Brochure, tri-fold, 1000 pcs",
+       "page": 1,
+       "quote": "6 x Brochure, tri-fold, 1000 pcs @ Rs. 27,850.00 = Rs. 167,100.00"
+      },
+      "quantity": {
+       "value": 6,
+       "page": 1,
+       "quote": "6 x Brochure, tri-fold, 1000 pcs @ Rs. 27,850.00 = Rs. 167,100.00"
+      },
+      "unit_price": {
+       "value": 27850,
+       "page": 1,
+       "quote": "6 x Brochure, tri-fold, 1000 pcs @ Rs. 27,850.00 = Rs. 167,100.00"
+      },
+      "amount": {
+       "value": 167100,
+       "page": 1,
+       "quote": "6 x Brochure, tri-fold, 1000 pcs @ Rs. 27,850.00 = Rs. 167,100.00"
+      }
+     },
+     {
+      "description": {
+       "value": "Design proof revision",
+       "page": 1,
+       "quote": "8 x Design proof revision @ Rs. 2,000.00 = Rs. 16,000.00"
+      },
+      "quantity": {
+       "value": 8,
+       "page": 1,
+       "quote": "8 x Design proof revision @ Rs. 2,000.00 = Rs. 16,000.00"
+      },
+      "unit_price": {
+       "value": 2000,
+       "page": 1,
+       "quote": "8 x Design proof revision @ Rs. 2,000.00 = Rs. 16,000.00"
+      },
+      "amount": {
+       "value": 16000,
+       "page": 1,
+       "quote": "8 x Design proof revision @ Rs. 2,000.00 = Rs. 16,000.00"
+      }
+     }
+    ],
+    "subtotal": {
+     "value": 199100,
+     "page": 1,
+     "quote": "Sum of charges: Rs. 199,100.00"
+    },
+    "discount": {
+     "value": null,
+     "page": null,
+     "quote": null
+    },
+    "tax": {
+     "value": null,
+     "page": null,
+     "quote": null
+    },
+    "total": {
+     "value": 199100,
+     "page": 1,
+     "quote": "Amount due: Rs. 199,100.00"
+    }
+   },
+   "text": null,
+   "model": "gemini-3.1-flash-lite",
+   "usage": {
+    "input_tokens": 3158,
+    "output_tokens": 1670,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "seconds": 9.157
+  }
+ ]
+}

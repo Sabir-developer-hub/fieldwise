@@ -1,0 +1,532 @@
+{
+ "document": "invoice-010.pdf",
+ "data": {
+  "invoice_number": "50/26-5742",
+  "invoice_date": "2026-05-22",
+  "due_date": null,
+  "vendor_name": "SAFFRONPRINTHOUSE",
+  "vendor_address": "Plot14,1-9/2, Islamabad44000, Pakistan",
+  "customer_name": "Aurora Mobile Ltd",
+  "currency": "PKR",
+  "line_items": [
+   {
+    "description": "Brochure,tri-fold,1000 pcs",
+    "quantity": 9.0,
+    "unit_price": 20950.0,
+    "amount": 188550.0
+   },
+   {
+    "description": "A1posterprint",
+    "quantity": 9.0,
+    "unit_price": 3200.0,
+    "amount": 28800.0
+   },
+   {
+    "description": "Business cards,500pcs",
+    "quantity": 4.0,
+    "unit_price": 4650.0,
+    "amount": 18600.0
+   }
+  ],
+  "subtotal": 235950.0,
+  "discount": null,
+  "tax": 40111.5,
+  "total": 276061.5
+ },
+ "fields": [
+  {
+   "path": "invoice_number",
+   "value": "50/26-5742",
+   "page": 1,
+   "quote": "Rechnung/Invoice 50/26-5742",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "invoice_date",
+   "value": "2026-05-22",
+   "page": 1,
+   "quote": "Issued2026-05-22",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "due_date",
+   "value": null,
+   "page": null,
+   "quote": null,
+   "status": "empty",
+   "detail": ""
+  },
+  {
+   "path": "vendor_name",
+   "value": "SAFFRONPRINTHOUSE",
+   "page": 1,
+   "quote": "SAFFRONPRINTHOUSE",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "vendor_address",
+   "value": "Plot14,1-9/2, Islamabad44000, Pakistan",
+   "page": 1,
+   "quote": "Plot14,1-9/2|Islamabad44000|Pakistan",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "customer_name",
+   "value": "Aurora Mobile Ltd",
+   "page": 1,
+   "quote": "Client:Aurora Mobile Ltd",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "currency",
+   "value": "PKR",
+   "page": 1,
+   "quote": "Allamountsin PKR",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].description",
+   "value": "Brochure,tri-fold,1000 pcs",
+   "page": 1,
+   "quote": "Brochure,tri-fold,1000 pcs",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].quantity",
+   "value": 9.0,
+   "page": 1,
+   "quote": "9",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].unit_price",
+   "value": 20950.0,
+   "page": 1,
+   "quote": "Rs.20.950,00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].amount",
+   "value": 188550.0,
+   "page": 1,
+   "quote": "Rs.188.550,00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].description",
+   "value": "A1posterprint",
+   "page": 1,
+   "quote": "A1posterprint",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].quantity",
+   "value": 9.0,
+   "page": 1,
+   "quote": "9",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].unit_price",
+   "value": 3200.0,
+   "page": 1,
+   "quote": "Rs.3.200.00",
+   "status": "value_not_in_quote",
+   "detail": "3200.0 does not appear in the quote"
+  },
+  {
+   "path": "line_items[1].amount",
+   "value": 28800.0,
+   "page": 1,
+   "quote": "Rs.28.800.00",
+   "status": "value_not_in_quote",
+   "detail": "28800.0 does not appear in the quote"
+  },
+  {
+   "path": "line_items[2].description",
+   "value": "Business cards,500pcs",
+   "page": 1,
+   "quote": "Business cards,500pcs",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[2].quantity",
+   "value": 4.0,
+   "page": 1,
+   "quote": "4",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[2].unit_price",
+   "value": 4650.0,
+   "page": 1,
+   "quote": "Rs.4.650.00",
+   "status": "value_not_in_quote",
+   "detail": "4650.0 does not appear in the quote"
+  },
+  {
+   "path": "line_items[2].amount",
+   "value": 18600.0,
+   "page": 1,
+   "quote": "Rs.18.600,00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "subtotal",
+   "value": 235950.0,
+   "page": 1,
+   "quote": "Net:Rs.235.950.00",
+   "status": "value_not_in_quote",
+   "detail": "235950.0 does not appear in the quote"
+  },
+  {
+   "path": "discount",
+   "value": null,
+   "page": null,
+   "quote": null,
+   "status": "empty",
+   "detail": ""
+  },
+  {
+   "path": "tax",
+   "value": 40111.5,
+   "page": 1,
+   "quote": "VAT(17%):Rs.40.111,50",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "total",
+   "value": 276061.5,
+   "page": 1,
+   "quote": "Gross total:Rs.276.061,50",
+   "status": "ok",
+   "detail": ""
+  }
+ ],
+ "problems": [],
+ "rules": {
+  "checked": 5,
+  "violations": []
+ },
+ "repair": {
+  "rounds": 1,
+  "accepted": false,
+  "first_data": null,
+  "issues_before": 4,
+  "issues_after": 4
+ },
+ "stats": {
+  "model": "gemini-3.1-flash-lite",
+  "calls": 2,
+  "input_tokens": 2267,
+  "output_tokens": 2172,
+  "cost_usd": 0.00382475,
+  "seconds": 6.74,
+  "pages": 1,
+  "fields_filled": 21,
+  "fields_grounded": 17,
+  "needs_review": 4
+ },
+ "review": [
+  "line_items[1].unit_price",
+  "line_items[1].amount",
+  "line_items[2].unit_price",
+  "subtotal"
+ ],
+ "input": {
+  "route": "ocr",
+  "pages": [
+   "SAFFRONPRINTHOUSE\nPlot14,1-9/2|Islamabad44000|Pakistan\nRechnung/Invoice 50/26-5742\nIssued2026-05-22\nClient:Aurora Mobile Ltd\nAllamountsin PKR\nItem  Qty  Rate  Line total\nBrochure,tri-fold,1000 pcs  9  Rs.20.950,00  Rs.188.550,00\nA1posterprint  9  Rs.3.200.00  Rs.28.800.00\nBusiness cards,500pcs  4  Rs.4.650.00  Rs.18.600,00\nNet:Rs.235.950.00\nVAT(17%):Rs.40.111,50\nGross total:Rs.276.061,50\nThankyou foryourbusiness."
+  ]
+ },
+ "recording": [
+  {
+   "data": {
+    "invoice_number": {
+     "value": "50/26-5742",
+     "page": 1,
+     "quote": "Rechnung/Invoice 50/26-5742"
+    },
+    "invoice_date": {
+     "value": "2026-05-22",
+     "page": 1,
+     "quote": "Issued2026-05-22"
+    },
+    "due_date": {
+     "value": null,
+     "page": null,
+     "quote": null
+    },
+    "vendor_name": {
+     "value": "SAFFRONPRINTHOUSE",
+     "page": 1,
+     "quote": "SAFFRONPRINTHOUSE"
+    },
+    "vendor_address": {
+     "value": "Plot14,1-9/2, Islamabad44000, Pakistan",
+     "page": 1,
+     "quote": "Plot14,1-9/2|Islamabad44000|Pakistan"
+    },
+    "customer_name": {
+     "value": "Aurora Mobile Ltd",
+     "page": 1,
+     "quote": "Client:Aurora Mobile Ltd"
+    },
+    "currency": {
+     "value": "PKR",
+     "page": 1,
+     "quote": "Allamountsin PKR"
+    },
+    "line_items": [
+     {
+      "description": {
+       "value": "Brochure,tri-fold,1000 pcs",
+       "page": 1,
+       "quote": "Brochure,tri-fold,1000 pcs"
+      },
+      "quantity": {
+       "value": 9,
+       "page": 1,
+       "quote": "9"
+      },
+      "unit_price": {
+       "value": 20950,
+       "page": 1,
+       "quote": "Rs.20.950,00"
+      },
+      "amount": {
+       "value": 188550,
+       "page": 1,
+       "quote": "Rs.188.550,00"
+      }
+     },
+     {
+      "description": {
+       "value": "A1posterprint",
+       "page": 1,
+       "quote": "A1posterprint"
+      },
+      "quantity": {
+       "value": 9,
+       "page": 1,
+       "quote": "9"
+      },
+      "unit_price": {
+       "value": 3200,
+       "page": 1,
+       "quote": "Rs.3.200.00"
+      },
+      "amount": {
+       "value": 28800,
+       "page": 1,
+       "quote": "Rs.28.800.00"
+      }
+     },
+     {
+      "description": {
+       "value": "Business cards,500pcs",
+       "page": 1,
+       "quote": "Business cards,500pcs"
+      },
+      "quantity": {
+       "value": 4,
+       "page": 1,
+       "quote": "4"
+      },
+      "unit_price": {
+       "value": 4650,
+       "page": 1,
+       "quote": "Rs.4.650.00"
+      },
+      "amount": {
+       "value": 18600,
+       "page": 1,
+       "quote": "Rs.18.600,00"
+      }
+     }
+    ],
+    "subtotal": {
+     "value": 235950,
+     "page": 1,
+     "quote": "Net:Rs.235.950.00"
+    },
+    "discount": {
+     "value": null,
+     "page": null,
+     "quote": null
+    },
+    "tax": {
+     "value": 40111.5,
+     "page": 1,
+     "quote": "VAT(17%):Rs.40.111,50"
+    },
+    "total": {
+     "value": 276061.5,
+     "page": 1,
+     "quote": "Gross total:Rs.276.061,50"
+    }
+   },
+   "text": null,
+   "model": "gemini-3.1-flash-lite",
+   "usage": {
+    "input_tokens": 444,
+    "output_tokens": 1086,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "seconds": 3.829
+  },
+  {
+   "data": {
+    "invoice_number": {
+     "value": "50/26-5742",
+     "page": 1,
+     "quote": "Rechnung/Invoice 50/26-5742"
+    },
+    "invoice_date": {
+     "value": "2026-05-22",
+     "page": 1,
+     "quote": "Issued2026-05-22"
+    },
+    "due_date": {
+     "value": null,
+     "page": null,
+     "quote": null
+    },
+    "vendor_name": {
+     "value": "SAFFRONPRINTHOUSE",
+     "page": 1,
+     "quote": "SAFFRONPRINTHOUSE"
+    },
+    "vendor_address": {
+     "value": "Plot14,1-9/2, Islamabad44000, Pakistan",
+     "page": 1,
+     "quote": "Plot14,1-9/2|Islamabad44000|Pakistan"
+    },
+    "customer_name": {
+     "value": "Aurora Mobile Ltd",
+     "page": 1,
+     "quote": "Client:Aurora Mobile Ltd"
+    },
+    "currency": {
+     "value": "PKR",
+     "page": 1,
+     "quote": "Allamountsin PKR"
+    },
+    "line_items": [
+     {
+      "description": {
+       "value": "Brochure,tri-fold,1000 pcs",
+       "page": 1,
+       "quote": "Brochure,tri-fold,1000 pcs"
+      },
+      "quantity": {
+       "value": 9,
+       "page": 1,
+       "quote": "9"
+      },
+      "unit_price": {
+       "value": 20950,
+       "page": 1,
+       "quote": "Rs.20.950,00"
+      },
+      "amount": {
+       "value": 188550,
+       "page": 1,
+       "quote": "Rs.188.550,00"
+      }
+     },
+     {
+      "description": {
+       "value": "A1posterprint",
+       "page": 1,
+       "quote": "A1posterprint"
+      },
+      "quantity": {
+       "value": 9,
+       "page": 1,
+       "quote": "9"
+      },
+      "unit_price": {
+       "value": 3200,
+       "page": 1,
+       "quote": "Rs.3.200.00"
+      },
+      "amount": {
+       "value": 28800,
+       "page": 1,
+       "quote": "Rs.28.800.00"
+      }
+     },
+     {
+      "description": {
+       "value": "Business cards,500pcs",
+       "page": 1,
+       "quote": "Business cards,500pcs"
+      },
+      "quantity": {
+       "value": 4,
+       "page": 1,
+       "quote": "4"
+      },
+      "unit_price": {
+       "value": 4650,
+       "page": 1,
+       "quote": "Rs.4.650.00"
+      },
+      "amount": {
+       "value": 18600,
+       "page": 1,
+       "quote": "Rs.18.600,00"
+      }
+     }
+    ],
+    "subtotal": {
+     "value": 235950,
+     "page": 1,
+     "quote": "Net:Rs.235.950.00"
+    },
+    "discount": {
+     "value": null,
+     "page": null,
+     "quote": null
+    },
+    "tax": {
+     "value": 40111.5,
+     "page": 1,
+     "quote": "VAT(17%):Rs.40.111,50"
+    },
+    "total": {
+     "value": 276061.5,
+     "page": 1,
+     "quote": "Gross total:Rs.276.061,50"
+    }
+   },
+   "text": null,
+   "model": "gemini-3.1-flash-lite",
+   "usage": {
+    "input_tokens": 1823,
+    "output_tokens": 1086,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "seconds": 2.906
+  }
+ ]
+}

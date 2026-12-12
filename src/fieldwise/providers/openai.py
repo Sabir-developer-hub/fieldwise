@@ -2,9 +2,12 @@
 
 from __future__ import annotations
 
+import base64
 import os
+from collections.abc import Sequence
 from typing import Any
 
+from fieldwise.images import PageImage
 from fieldwise.providers import parse_object
 from fieldwise.types import Completion, Usage
 
@@ -23,10 +26,16 @@ class OpenAIProvider:
         self.model = model
         self.max_tokens = max_tokens
 
-    def complete(self, system: str, prompt: str, schema: dict) -> Completion:
+    def complete(self, system: str, prompt: str, schema: dict,
+                 images: Sequence[PageImage] = ()) -> Completion:
+        content: Any = prompt
+        if images:
+            content = [{"type": "image_url", "image_url": {
+                "url": f"data:{im.mime};base64,{base64.b64encode(im.data).decode()}"}}
+                for im in images] + [{"type": "text", "text": prompt}]
         resp = self.client.chat.completions.create(
             model=self.model,
-            messages=[{"role": "system", "content": system}, {"role": "user", "content": prompt}],
+            messages=[{"role": "system", "content": system}, {"role": "user", "content": content}],
             # strict mode would forbid optional keys; validation happens on our side anyway
             response_format={"type": "json_schema", "json_schema": {
                 "name": "extraction", "schema": schema, "strict": False}},

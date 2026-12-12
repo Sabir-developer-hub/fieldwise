@@ -1,0 +1,33 @@
+{
+  "invoice_number": "50/26-5742",
+  "invoice_date": "2026-05-22",
+  "due_date": null,
+  "vendor_name": "Saffron Print House",
+  "vendor_address": "Plot 14, I-9/2, Islamabad 44000, Pakistan",
+  "customer_name": "Aurora Mobile Ltd",
+  "currency": "PKR",
+  "line_items": [
+    {
+      "description": "Brochure, tri-fold, 1000 pcs",
+      "quantity": 9.0,
+      "unit_price": 20950.0,
+      "amount": 188550.0
+    },
+    {
+      "description": "A1 poster print",
+      "quantity": 9.0,
+      "unit_price": 3200.0,
+      "amount": 28800.0
+    },
+    {
+      "description": "Business cards, 500 pcs",
+      "quantity": 4.0,
+      "unit_price": 4650.0,
+      "amount": 18600.0
+    }
+  ],
+  "subtotal": 235950.0,
+  "discount": null,
+  "tax": 40111.5,
+  "total": 276061.5
+}

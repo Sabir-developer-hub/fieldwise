@@ -1,0 +1,143 @@
+{
+  "run": {
+    "schema": "invoice",
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "repairs": 1,
+    "route": "ocr",
+    "documents": [
+      "scans/invoice-001",
+      "scans/invoice-002",
+      "scans/invoice-003",
+      "scans/invoice-004",
+      "scans/invoice-005",
+      "scans/invoice-006",
+      "scans/invoice-007",
+      "scans/invoice-008",
+      "scans/invoice-009",
+      "scans/invoice-010",
+      "scans/invoice-011",
+      "scans/invoice-012"
+    ],
+    "date": "2026-12-12"
+  },
+  "summary": {
+    "documents": 12,
+    "fields": 356,
+    "accuracy": 0.7865,
+    "exact_accuracy": 0.7753,
+    "value_accuracy": 0.7751,
+    "documents_perfect": 0,
+    "documents_failed": 0,
+    "outcomes": {
+      "exact": 258,
+      "match": 4,
+      "empty": 18,
+      "wrong": 76,
+      "missed": 0,
+      "invented": 0
+    },
+    "review": {
+      "wrong_fields": 76,
+      "wrong_flagged": 0,
+      "flagged": 5,
+      "flagged_correct": 5
+    },
+    "rules": {
+      "documents_with_printed_errors": 0,
+      "caught": 0,
+      "false_alarm_documents": 0
+    },
+    "repair": {
+      "accepted": 0,
+      "calls": 14
+    },
+    "cost": {
+      "total_usd": 0.035472,
+      "per_document_usd": 0.002956,
+      "per_page_usd": 0.002365,
+      "pages": 15
+    },
+    "latency": {
+      "mean_s": 5.14,
+      "p95_s": 11.59
+    },
+    "per_field": {
+      "currency": {
+        "n": 12,
+        "correct": 12,
+        "exact": 12
+      },
+      "customer_name": {
+        "n": 12,
+        "correct": 3,
+        "exact": 3
+      },
+      "discount": {
+        "n": 12,
+        "correct": 12,
+        "exact": 12
+      },
+      "due_date": {
+        "n": 12,
+        "correct": 12,
+        "exact": 12
+      },
+      "invoice_date": {
+        "n": 12,
+        "correct": 12,
+        "exact": 12
+      },
+      "invoice_number": {
+        "n": 12,
+        "correct": 10,
+        "exact": 9
+      },
+      "line_items[].amount": {
+        "n": 56,
+        "correct": 56,
+        "exact": 56
+      },
+      "line_items[].description": {
+        "n": 56,
+        "correct": 8,
+        "exact": 6
+      },
+      "line_items[].quantity": {
+        "n": 56,
+        "correct": 56,
+        "exact": 56
+      },
+      "line_items[].unit_price": {
+        "n": 56,
+        "correct": 56,
+        "exact": 56
+      },
+      "subtotal": {
+        "n": 12,
+        "correct": 12,
+        "exact": 12
+      },
+      "tax": {
+        "n": 12,
+        "correct": 12,
+        "exact": 12
+      },
+      "total": {
+        "n": 12,
+        "correct": 12,
+        "exact": 12
+      },
+      "vendor_address": {
+        "n": 12,
+        "correct": 0,
+        "exact": 0
+      },
+      "vendor_name": {
+        "n": 12,
+        "correct": 7,
+        "exact": 6
+      }
+    }
+  }
+}

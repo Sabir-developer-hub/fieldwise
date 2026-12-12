@@ -267,8 +267,12 @@ def render_pdf(inv: Invoice, path: Path) -> None:
     pdf.output(str(path))
 
 
-def generate(out: Path, count: int, seed: int = 1, errors: float = 0.0) -> list[Path]:
+def generate(out: Path, count: int, seed: int = 1, errors: float = 0.0,
+             look: str = "pdf") -> list[Path]:
     """Write invoices and answer keys; a fraction `errors` of them contain a printed mistake.
+
+    `look` "scan" or "photo" turns each invoice into a scanned PDF or a phone photo (see
+    looks.py). The same seed gives the same invoices in every look, with the same keys.
 
     The kind of mistake is recorded in the answer key as "_printed_error", and the rule it
     should make fail as "_expected_violations" (keys starting with "_" are not part of the
@@ -282,6 +286,10 @@ def generate(out: Path, count: int, seed: int = 1, errors: float = 0.0) -> list[
         inv = make_invoice(seed * 1000 + i, error)
         pdf = out / f"invoice-{i + 1:03d}.pdf"
         render_pdf(inv, pdf)
+        if look != "pdf":
+            from fieldwise.looks import write
+
+            pdf = write(pdf, look, seed * 1000 + i)
         key = dict(inv.truth)
         if error:
             key.update(_printed_error=error, _expected_violations=[EXPECTED_RULE[error]])

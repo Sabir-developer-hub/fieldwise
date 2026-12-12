@@ -1,0 +1,1268 @@
+{
+ "document": "invoice-012.pdf",
+ "data": {
+  "invoice_number": "Tl/2026/573",
+  "invoice_date": "2026-04-09",
+  "due_date": "2026-05-09",
+  "vendor_name": "Meridian Lab Equipment",
+  "vendor_address": "Industriestrasse18,70565StuttgartGermany",
+  "customer_name": "Ironbridge Robotics",
+  "currency": "EUR",
+  "line_items": [
+   {
+    "description": "Nitrilegloves,boxof100,lot1",
+    "quantity": 5.0,
+    "unit_price": 15.45,
+    "amount": 77.25
+   },
+   {
+    "description": "Calibrationservice,lot2",
+    "quantity": 9.0,
+    "unit_price": 358.11,
+    "amount": 3222.99
+   },
+   {
+    "description": "Nitrilegloves,boxof100,lot3",
+    "quantity": 8.0,
+    "unit_price": 8.55,
+    "amount": 68.4
+   },
+   {
+    "description": "BenchtoppHmeter,lot4",
+    "quantity": 2.0,
+    "unit_price": 294.03,
+    "amount": 588.06
+   },
+   {
+    "description": "Nitrilegloves,boxof100,lot5",
+    "quantity": 8.0,
+    "unit_price": 10.04,
+    "amount": 80.32
+   },
+   {
+    "description": "Calibrationservice,lot6",
+    "quantity": 3.0,
+    "unit_price": 412.41,
+    "amount": 1237.23
+   },
+   {
+    "description": "BenchtoppH meter,lot7",
+    "quantity": 4.0,
+    "unit_price": 391.93,
+    "amount": 1567.72
+   },
+   {
+    "description": "Pipette set,adjustable,ot",
+    "quantity": 7.0,
+    "unit_price": 246.21,
+    "amount": 1723.47
+   },
+   {
+    "description": "Nitrile gloves,boxof100,lot9",
+    "quantity": 6.0,
+    "unit_price": 11.08,
+    "amount": 66.48
+   },
+   {
+    "description": "Calibration service,lot10",
+    "quantity": 7.0,
+    "unit_price": 441.1,
+    "amount": 3087.7
+   },
+   {
+    "description": "Nitrilegloves,boxof100,lot11",
+    "quantity": 3.0,
+    "unit_price": 8.73,
+    "amount": 26.19
+   },
+   {
+    "description": "BenchtoppHmeter,lot12",
+    "quantity": 9.0,
+    "unit_price": 566.38,
+    "amount": 5097.42
+   }
+  ],
+  "subtotal": 16843.23,
+  "discount": 1684.32,
+  "tax": 2880.19,
+  "total": 18039.1
+ },
+ "fields": [
+  {
+   "path": "invoice_number",
+   "value": "Tl/2026/573",
+   "page": 1,
+   "quote": "InvoicenumberTl/2026/573",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "invoice_date",
+   "value": "2026-04-09",
+   "page": 1,
+   "quote": "Dateofissue 9April2026",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "due_date",
+   "value": "2026-05-09",
+   "page": 1,
+   "quote": "Paymentdue 9May2026",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "vendor_name",
+   "value": "Meridian Lab Equipment",
+   "page": 1,
+   "quote": "Meridian Lab Equipment",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "vendor_address",
+   "value": "Industriestrasse18,70565StuttgartGermany",
+   "page": 1,
+   "quote": "Industriestrasse18,70565StuttgartGermany",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "customer_name",
+   "value": "Ironbridge Robotics",
+   "page": 1,
+   "quote": "Billed to Ironbridge Robotics",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "currency",
+   "value": "EUR",
+   "page": 1,
+   "quote": "Currency EUR",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].description",
+   "value": "Nitrilegloves,boxof100,lot1",
+   "page": 1,
+   "quote": "Nitrilegloves,boxof100,lot1",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].quantity",
+   "value": 5.0,
+   "page": 1,
+   "quote": "5",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].unit_price",
+   "value": 15.45,
+   "page": 1,
+   "quote": "EUR15.45",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].amount",
+   "value": 77.25,
+   "page": 1,
+   "quote": "EUR77.25",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].description",
+   "value": "Calibrationservice,lot2",
+   "page": 1,
+   "quote": "Calibrationservice,lot2",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].quantity",
+   "value": 9.0,
+   "page": 1,
+   "quote": "9",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].unit_price",
+   "value": 358.11,
+   "page": 1,
+   "quote": "EUR358.11",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].amount",
+   "value": 3222.99,
+   "page": 1,
+   "quote": "EUR3,222.99",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[2].description",
+   "value": "Nitrilegloves,boxof100,lot3",
+   "page": 1,
+   "quote": "Nitrilegloves,boxof100,lot3",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[2].quantity",
+   "value": 8.0,
+   "page": 1,
+   "quote": "8",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[2].unit_price",
+   "value": 8.55,
+   "page": 1,
+   "quote": "EUR8.55",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[2].amount",
+   "value": 68.4,
+   "page": 1,
+   "quote": "EUR68.40",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[3].description",
+   "value": "BenchtoppHmeter,lot4",
+   "page": 1,
+   "quote": "BenchtoppHmeter,lot4",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[3].quantity",
+   "value": 2.0,
+   "page": 1,
+   "quote": "2",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[3].unit_price",
+   "value": 294.03,
+   "page": 1,
+   "quote": "EUR294.03",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[3].amount",
+   "value": 588.06,
+   "page": 1,
+   "quote": "EUR588.06",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[4].description",
+   "value": "Nitrilegloves,boxof100,lot5",
+   "page": 1,
+   "quote": "Nitrilegloves,boxof100,lot5",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[4].quantity",
+   "value": 8.0,
+   "page": 1,
+   "quote": "8",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[4].unit_price",
+   "value": 10.04,
+   "page": 1,
+   "quote": "EUR10.04",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[4].amount",
+   "value": 80.32,
+   "page": 1,
+   "quote": "EUR80.32",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[5].description",
+   "value": "Calibrationservice,lot6",
+   "page": 1,
+   "quote": "Calibrationservice,lot6",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[5].quantity",
+   "value": 3.0,
+   "page": 1,
+   "quote": "3",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[5].unit_price",
+   "value": 412.41,
+   "page": 1,
+   "quote": "EUR412.41",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[5].amount",
+   "value": 1237.23,
+   "page": 1,
+   "quote": "EUR1;237.23",
+   "status": "value_not_in_quote",
+   "detail": "1237.23 does not appear in the quote"
+  },
+  {
+   "path": "line_items[6].description",
+   "value": "BenchtoppH meter,lot7",
+   "page": 2,
+   "quote": "BenchtoppH meter,lot7",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[6].quantity",
+   "value": 4.0,
+   "page": 2,
+   "quote": "4",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[6].unit_price",
+   "value": 391.93,
+   "page": 2,
+   "quote": "EUR391.93",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[6].amount",
+   "value": 1567.72,
+   "page": 2,
+   "quote": "EUR1,567.72",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[7].description",
+   "value": "Pipette set,adjustable,ot",
+   "page": 2,
+   "quote": "Pipette set,adjustable,ot",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[7].quantity",
+   "value": 7.0,
+   "page": 2,
+   "quote": "7",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[7].unit_price",
+   "value": 246.21,
+   "page": 2,
+   "quote": "EUR246.21",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[7].amount",
+   "value": 1723.47,
+   "page": 2,
+   "quote": "EUR1,723.47",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[8].description",
+   "value": "Nitrile gloves,boxof100,lot9",
+   "page": 2,
+   "quote": "Nitrile gloves,boxof100,lot9",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[8].quantity",
+   "value": 6.0,
+   "page": 2,
+   "quote": "6",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[8].unit_price",
+   "value": 11.08,
+   "page": 2,
+   "quote": "EUR11.08",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[8].amount",
+   "value": 66.48,
+   "page": 2,
+   "quote": "EUR66.48",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[9].description",
+   "value": "Calibration service,lot10",
+   "page": 2,
+   "quote": "Calibration service,lot10",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[9].quantity",
+   "value": 7.0,
+   "page": 2,
+   "quote": "7",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[9].unit_price",
+   "value": 441.1,
+   "page": 2,
+   "quote": "EUR441.10",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[9].amount",
+   "value": 3087.7,
+   "page": 2,
+   "quote": "EUR3,087.70",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[10].description",
+   "value": "Nitrilegloves,boxof100,lot11",
+   "page": 2,
+   "quote": "Nitrilegloves,boxof100,lot11",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[10].quantity",
+   "value": 3.0,
+   "page": 2,
+   "quote": "3",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[10].unit_price",
+   "value": 8.73,
+   "page": 2,
+   "quote": "EUR8.73",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[10].amount",
+   "value": 26.19,
+   "page": 2,
+   "quote": "EUR26.19",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[11].description",
+   "value": "BenchtoppHmeter,lot12",
+   "page": 2,
+   "quote": "BenchtoppHmeter,lot12",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[11].quantity",
+   "value": 9.0,
+   "page": 2,
+   "quote": "9",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[11].unit_price",
+   "value": 566.38,
+   "page": 2,
+   "quote": "EUR566.38",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[11].amount",
+   "value": 5097.42,
+   "page": 2,
+   "quote": "EUR5,097.42",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "subtotal",
+   "value": 16843.23,
+   "page": 2,
+   "quote": "Subtotal:EUR16,843.23",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "discount",
+   "value": 1684.32,
+   "page": 2,
+   "quote": "Discount(10%):-EUR1,684.32",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "tax",
+   "value": 2880.19,
+   "page": 2,
+   "quote": "Tax(19%):EUR2,880.19",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "total",
+   "value": 18039.1,
+   "page": 2,
+   "quote": "Total payable:EUR18,039.10",
+   "status": "ok",
+   "detail": ""
+  }
+ ],
+ "problems": [],
+ "rules": {
+  "checked": 15,
+  "violations": []
+ },
+ "repair": {
+  "rounds": 1,
+  "accepted": false,
+  "first_data": null,
+  "issues_before": 1,
+  "issues_after": 1
+ },
+ "stats": {
+  "model": "gemini-3.1-flash-lite",
+  "calls": 2,
+  "input_tokens": 4355,
+  "output_tokens": 5442,
+  "cost_usd": 0.00925175,
+  "seconds": 11.59,
+  "pages": 2,
+  "fields_filled": 59,
+  "fields_grounded": 58,
+  "needs_review": 1
+ },
+ "review": [
+  "line_items[5].amount"
+ ],
+ "input": {
+  "route": "ocr",
+  "pages": [
+   "TAXINVOICE\nMeridian Lab Equipment\nIndustriestrasse18,70565StuttgartGermany\nInvoicenumberTl/2026/573\nDateofissue 9April2026\nPaymentdue 9May2026\nBilled to Ironbridge Robotics\nCurrency EUR\nDescription  Qty  Unit price  Amount\nNitrilegloves,boxof100,lot1  5  EUR15.45  EUR77.25\nCalibrationservice,lot2  9  EUR358.11  EUR3,222.99\nNitrilegloves,boxof100,lot3  8  EUR8.55  EUR68.40\nBenchtoppHmeter,lot4  2  EUR294.03  EUR588.06\nNitrilegloves,boxof100,lot5  8  EUR10.04  EUR80.32\nCalibrationservice,lot6  3  EUR412.41  EUR1;237.23\nContinued on page2",
+   "InvoiceTl/2026/573(continued),page2of 2\nDescription  Qty  Unit price  Amount\nBenchtoppH meter,lot7  4  EUR391.93  EUR1,567.72\nPipette set,adjustable,ot  7  EUR246.21  EUR1,723.47\nNitrile gloves,boxof100,lot9  6  EUR11.08  EUR66.48\nCalibration service,lot10  7  EUR441.10  EUR3,087.70\nNitrilegloves,boxof100,lot11  3  EUR8.73  EUR26.19\nBenchtoppHmeter,lot12  9  EUR566.38  EUR5,097.42\nSubtotal:EUR16,843.23\nDiscount(10%):-EUR1,684.32\nTax(19%):EUR2,880.19\nTotal payable:EUR18,039.10\nThank you foryourbusiness."
+  ]
+ },
+ "recording": [
+  {
+   "data": {
+    "invoice_number": {
+     "value": "Tl/2026/573",
+     "page": 1,
+     "quote": "InvoicenumberTl/2026/573"
+    },
+    "invoice_date": {
+     "value": "2026-04-09",
+     "page": 1,
+     "quote": "Dateofissue 9April2026"
+    },
+    "due_date": {
+     "value": "2026-05-09",
+     "page": 1,
+     "quote": "Paymentdue 9May2026"
+    },
+    "vendor_name": {
+     "value": "Meridian Lab Equipment",
+     "page": 1,
+     "quote": "Meridian Lab Equipment"
+    },
+    "vendor_address": {
+     "value": "Industriestrasse18,70565StuttgartGermany",
+     "page": 1,
+     "quote": "Industriestrasse18,70565StuttgartGermany"
+    },
+    "customer_name": {
+     "value": "Ironbridge Robotics",
+     "page": 1,
+     "quote": "Billed to Ironbridge Robotics"
+    },
+    "currency": {
+     "value": "EUR",
+     "page": 1,
+     "quote": "Currency EUR"
+    },
+    "line_items": [
+     {
+      "description": {
+       "value": "Nitrilegloves,boxof100,lot1",
+       "page": 1,
+       "quote": "Nitrilegloves,boxof100,lot1"
+      },
+      "quantity": {
+       "value": 5,
+       "page": 1,
+       "quote": "5"
+      },
+      "unit_price": {
+       "value": 15.45,
+       "page": 1,
+       "quote": "EUR15.45"
+      },
+      "amount": {
+       "value": 77.25,
+       "page": 1,
+       "quote": "EUR77.25"
+      }
+     },
+     {
+      "description": {
+       "value": "Calibrationservice,lot2",
+       "page": 1,
+       "quote": "Calibrationservice,lot2"
+      },
+      "quantity": {
+       "value": 9,
+       "page": 1,
+       "quote": "9"
+      },
+      "unit_price": {
+       "value": 358.11,
+       "page": 1,
+       "quote": "EUR358.11"
+      },
+      "amount": {
+       "value": 3222.99,
+       "page": 1,
+       "quote": "EUR3,222.99"
+      }
+     },
+     {
+      "description": {
+       "value": "Nitrilegloves,boxof100,lot3",
+       "page": 1,
+       "quote": "Nitrilegloves,boxof100,lot3"
+      },
+      "quantity": {
+       "value": 8,
+       "page": 1,
+       "quote": "8"
+      },
+      "unit_price": {
+       "value": 8.55,
+       "page": 1,
+       "quote": "EUR8.55"
+      },
+      "amount": {
+       "value": 68.4,
+       "page": 1,
+       "quote": "EUR68.40"
+      }
+     },
+     {
+      "description": {
+       "value": "BenchtoppHmeter,lot4",
+       "page": 1,
+       "quote": "BenchtoppHmeter,lot4"
+      },
+      "quantity": {
+       "value": 2,
+       "page": 1,
+       "quote": "2"
+      },
+      "unit_price": {
+       "value": 294.03,
+       "page": 1,
+       "quote": "EUR294.03"
+      },
+      "amount": {
+       "value": 588.06,
+       "page": 1,
+       "quote": "EUR588.06"
+      }
+     },
+     {
+      "description": {
+       "value": "Nitrilegloves,boxof100,lot5",
+       "page": 1,
+       "quote": "Nitrilegloves,boxof100,lot5"
+      },
+      "quantity": {
+       "value": 8,
+       "page": 1,
+       "quote": "8"
+      },
+      "unit_price": {
+       "value": 10.04,
+       "page": 1,
+       "quote": "EUR10.04"
+      },
+      "amount": {
+       "value": 80.32,
+       "page": 1,
+       "quote": "EUR80.32"
+      }
+     },
+     {
+      "description": {
+       "value": "Calibrationservice,lot6",
+       "page": 1,
+       "quote": "Calibrationservice,lot6"
+      },
+      "quantity": {
+       "value": 3,
+       "page": 1,
+       "quote": "3"
+      },
+      "unit_price": {
+       "value": 412.41,
+       "page": 1,
+       "quote": "EUR412.41"
+      },
+      "amount": {
+       "value": 1237.23,
+       "page": 1,
+       "quote": "EUR1;237.23"
+      }
+     },
+     {
+      "description": {
+       "value": "BenchtoppH meter,lot7",
+       "page": 2,
+       "quote": "BenchtoppH meter,lot7"
+      },
+      "quantity": {
+       "value": 4,
+       "page": 2,
+       "quote": "4"
+      },
+      "unit_price": {
+       "value": 391.93,
+       "page": 2,
+       "quote": "EUR391.93"
+      },
+      "amount": {
+       "value": 1567.72,
+       "page": 2,
+       "quote": "EUR1,567.72"
+      }
+     },
+     {
+      "description": {
+       "value": "Pipette set,adjustable,ot",
+       "page": 2,
+       "quote": "Pipette set,adjustable,ot"
+      },
+      "quantity": {
+       "value": 7,
+       "page": 2,
+       "quote": "7"
+      },
+      "unit_price": {
+       "value": 246.21,
+       "page": 2,
+       "quote": "EUR246.21"
+      },
+      "amount": {
+       "value": 1723.47,
+       "page": 2,
+       "quote": "EUR1,723.47"
+      }
+     },
+     {
+      "description": {
+       "value": "Nitrile gloves,boxof100,lot9",
+       "page": 2,
+       "quote": "Nitrile gloves,boxof100,lot9"
+      },
+      "quantity": {
+       "value": 6,
+       "page": 2,
+       "quote": "6"
+      },
+      "unit_price": {
+       "value": 11.08,
+       "page": 2,
+       "quote": "EUR11.08"
+      },
+      "amount": {
+       "value": 66.48,
+       "page": 2,
+       "quote": "EUR66.48"
+      }
+     },
+     {
+      "description": {
+       "value": "Calibration service,lot10",
+       "page": 2,
+       "quote": "Calibration service,lot10"
+      },
+      "quantity": {
+       "value": 7,
+       "page": 2,
+       "quote": "7"
+      },
+      "unit_price": {
+       "value": 441.1,
+       "page": 2,
+       "quote": "EUR441.10"
+      },
+      "amount": {
+       "value": 3087.7,
+       "page": 2,
+       "quote": "EUR3,087.70"
+      }
+     },
+     {
+      "description": {
+       "value": "Nitrilegloves,boxof100,lot11",
+       "page": 2,
+       "quote": "Nitrilegloves,boxof100,lot11"
+      },
+      "quantity": {
+       "value": 3,
+       "page": 2,
+       "quote": "3"
+      },
+      "unit_price": {
+       "value": 8.73,
+       "page": 2,
+       "quote": "EUR8.73"
+      },
+      "amount": {
+       "value": 26.19,
+       "page": 2,
+       "quote": "EUR26.19"
+      }
+     },
+     {
+      "description": {
+       "value": "BenchtoppHmeter,lot12",
+       "page": 2,
+       "quote": "BenchtoppHmeter,lot12"
+      },
+      "quantity": {
+       "value": 9,
+       "page": 2,
+       "quote": "9"
+      },
+      "unit_price": {
+       "value": 566.38,
+       "page": 2,
+       "quote": "EUR566.38"
+      },
+      "amount": {
+       "value": 5097.42,
+       "page": 2,
+       "quote": "EUR5,097.42"
+      }
+     }
+    ],
+    "subtotal": {
+     "value": 16843.23,
+     "page": 2,
+     "quote": "Subtotal:EUR16,843.23"
+    },
+    "discount": {
+     "value": 1684.32,
+     "page": 2,
+     "quote": "Discount(10%):-EUR1,684.32"
+    },
+    "tax": {
+     "value": 2880.19,
+     "page": 2,
+     "quote": "Tax(19%):EUR2,880.19"
+    },
+    "total": {
+     "value": 18039.1,
+     "page": 2,
+     "quote": "Total payable:EUR18,039.10"
+    }
+   },
+   "text": null,
+   "model": "gemini-3.1-flash-lite",
+   "usage": {
+    "input_tokens": 746,
+    "output_tokens": 2721,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "seconds": 5.922
+  },
+  {
+   "data": {
+    "invoice_number": {
+     "value": "Tl/2026/573",
+     "page": 1,
+     "quote": "InvoicenumberTl/2026/573"
+    },
+    "invoice_date": {
+     "value": "2026-04-09",
+     "page": 1,
+     "quote": "Dateofissue 9April2026"
+    },
+    "due_date": {
+     "value": "2026-05-09",
+     "page": 1,
+     "quote": "Paymentdue 9May2026"
+    },
+    "vendor_name": {
+     "value": "Meridian Lab Equipment",
+     "page": 1,
+     "quote": "Meridian Lab Equipment"
+    },
+    "vendor_address": {
+     "value": "Industriestrasse18,70565StuttgartGermany",
+     "page": 1,
+     "quote": "Industriestrasse18,70565StuttgartGermany"
+    },
+    "customer_name": {
+     "value": "Ironbridge Robotics",
+     "page": 1,
+     "quote": "Billed to Ironbridge Robotics"
+    },
+    "currency": {
+     "value": "EUR",
+     "page": 1,
+     "quote": "Currency EUR"
+    },
+    "line_items": [
+     {
+      "description": {
+       "value": "Nitrilegloves,boxof100,lot1",
+       "page": 1,
+       "quote": "Nitrilegloves,boxof100,lot1"
+      },
+      "quantity": {
+       "value": 5,
+       "page": 1,
+       "quote": "5"
+      },
+      "unit_price": {
+       "value": 15.45,
+       "page": 1,
+       "quote": "EUR15.45"
+      },
+      "amount": {
+       "value": 77.25,
+       "page": 1,
+       "quote": "EUR77.25"
+      }
+     },
+     {
+      "description": {
+       "value": "Calibrationservice,lot2",
+       "page": 1,
+       "quote": "Calibrationservice,lot2"
+      },
+      "quantity": {
+       "value": 9,
+       "page": 1,
+       "quote": "9"
+      },
+      "unit_price": {
+       "value": 358.11,
+       "page": 1,
+       "quote": "EUR358.11"
+      },
+      "amount": {
+       "value": 3222.99,
+       "page": 1,
+       "quote": "EUR3,222.99"
+      }
+     },
+     {
+      "description": {
+       "value": "Nitrilegloves,boxof100,lot3",
+       "page": 1,
+       "quote": "Nitrilegloves,boxof100,lot3"
+      },
+      "quantity": {
+       "value": 8,
+       "page": 1,
+       "quote": "8"
+      },
+      "unit_price": {
+       "value": 8.55,
+       "page": 1,
+       "quote": "EUR8.55"
+      },
+      "amount": {
+       "value": 68.4,
+       "page": 1,
+       "quote": "EUR68.40"
+      }
+     },
+     {
+      "description": {
+       "value": "BenchtoppHmeter,lot4",
+       "page": 1,
+       "quote": "BenchtoppHmeter,lot4"
+      },
+      "quantity": {
+       "value": 2,
+       "page": 1,
+       "quote": "2"
+      },
+      "unit_price": {
+       "value": 294.03,
+       "page": 1,
+       "quote": "EUR294.03"
+      },
+      "amount": {
+       "value": 588.06,
+       "page": 1,
+       "quote": "EUR588.06"
+      }
+     },
+     {
+      "description": {
+       "value": "Nitrilegloves,boxof100,lot5",
+       "page": 1,
+       "quote": "Nitrilegloves,boxof100,lot5"
+      },
+      "quantity": {
+       "value": 8,
+       "page": 1,
+       "quote": "8"
+      },
+      "unit_price": {
+       "value": 10.04,
+       "page": 1,
+       "quote": "EUR10.04"
+      },
+      "amount": {
+       "value": 80.32,
+       "page": 1,
+       "quote": "EUR80.32"
+      }
+     },
+     {
+      "description": {
+       "value": "Calibrationservice,lot6",
+       "page": 1,
+       "quote": "Calibrationservice,lot6"
+      },
+      "quantity": {
+       "value": 3,
+       "page": 1,
+       "quote": "3"
+      },
+      "unit_price": {
+       "value": 412.41,
+       "page": 1,
+       "quote": "EUR412.41"
+      },
+      "amount": {
+       "value": 1237.23,
+       "page": 1,
+       "quote": "EUR1;237.23"
+      }
+     },
+     {
+      "description": {
+       "value": "BenchtoppH meter,lot7",
+       "page": 2,
+       "quote": "BenchtoppH meter,lot7"
+      },
+      "quantity": {
+       "value": 4,
+       "page": 2,
+       "quote": "4"
+      },
+      "unit_price": {
+       "value": 391.93,
+       "page": 2,
+       "quote": "EUR391.93"
+      },
+      "amount": {
+       "value": 1567.72,
+       "page": 2,
+       "quote": "EUR1,567.72"
+      }
+     },
+     {
+      "description": {
+       "value": "Pipette set,adjustable,ot",
+       "page": 2,
+       "quote": "Pipette set,adjustable,ot"
+      },
+      "quantity": {
+       "value": 7,
+       "page": 2,
+       "quote": "7"
+      },
+      "unit_price": {
+       "value": 246.21,
+       "page": 2,
+       "quote": "EUR246.21"
+      },
+      "amount": {
+       "value": 1723.47,
+       "page": 2,
+       "quote": "EUR1,723.47"
+      }
+     },
+     {
+      "description": {
+       "value": "Nitrile gloves,boxof100,lot9",
+       "page": 2,
+       "quote": "Nitrile gloves,boxof100,lot9"
+      },
+      "quantity": {
+       "value": 6,
+       "page": 2,
+       "quote": "6"
+      },
+      "unit_price": {
+       "value": 11.08,
+       "page": 2,
+       "quote": "EUR11.08"
+      },
+      "amount": {
+       "value": 66.48,
+       "page": 2,
+       "quote": "EUR66.48"
+      }
+     },
+     {
+      "description": {
+       "value": "Calibration service,lot10",
+       "page": 2,
+       "quote": "Calibration service,lot10"
+      },
+      "quantity": {
+       "value": 7,
+       "page": 2,
+       "quote": "7"
+      },
+      "unit_price": {
+       "value": 441.1,
+       "page": 2,
+       "quote": "EUR441.10"
+      },
+      "amount": {
+       "value": 3087.7,
+       "page": 2,
+       "quote": "EUR3,087.70"
+      }
+     },
+     {
+      "description": {
+       "value": "Nitrilegloves,boxof100,lot11",
+       "page": 2,
+       "quote": "Nitrilegloves,boxof100,lot11"
+      },
+      "quantity": {
+       "value": 3,
+       "page": 2,
+       "quote": "3"
+      },
+      "unit_price": {
+       "value": 8.73,
+       "page": 2,
+       "quote": "EUR8.73"
+      },
+      "amount": {
+       "value": 26.19,
+       "page": 2,
+       "quote": "EUR26.19"
+      }
+     },
+     {
+      "description": {
+       "value": "BenchtoppHmeter,lot12",
+       "page": 2,
+       "quote": "BenchtoppHmeter,lot12"
+      },
+      "quantity": {
+       "value": 9,
+       "page": 2,
+       "quote": "9"
+      },
+      "unit_price": {
+       "value": 566.38,
+       "page": 2,
+       "quote": "EUR566.38"
+      },
+      "amount": {
+       "value": 5097.42,
+       "page": 2,
+       "quote": "EUR5,097.42"
+      }
+     }
+    ],
+    "subtotal": {
+     "value": 16843.23,
+     "page": 2,
+     "quote": "Subtotal:EUR16,843.23"
+    },
+    "discount": {
+     "value": 1684.32,
+     "page": 2,
+     "quote": "Discount(10%):-EUR1,684.32"
+    },
+    "tax": {
+     "value": 2880.19,
+     "page": 2,
+     "quote": "Tax(19%):EUR2,880.19"
+    },
+    "total": {
+     "value": 18039.1,
+     "page": 2,
+     "quote": "Total payable:EUR18,039.10"
+    }
+   },
+   "text": null,
+   "model": "gemini-3.1-flash-lite",
+   "usage": {
+    "input_tokens": 3609,
+    "output_tokens": 2721,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "seconds": 5.672
+  }
+ ]
+}

@@ -1,0 +1,1105 @@
+{
+ "document": "invoice-008.pdf",
+ "data": {
+  "invoice_number": "TI/2026/212",
+  "invoice_date": "2026-05-15",
+  "due_date": null,
+  "vendor_name": "Copperleaf Catering Co.",
+  "vendor_address": "88 Wharf Street, Portland, OR 97209, USA",
+  "customer_name": "Aurora Mobile Ltd",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Dessert platter, lot 1",
+    "quantity": 4.0,
+    "unit_price": 111.35,
+    "amount": 445.4
+   },
+   {
+    "description": "Dessert platter, lot 2",
+    "quantity": 4.0,
+    "unit_price": 77.94,
+    "amount": 311.76
+   },
+   {
+    "description": "Equipment rental, lot 3",
+    "quantity": 8.0,
+    "unit_price": 130.18,
+    "amount": 1041.44
+   },
+   {
+    "description": "Lunch buffet, per guest, lot 4",
+    "quantity": 1.0,
+    "unit_price": 16.45,
+    "amount": 16.45
+   },
+   {
+    "description": "Staffing, per hour, lot 5",
+    "quantity": 10.0,
+    "unit_price": 38.26,
+    "amount": 382.6
+   },
+   {
+    "description": "Dessert platter, lot 6",
+    "quantity": 1.0,
+    "unit_price": 136.77,
+    "amount": 136.77
+   },
+   {
+    "description": "Equipment rental, lot 7",
+    "quantity": 11.0,
+    "unit_price": 253.27,
+    "amount": 2785.97
+   },
+   {
+    "description": "Coffee service, per hour, lot 8",
+    "quantity": 1.5,
+    "unit_price": 43.08,
+    "amount": 64.62
+   },
+   {
+    "description": "Equipment rental, lot 9",
+    "quantity": 10.0,
+    "unit_price": 271.39,
+    "amount": 2713.9
+   },
+   {
+    "description": "Staffing, per hour, lot 10",
+    "quantity": 1.5,
+    "unit_price": 39.33,
+    "amount": 58.99
+   }
+  ],
+  "subtotal": 7957.9,
+  "discount": 795.79,
+  "tax": 590.87,
+  "total": 7752.98
+ },
+ "fields": [
+  {
+   "path": "invoice_number",
+   "value": "TI/2026/212",
+   "page": 1,
+   "quote": "Invoice number TI/2026/212",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "invoice_date",
+   "value": "2026-05-15",
+   "page": 1,
+   "quote": "Date of issue 15 May 2026",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "due_date",
+   "value": null,
+   "page": null,
+   "quote": null,
+   "status": "empty",
+   "detail": ""
+  },
+  {
+   "path": "vendor_name",
+   "value": "Copperleaf Catering Co.",
+   "page": 1,
+   "quote": "Copperleaf Catering Co.",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "vendor_address",
+   "value": "88 Wharf Street, Portland, OR 97209, USA",
+   "page": 1,
+   "quote": "88 Wharf Street, Portland, OR 97209, USA",
+   "status": "quote_not_found",
+   "detail": "quote is not in the document"
+  },
+  {
+   "path": "customer_name",
+   "value": "Aurora Mobile Ltd",
+   "page": 1,
+   "quote": "Billed to Aurora Mobile Ltd",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "currency",
+   "value": "USD",
+   "page": 1,
+   "quote": "Currency USD",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].description",
+   "value": "Dessert platter, lot 1",
+   "page": 1,
+   "quote": "Dessert platter, lot 1",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].quantity",
+   "value": 4.0,
+   "page": 1,
+   "quote": "4",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].unit_price",
+   "value": 111.35,
+   "page": 1,
+   "quote": "$111.35",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].amount",
+   "value": 445.4,
+   "page": 1,
+   "quote": "$445.40",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].description",
+   "value": "Dessert platter, lot 2",
+   "page": 1,
+   "quote": "Dessert platter, lot 2",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].quantity",
+   "value": 4.0,
+   "page": 1,
+   "quote": "4",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].unit_price",
+   "value": 77.94,
+   "page": 1,
+   "quote": "$77.94",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].amount",
+   "value": 311.76,
+   "page": 1,
+   "quote": "$311.76",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[2].description",
+   "value": "Equipment rental, lot 3",
+   "page": 1,
+   "quote": "Equipment rental, lot 3",
+   "status": "fuzzy",
+   "detail": "quote matches the OCR text 89%"
+  },
+  {
+   "path": "line_items[2].quantity",
+   "value": 8.0,
+   "page": 1,
+   "quote": "8",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[2].unit_price",
+   "value": 130.18,
+   "page": 1,
+   "quote": "$130.18",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[2].amount",
+   "value": 1041.44,
+   "page": 1,
+   "quote": "$1,041.44",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[3].description",
+   "value": "Lunch buffet, per guest, lot 4",
+   "page": 1,
+   "quote": "Lunch buffet, per guest, lot 4",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[3].quantity",
+   "value": 1.0,
+   "page": 1,
+   "quote": "1",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[3].unit_price",
+   "value": 16.45,
+   "page": 1,
+   "quote": "$16.45",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[3].amount",
+   "value": 16.45,
+   "page": 1,
+   "quote": "$16.45",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[4].description",
+   "value": "Staffing, per hour, lot 5",
+   "page": 1,
+   "quote": "Staffing, per hour, lot 5",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[4].quantity",
+   "value": 10.0,
+   "page": 1,
+   "quote": "10",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[4].unit_price",
+   "value": 38.26,
+   "page": 1,
+   "quote": "$38.26",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[4].amount",
+   "value": 382.6,
+   "page": 1,
+   "quote": "$382.60",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[5].description",
+   "value": "Dessert platter, lot 6",
+   "page": 2,
+   "quote": "Dessert platter, lot 6",
+   "status": "quote_not_found",
+   "detail": "quote is not in the document"
+  },
+  {
+   "path": "line_items[5].quantity",
+   "value": 1.0,
+   "page": 2,
+   "quote": "1",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[5].unit_price",
+   "value": 136.77,
+   "page": 2,
+   "quote": "$136.77",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[5].amount",
+   "value": 136.77,
+   "page": 2,
+   "quote": "$136.77",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[6].description",
+   "value": "Equipment rental, lot 7",
+   "page": 2,
+   "quote": "Equipment rental, lot 7",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[6].quantity",
+   "value": 11.0,
+   "page": 2,
+   "quote": "11",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[6].unit_price",
+   "value": 253.27,
+   "page": 2,
+   "quote": "$253.27",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[6].amount",
+   "value": 2785.97,
+   "page": 2,
+   "quote": "$2,785.97",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[7].description",
+   "value": "Coffee service, per hour, lot 8",
+   "page": 2,
+   "quote": "Coffee service, per hour, lot 8",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[7].quantity",
+   "value": 1.5,
+   "page": 2,
+   "quote": "1.5",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[7].unit_price",
+   "value": 43.08,
+   "page": 2,
+   "quote": "$43.08",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[7].amount",
+   "value": 64.62,
+   "page": 2,
+   "quote": "$64.62",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[8].description",
+   "value": "Equipment rental, lot 9",
+   "page": 2,
+   "quote": "Equipment rental, lot 9",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[8].quantity",
+   "value": 10.0,
+   "page": 2,
+   "quote": "10",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[8].unit_price",
+   "value": 271.39,
+   "page": 2,
+   "quote": "$271.39",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[8].amount",
+   "value": 2713.9,
+   "page": 2,
+   "quote": "$2,713.90",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[9].description",
+   "value": "Staffing, per hour, lot 10",
+   "page": 1,
+   "quote": "Staffing, per hour, lot 10",
+   "status": "fuzzy",
+   "detail": "quote is on page 1, not page 2; quote matches the OCR text 95%"
+  },
+  {
+   "path": "line_items[9].quantity",
+   "value": 1.5,
+   "page": 2,
+   "quote": "1.5",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[9].unit_price",
+   "value": 39.33,
+   "page": 2,
+   "quote": "$39.33",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[9].amount",
+   "value": 58.99,
+   "page": 2,
+   "quote": "$58.99",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "subtotal",
+   "value": 7957.9,
+   "page": 2,
+   "quote": "Subtotal: $7,957.90",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "discount",
+   "value": 795.79,
+   "page": 2,
+   "quote": "Discount (10%): -$795.79",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "tax",
+   "value": 590.87,
+   "page": 2,
+   "quote": "Tax (8.25%): $590.87",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "total",
+   "value": 7752.98,
+   "page": 2,
+   "quote": "Total payable: $7,752.98",
+   "status": "ok",
+   "detail": ""
+  }
+ ],
+ "problems": [],
+ "rules": {
+  "checked": 12,
+  "violations": []
+ },
+ "repair": {
+  "rounds": 1,
+  "accepted": false,
+  "first_data": null,
+  "issues_before": 2,
+  "issues_after": 2
+ },
+ "stats": {
+  "model": "gemini-3.1-flash-lite",
+  "calls": 2,
+  "input_tokens": 5525,
+  "output_tokens": 4550,
+  "cost_usd": 0.008275725000000001,
+  "seconds": 25.44,
+  "pages": 2,
+  "fields_filled": 50,
+  "fields_grounded": 48,
+  "needs_review": 2
+ },
+ "review": [
+  "vendor_address",
+  "line_items[5].description"
+ ],
+ "input": {
+  "route": "hybrid",
+  "pages": [
+   "TAXINVOICE\nCopperleaf Catering Co.\n88WharStt,Porand,R97209,A\nInvoicenumberTi/2026/212\nDateofissue15May2026\nBilled to Aurora MobileLtd\nCurrency USD\nDescription  Qty  Unit price  Amount\nDessertplatter,lot1  4  $111.35  $445.40\nDessertplatter,lot2  4  $77.94  $311.76\nEquipmentrentalot  8  $130.18  $1,041.44\nLunchbuffet,perguest,lot4  1  $16.45  $16.45\nStaffing,perhour,lot5  10  $38.26  $382.60\nContinued on page2",
+   "InvoiceT/2026/212（continued）.page2of2\nDescription  Qty  Unit price  Amount\nDessertplatter,o  1  $136.77  $136.77\nEquipmentrental,lot7  11  $253.27  $2,785.97\nCoffee service,perhour,lot8  1.5  $43.08  $64.62\nEquipmentrental,lot9  10  $271.39  $2,713.90\nStaffing,perhour,lot0  1.5  $39.33  $58.99\nSubtotal:$7,957.90\nDiscount(10%):-$795.79\nTax(8.25%):$590.87\nTotalpayable:$7,752.98\nThankyou foryourbusiness."
+  ]
+ },
+ "recording": [
+  {
+   "data": {
+    "invoice_number": {
+     "value": "TI/2026/212",
+     "page": 1,
+     "quote": "Invoice number TI/2026/212"
+    },
+    "invoice_date": {
+     "value": "2026-05-15",
+     "page": 1,
+     "quote": "Date of issue 15 May 2026"
+    },
+    "due_date": {
+     "value": null,
+     "page": null,
+     "quote": null
+    },
+    "vendor_name": {
+     "value": "Copperleaf Catering Co.",
+     "page": 1,
+     "quote": "Copperleaf Catering Co."
+    },
+    "vendor_address": {
+     "value": "88 Wharf Street, Portland, OR 97209, USA",
+     "page": 1,
+     "quote": "88 Wharf Street, Portland, OR 97209, USA"
+    },
+    "customer_name": {
+     "value": "Aurora Mobile Ltd",
+     "page": 1,
+     "quote": "Billed to Aurora Mobile Ltd"
+    },
+    "currency": {
+     "value": "USD",
+     "page": 1,
+     "quote": "Currency USD"
+    },
+    "line_items": [
+     {
+      "description": {
+       "value": "Dessert platter, lot 1",
+       "page": 1,
+       "quote": "Dessert platter, lot 1"
+      },
+      "quantity": {
+       "value": 4,
+       "page": 1,
+       "quote": "4"
+      },
+      "unit_price": {
+       "value": 111.35,
+       "page": 1,
+       "quote": "$111.35"
+      },
+      "amount": {
+       "value": 445.4,
+       "page": 1,
+       "quote": "$445.40"
+      }
+     },
+     {
+      "description": {
+       "value": "Dessert platter, lot 2",
+       "page": 1,
+       "quote": "Dessert platter, lot 2"
+      },
+      "quantity": {
+       "value": 4,
+       "page": 1,
+       "quote": "4"
+      },
+      "unit_price": {
+       "value": 77.94,
+       "page": 1,
+       "quote": "$77.94"
+      },
+      "amount": {
+       "value": 311.76,
+       "page": 1,
+       "quote": "$311.76"
+      }
+     },
+     {
+      "description": {
+       "value": "Equipment rental, lot 3",
+       "page": 1,
+       "quote": "Equipment rental, lot 3"
+      },
+      "quantity": {
+       "value": 8,
+       "page": 1,
+       "quote": "8"
+      },
+      "unit_price": {
+       "value": 130.18,
+       "page": 1,
+       "quote": "$130.18"
+      },
+      "amount": {
+       "value": 1041.44,
+       "page": 1,
+       "quote": "$1,041.44"
+      }
+     },
+     {
+      "description": {
+       "value": "Lunch buffet, per guest, lot 4",
+       "page": 1,
+       "quote": "Lunch buffet, per guest, lot 4"
+      },
+      "quantity": {
+       "value": 1,
+       "page": 1,
+       "quote": "1"
+      },
+      "unit_price": {
+       "value": 16.45,
+       "page": 1,
+       "quote": "$16.45"
+      },
+      "amount": {
+       "value": 16.45,
+       "page": 1,
+       "quote": "$16.45"
+      }
+     },
+     {
+      "description": {
+       "value": "Staffing, per hour, lot 5",
+       "page": 1,
+       "quote": "Staffing, per hour, lot 5"
+      },
+      "quantity": {
+       "value": 10,
+       "page": 1,
+       "quote": "10"
+      },
+      "unit_price": {
+       "value": 38.26,
+       "page": 1,
+       "quote": "$38.26"
+      },
+      "amount": {
+       "value": 382.6,
+       "page": 1,
+       "quote": "$382.60"
+      }
+     },
+     {
+      "description": {
+       "value": "Dessert platter, lot 6",
+       "page": 2,
+       "quote": "Dessert platter, lot 6"
+      },
+      "quantity": {
+       "value": 1,
+       "page": 2,
+       "quote": "1"
+      },
+      "unit_price": {
+       "value": 136.77,
+       "page": 2,
+       "quote": "$136.77"
+      },
+      "amount": {
+       "value": 136.77,
+       "page": 2,
+       "quote": "$136.77"
+      }
+     },
+     {
+      "description": {
+       "value": "Equipment rental, lot 7",
+       "page": 2,
+       "quote": "Equipment rental, lot 7"
+      },
+      "quantity": {
+       "value": 11,
+       "page": 2,
+       "quote": "11"
+      },
+      "unit_price": {
+       "value": 253.27,
+       "page": 2,
+       "quote": "$253.27"
+      },
+      "amount": {
+       "value": 2785.97,
+       "page": 2,
+       "quote": "$2,785.97"
+      }
+     },
+     {
+      "description": {
+       "value": "Coffee service, per hour, lot 8",
+       "page": 2,
+       "quote": "Coffee service, per hour, lot 8"
+      },
+      "quantity": {
+       "value": 1.5,
+       "page": 2,
+       "quote": "1.5"
+      },
+      "unit_price": {
+       "value": 43.08,
+       "page": 2,
+       "quote": "$43.08"
+      },
+      "amount": {
+       "value": 64.62,
+       "page": 2,
+       "quote": "$64.62"
+      }
+     },
+     {
+      "description": {
+       "value": "Equipment rental, lot 9",
+       "page": 2,
+       "quote": "Equipment rental, lot 9"
+      },
+      "quantity": {
+       "value": 10,
+       "page": 2,
+       "quote": "10"
+      },
+      "unit_price": {
+       "value": 271.39,
+       "page": 2,
+       "quote": "$271.39"
+      },
+      "amount": {
+       "value": 2713.9,
+       "page": 2,
+       "quote": "$2,713.90"
+      }
+     },
+     {
+      "description": {
+       "value": "Staffing, per hour, lot 10",
+       "page": 2,
+       "quote": "Staffing, per hour, lot 10"
+      },
+      "quantity": {
+       "value": 1.5,
+       "page": 2,
+       "quote": "1.5"
+      },
+      "unit_price": {
+       "value": 39.33,
+       "page": 2,
+       "quote": "$39.33"
+      },
+      "amount": {
+       "value": 58.99,
+       "page": 2,
+       "quote": "$58.99"
+      }
+     }
+    ],
+    "subtotal": {
+     "value": 7957.9,
+     "page": 2,
+     "quote": "Subtotal: $7,957.90"
+    },
+    "discount": {
+     "value": 795.79,
+     "page": 2,
+     "quote": "Discount (10%): -$795.79"
+    },
+    "tax": {
+     "value": 590.87,
+     "page": 2,
+     "quote": "Tax (8.25%): $590.87"
+    },
+    "total": {
+     "value": 7752.98,
+     "page": 2,
+     "quote": "Total payable: $7,752.98"
+    }
+   },
+   "text": null,
+   "model": "gemini-3.1-flash-lite",
+   "usage": {
+    "input_tokens": 2895,
+    "output_tokens": 2275,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "seconds": 15.0
+  },
+  {
+   "data": {
+    "invoice_number": {
+     "value": "TI/2026/212",
+     "page": 1,
+     "quote": "Invoice number TI/2026/212"
+    },
+    "invoice_date": {
+     "value": "2026-05-15",
+     "page": 1,
+     "quote": "Date of issue 15 May 2026"
+    },
+    "due_date": {
+     "value": null,
+     "page": null,
+     "quote": null
+    },
+    "vendor_name": {
+     "value": "Copperleaf Catering Co.",
+     "page": 1,
+     "quote": "Copperleaf Catering Co."
+    },
+    "vendor_address": {
+     "value": "88 Wharf Street, Portland, OR 97209, USA",
+     "page": 1,
+     "quote": "88 Wharf Street, Portland, OR 97209, USA"
+    },
+    "customer_name": {
+     "value": "Aurora Mobile Ltd",
+     "page": 1,
+     "quote": "Billed to Aurora Mobile Ltd"
+    },
+    "currency": {
+     "value": "USD",
+     "page": 1,
+     "quote": "Currency USD"
+    },
+    "line_items": [
+     {
+      "description": {
+       "value": "Dessert platter, lot 1",
+       "page": 1,
+       "quote": "Dessert platter, lot 1"
+      },
+      "quantity": {
+       "value": 4,
+       "page": 1,
+       "quote": "4"
+      },
+      "unit_price": {
+       "value": 111.35,
+       "page": 1,
+       "quote": "$111.35"
+      },
+      "amount": {
+       "value": 445.4,
+       "page": 1,
+       "quote": "$445.40"
+      }
+     },
+     {
+      "description": {
+       "value": "Dessert platter, lot 2",
+       "page": 1,
+       "quote": "Dessert platter, lot 2"
+      },
+      "quantity": {
+       "value": 4,
+       "page": 1,
+       "quote": "4"
+      },
+      "unit_price": {
+       "value": 77.94,
+       "page": 1,
+       "quote": "$77.94"
+      },
+      "amount": {
+       "value": 311.76,
+       "page": 1,
+       "quote": "$311.76"
+      }
+     },
+     {
+      "description": {
+       "value": "Equipment rental, lot 3",
+       "page": 1,
+       "quote": "Equipment rental, lot 3"
+      },
+      "quantity": {
+       "value": 8,
+       "page": 1,
+       "quote": "8"
+      },
+      "unit_price": {
+       "value": 130.18,
+       "page": 1,
+       "quote": "$130.18"
+      },
+      "amount": {
+       "value": 1041.44,
+       "page": 1,
+       "quote": "$1,041.44"
+      }
+     },
+     {
+      "description": {
+       "value": "Lunch buffet, per guest, lot 4",
+       "page": 1,
+       "quote": "Lunch buffet, per guest, lot 4"
+      },
+      "quantity": {
+       "value": 1,
+       "page": 1,
+       "quote": "1"
+      },
+      "unit_price": {
+       "value": 16.45,
+       "page": 1,
+       "quote": "$16.45"
+      },
+      "amount": {
+       "value": 16.45,
+       "page": 1,
+       "quote": "$16.45"
+      }
+     },
+     {
+      "description": {
+       "value": "Staffing, per hour, lot 5",
+       "page": 1,
+       "quote": "Staffing, per hour, lot 5"
+      },
+      "quantity": {
+       "value": 10,
+       "page": 1,
+       "quote": "10"
+      },
+      "unit_price": {
+       "value": 38.26,
+       "page": 1,
+       "quote": "$38.26"
+      },
+      "amount": {
+       "value": 382.6,
+       "page": 1,
+       "quote": "$382.60"
+      }
+     },
+     {
+      "description": {
+       "value": "Dessert platter, lot 6",
+       "page": 2,
+       "quote": "Dessert platter, lot 6"
+      },
+      "quantity": {
+       "value": 1,
+       "page": 2,
+       "quote": "1"
+      },
+      "unit_price": {
+       "value": 136.77,
+       "page": 2,
+       "quote": "$136.77"
+      },
+      "amount": {
+       "value": 136.77,
+       "page": 2,
+       "quote": "$136.77"
+      }
+     },
+     {
+      "description": {
+       "value": "Equipment rental, lot 7",
+       "page": 2,
+       "quote": "Equipment rental, lot 7"
+      },
+      "quantity": {
+       "value": 11,
+       "page": 2,
+       "quote": "11"
+      },
+      "unit_price": {
+       "value": 253.27,
+       "page": 2,
+       "quote": "$253.27"
+      },
+      "amount": {
+       "value": 2785.97,
+       "page": 2,
+       "quote": "$2,785.97"
+      }
+     },
+     {
+      "description": {
+       "value": "Coffee service, per hour, lot 8",
+       "page": 2,
+       "quote": "Coffee service, per hour, lot 8"
+      },
+      "quantity": {
+       "value": 1.5,
+       "page": 2,
+       "quote": "1.5"
+      },
+      "unit_price": {
+       "value": 43.08,
+       "page": 2,
+       "quote": "$43.08"
+      },
+      "amount": {
+       "value": 64.62,
+       "page": 2,
+       "quote": "$64.62"
+      }
+     },
+     {
+      "description": {
+       "value": "Equipment rental, lot 9",
+       "page": 2,
+       "quote": "Equipment rental, lot 9"
+      },
+      "quantity": {
+       "value": 10,
+       "page": 2,
+       "quote": "10"
+      },
+      "unit_price": {
+       "value": 271.39,
+       "page": 2,
+       "quote": "$271.39"
+      },
+      "amount": {
+       "value": 2713.9,
+       "page": 2,
+       "quote": "$2,713.90"
+      }
+     },
+     {
+      "description": {
+       "value": "Staffing, per hour, lot 10",
+       "page": 2,
+       "quote": "Staffing, per hour, lot 10"
+      },
+      "quantity": {
+       "value": 1.5,
+       "page": 2,
+       "quote": "1.5"
+      },
+      "unit_price": {
+       "value": 39.33,
+       "page": 2,
+       "quote": "$39.33"
+      },
+      "amount": {
+       "value": 58.99,
+       "page": 2,
+       "quote": "$58.99"
+      }
+     }
+    ],
+    "subtotal": {
+     "value": 7957.9,
+     "page": 2,
+     "quote": "Subtotal: $7,957.90"
+    },
+    "discount": {
+     "value": 795.79,
+     "page": 2,
+     "quote": "Discount (10%): -$795.79"
+    },
+    "tax": {
+     "value": 590.87,
+     "page": 2,
+     "quote": "Tax (8.25%): $590.87"
+    },
+    "total": {
+     "value": 7752.98,
+     "page": 2,
+     "quote": "Total payable: $7,752.98"
+    }
+   },
+   "text": null,
+   "model": "gemini-3.1-flash-lite",
+   "usage": {
+    "input_tokens": 2630,
+    "output_tokens": 2275,
+    "cache_read_tokens": 2779,
+    "cache_write_tokens": 0
+   },
+   "seconds": 10.437
+  }
+ ]
+}

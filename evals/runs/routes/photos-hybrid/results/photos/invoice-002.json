@@ -1,0 +1,391 @@
+{
+ "document": "invoice-002.jpg",
+ "data": {
+  "invoice_number": "61/26-6037",
+  "invoice_date": "2026-10-09",
+  "due_date": "2026-10-23",
+  "vendor_name": "KESTREL OFFICE SUPPLY",
+  "vendor_address": "41 Larkspur Road, Leeds LS2 7HD, United Kingdom",
+  "customer_name": "Pinecrest Property Management",
+  "currency": "GBP",
+  "line_items": [
+   {
+    "description": "Ergonomic office chair",
+    "quantity": 7.0,
+    "unit_price": 221.29,
+    "amount": 1549.03
+   },
+   {
+    "description": "Desk lamp, LED",
+    "quantity": 4.0,
+    "unit_price": 56.48,
+    "amount": 225.92
+   },
+   {
+    "description": "Whiteboard markers, pack of 12",
+    "quantity": 12.0,
+    "unit_price": 10.24,
+    "amount": 122.88
+   }
+  ],
+  "subtotal": 1897.83,
+  "discount": null,
+  "tax": 379.57,
+  "total": 2277.4
+ },
+ "fields": [
+  {
+   "path": "invoice_number",
+   "value": "61/26-6037",
+   "page": 1,
+   "quote": "Rechnung / Invoice 61/26-6037",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "invoice_date",
+   "value": "2026-10-09",
+   "page": 1,
+   "quote": "Issued 2026-10-09",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "due_date",
+   "value": "2026-10-23",
+   "page": 1,
+   "quote": "Payable by 2026-10-23",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "vendor_name",
+   "value": "KESTREL OFFICE SUPPLY",
+   "page": 1,
+   "quote": "KESTREL OFFICE SUPPLY",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "vendor_address",
+   "value": "41 Larkspur Road, Leeds LS2 7HD, United Kingdom",
+   "page": 1,
+   "quote": "41 Larkspur Road | Leeds LS2 7HD | United Kingdom",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "customer_name",
+   "value": "Pinecrest Property Management",
+   "page": 1,
+   "quote": "Client: Pinecrest Property Management",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "currency",
+   "value": "GBP",
+   "page": 1,
+   "quote": "All amounts in GBP",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].description",
+   "value": "Ergonomic office chair",
+   "page": 1,
+   "quote": "Ergonomic office chair",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].quantity",
+   "value": 7.0,
+   "page": 1,
+   "quote": "7",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].unit_price",
+   "value": 221.29,
+   "page": 1,
+   "quote": "£221,29",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].amount",
+   "value": 1549.03,
+   "page": 1,
+   "quote": "£1.549,03",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].description",
+   "value": "Desk lamp, LED",
+   "page": 1,
+   "quote": "Desk lamp, LED",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].quantity",
+   "value": 4.0,
+   "page": 1,
+   "quote": "4",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].unit_price",
+   "value": 56.48,
+   "page": 1,
+   "quote": "£56,48",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].amount",
+   "value": 225.92,
+   "page": 1,
+   "quote": "£225,92",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[2].description",
+   "value": "Whiteboard markers, pack of 12",
+   "page": 1,
+   "quote": "Whiteboard markers, pack of 12",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[2].quantity",
+   "value": 12.0,
+   "page": 1,
+   "quote": "12",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[2].unit_price",
+   "value": 10.24,
+   "page": 1,
+   "quote": "£10,24",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[2].amount",
+   "value": 122.88,
+   "page": 1,
+   "quote": "£122,88",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "subtotal",
+   "value": 1897.83,
+   "page": 1,
+   "quote": "Net: £1.897,83",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "discount",
+   "value": null,
+   "page": null,
+   "quote": null,
+   "status": "empty",
+   "detail": ""
+  },
+  {
+   "path": "tax",
+   "value": 379.57,
+   "page": 1,
+   "quote": "VAT (20%): £379,57",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "total",
+   "value": 2277.4,
+   "page": 1,
+   "quote": "Gross total: £2.277,40",
+   "status": "ok",
+   "detail": ""
+  }
+ ],
+ "problems": [],
+ "rules": {
+  "checked": 6,
+  "violations": []
+ },
+ "repair": {
+  "rounds": 0,
+  "accepted": false,
+  "first_data": null,
+  "issues_before": 0,
+  "issues_after": 0
+ },
+ "stats": {
+  "model": "gemini-3.1-flash-lite",
+  "calls": 1,
+  "input_tokens": 1543,
+  "output_tokens": 1064,
+  "cost_usd": 0.00198175,
+  "seconds": 6.39,
+  "pages": 1,
+  "fields_filled": 22,
+  "fields_grounded": 22,
+  "needs_review": 0
+ },
+ "review": [],
+ "input": {
+  "route": "hybrid",
+  "pages": [
+   "KESTRELOFFICESUPPLY\n41LarkspurRoad|LeedsLS27HD|UnitedKingdom\nRechnung/Invoice 61/26-6037\nIssued2026-10-09Payableby2026-10-23\nClient:PinecrestProperty Management\nAllamountsin GBP\nItem\nErgonomicoffice chair  Qty  Rate  Line total\nDesklamp,LED  7  221,29  1.549,03\nWhiteboardmarkers,packof12  4  56,48  225,92\n12  10,24  122,88\nNet:1.897,83\nVAT(20%):379,57\nGrosstotal:2.277,40\nThank you foryourbusiness."
+  ]
+ },
+ "recording": [
+  {
+   "data": {
+    "invoice_number": {
+     "value": "61/26-6037",
+     "page": 1,
+     "quote": "Rechnung / Invoice 61/26-6037"
+    },
+    "invoice_date": {
+     "value": "2026-10-09",
+     "page": 1,
+     "quote": "Issued 2026-10-09"
+    },
+    "due_date": {
+     "value": "2026-10-23",
+     "page": 1,
+     "quote": "Payable by 2026-10-23"
+    },
+    "vendor_name": {
+     "value": "KESTREL OFFICE SUPPLY",
+     "page": 1,
+     "quote": "KESTREL OFFICE SUPPLY"
+    },
+    "vendor_address": {
+     "value": "41 Larkspur Road, Leeds LS2 7HD, United Kingdom",
+     "page": 1,
+     "quote": "41 Larkspur Road | Leeds LS2 7HD | United Kingdom"
+    },
+    "customer_name": {
+     "value": "Pinecrest Property Management",
+     "page": 1,
+     "quote": "Client: Pinecrest Property Management"
+    },
+    "currency": {
+     "value": "GBP",
+     "page": 1,
+     "quote": "All amounts in GBP"
+    },
+    "line_items": [
+     {
+      "description": {
+       "value": "Ergonomic office chair",
+       "page": 1,
+       "quote": "Ergonomic office chair"
+      },
+      "quantity": {
+       "value": 7,
+       "page": 1,
+       "quote": "7"
+      },
+      "unit_price": {
+       "value": 221.29,
+       "page": 1,
+       "quote": "£221,29"
+      },
+      "amount": {
+       "value": 1549.03,
+       "page": 1,
+       "quote": "£1.549,03"
+      }
+     },
+     {
+      "description": {
+       "value": "Desk lamp, LED",
+       "page": 1,
+       "quote": "Desk lamp, LED"
+      },
+      "quantity": {
+       "value": 4,
+       "page": 1,
+       "quote": "4"
+      },
+      "unit_price": {
+       "value": 56.48,
+       "page": 1,
+       "quote": "£56,48"
+      },
+      "amount": {
+       "value": 225.92,
+       "page": 1,
+       "quote": "£225,92"
+      }
+     },
+     {
+      "description": {
+       "value": "Whiteboard markers, pack of 12",
+       "page": 1,
+       "quote": "Whiteboard markers, pack of 12"
+      },
+      "quantity": {
+       "value": 12,
+       "page": 1,
+       "quote": "12"
+      },
+      "unit_price": {
+       "value": 10.24,
+       "page": 1,
+       "quote": "£10,24"
+      },
+      "amount": {
+       "value": 122.88,
+       "page": 1,
+       "quote": "£122,88"
+      }
+     }
+    ],
+    "subtotal": {
+     "value": 1897.83,
+     "page": 1,
+     "quote": "Net: £1.897,83"
+    },
+    "discount": {
+     "value": null,
+     "page": null,
+     "quote": null
+    },
+    "tax": {
+     "value": 379.57,
+     "page": 1,
+     "quote": "VAT (20%): £379,57"
+    },
+    "total": {
+     "value": 2277.4,
+     "page": 1,
+     "quote": "Gross total: £2.277,40"
+    }
+   },
+   "text": null,
+   "model": "gemini-3.1-flash-lite",
+   "usage": {
+    "input_tokens": 1543,
+    "output_tokens": 1064,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "seconds": 6.391
+  }
+ ]
+}

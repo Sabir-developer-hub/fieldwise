@@ -1,0 +1,391 @@
+{
+ "document": "invoice-002.pdf",
+ "data": {
+  "invoice_number": "61/26-6037",
+  "invoice_date": "2026-10-09",
+  "due_date": "2026-10-23",
+  "vendor_name": "KESTRELOFFICESUPPLY",
+  "vendor_address": "41LarkspurRoad, LeedsLS27HD, UnitedKingdom",
+  "customer_name": "PinecrestProperty Management",
+  "currency": "GBP",
+  "line_items": [
+   {
+    "description": "Ergonomicoffice chair",
+    "quantity": 7.0,
+    "unit_price": 221.29,
+    "amount": 1549.03
+   },
+   {
+    "description": "Desklamp,LED",
+    "quantity": 4.0,
+    "unit_price": 56.48,
+    "amount": 225.92
+   },
+   {
+    "description": "Whiteboardmarkers,packof12",
+    "quantity": 12.0,
+    "unit_price": 10.24,
+    "amount": 122.88
+   }
+  ],
+  "subtotal": 1897.83,
+  "discount": null,
+  "tax": 379.57,
+  "total": 2277.4
+ },
+ "fields": [
+  {
+   "path": "invoice_number",
+   "value": "61/26-6037",
+   "page": 1,
+   "quote": "Rechnung/Invoice 61/26-6037",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "invoice_date",
+   "value": "2026-10-09",
+   "page": 1,
+   "quote": "Issued2026-10-09",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "due_date",
+   "value": "2026-10-23",
+   "page": 1,
+   "quote": "Payableby2026-10-23",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "vendor_name",
+   "value": "KESTRELOFFICESUPPLY",
+   "page": 1,
+   "quote": "KESTRELOFFICESUPPLY",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "vendor_address",
+   "value": "41LarkspurRoad, LeedsLS27HD, UnitedKingdom",
+   "page": 1,
+   "quote": "41LarkspurRoad|LeedsLS27HD|UnitedKingdom",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "customer_name",
+   "value": "PinecrestProperty Management",
+   "page": 1,
+   "quote": "Client:PinecrestProperty Management",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "currency",
+   "value": "GBP",
+   "page": 1,
+   "quote": "Allamounts in GBP",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].description",
+   "value": "Ergonomicoffice chair",
+   "page": 1,
+   "quote": "Ergonomicoffice chair  7  221,29  1.549,03",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].quantity",
+   "value": 7.0,
+   "page": 1,
+   "quote": "Ergonomicoffice chair  7  221,29  1.549,03",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].unit_price",
+   "value": 221.29,
+   "page": 1,
+   "quote": "Ergonomicoffice chair  7  221,29  1.549,03",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].amount",
+   "value": 1549.03,
+   "page": 1,
+   "quote": "Ergonomicoffice chair  7  221,29  1.549,03",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].description",
+   "value": "Desklamp,LED",
+   "page": 1,
+   "quote": "Desklamp,LED  4  56,48  225,92",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].quantity",
+   "value": 4.0,
+   "page": 1,
+   "quote": "Desklamp,LED  4  56,48  225,92",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].unit_price",
+   "value": 56.48,
+   "page": 1,
+   "quote": "Desklamp,LED  4  56,48  225,92",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].amount",
+   "value": 225.92,
+   "page": 1,
+   "quote": "Desklamp,LED  4  56,48  225,92",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[2].description",
+   "value": "Whiteboardmarkers,packof12",
+   "page": 1,
+   "quote": "Whiteboardmarkers,packof12  12  10,24  122,88",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[2].quantity",
+   "value": 12.0,
+   "page": 1,
+   "quote": "Whiteboardmarkers,packof12  12  10,24  122,88",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[2].unit_price",
+   "value": 10.24,
+   "page": 1,
+   "quote": "Whiteboardmarkers,packof12  12  10,24  122,88",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[2].amount",
+   "value": 122.88,
+   "page": 1,
+   "quote": "Whiteboardmarkers,packof12  12  10,24  122,88",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "subtotal",
+   "value": 1897.83,
+   "page": 1,
+   "quote": "Net:1.897,83",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "discount",
+   "value": null,
+   "page": null,
+   "quote": null,
+   "status": "empty",
+   "detail": ""
+  },
+  {
+   "path": "tax",
+   "value": 379.57,
+   "page": 1,
+   "quote": "VAT(20%):379,57",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "total",
+   "value": 2277.4,
+   "page": 1,
+   "quote": "Grosstotal:2.277,40",
+   "status": "ok",
+   "detail": ""
+  }
+ ],
+ "problems": [],
+ "rules": {
+  "checked": 6,
+  "violations": []
+ },
+ "repair": {
+  "rounds": 0,
+  "accepted": false,
+  "first_data": null,
+  "issues_before": 0,
+  "issues_after": 0
+ },
+ "stats": {
+  "model": "gemini-3.1-flash-lite",
+  "calls": 1,
+  "input_tokens": 411,
+  "output_tokens": 1282,
+  "cost_usd": 0.00202575,
+  "seconds": 3.5,
+  "pages": 1,
+  "fields_filled": 22,
+  "fields_grounded": 22,
+  "needs_review": 0
+ },
+ "review": [],
+ "input": {
+  "route": "ocr",
+  "pages": [
+   "KESTRELOFFICESUPPLY\n41LarkspurRoad|LeedsLS27HD|UnitedKingdom\nRechnung/Invoice 61/26-6037\nIssued2026-10-09 Payableby2026-10-23\nClient:PinecrestProperty Management\nAllamounts in GBP\nItem  Qty  Rate  Line total\nErgonomicoffice chair  7  221,29  1.549,03\nDesklamp,LED  4  56,48  225,92\nWhiteboardmarkers,packof12  12  10,24  122,88\nNet:1.897,83\nVAT(20%):379,57\nGrosstotal:2.277,40\nThankyou foryour business."
+  ]
+ },
+ "recording": [
+  {
+   "data": {
+    "invoice_number": {
+     "value": "61/26-6037",
+     "page": 1,
+     "quote": "Rechnung/Invoice 61/26-6037"
+    },
+    "invoice_date": {
+     "value": "2026-10-09",
+     "page": 1,
+     "quote": "Issued2026-10-09"
+    },
+    "due_date": {
+     "value": "2026-10-23",
+     "page": 1,
+     "quote": "Payableby2026-10-23"
+    },
+    "vendor_name": {
+     "value": "KESTRELOFFICESUPPLY",
+     "page": 1,
+     "quote": "KESTRELOFFICESUPPLY"
+    },
+    "vendor_address": {
+     "value": "41LarkspurRoad, LeedsLS27HD, UnitedKingdom",
+     "page": 1,
+     "quote": "41LarkspurRoad|LeedsLS27HD|UnitedKingdom"
+    },
+    "customer_name": {
+     "value": "PinecrestProperty Management",
+     "page": 1,
+     "quote": "Client:PinecrestProperty Management"
+    },
+    "currency": {
+     "value": "GBP",
+     "page": 1,
+     "quote": "Allamounts in GBP"
+    },
+    "line_items": [
+     {
+      "description": {
+       "value": "Ergonomicoffice chair",
+       "page": 1,
+       "quote": "Ergonomicoffice chair  7  221,29  1.549,03"
+      },
+      "quantity": {
+       "value": 7,
+       "page": 1,
+       "quote": "Ergonomicoffice chair  7  221,29  1.549,03"
+      },
+      "unit_price": {
+       "value": 221.29,
+       "page": 1,
+       "quote": "Ergonomicoffice chair  7  221,29  1.549,03"
+      },
+      "amount": {
+       "value": 1549.03,
+       "page": 1,
+       "quote": "Ergonomicoffice chair  7  221,29  1.549,03"
+      }
+     },
+     {
+      "description": {
+       "value": "Desklamp,LED",
+       "page": 1,
+       "quote": "Desklamp,LED  4  56,48  225,92"
+      },
+      "quantity": {
+       "value": 4,
+       "page": 1,
+       "quote": "Desklamp,LED  4  56,48  225,92"
+      },
+      "unit_price": {
+       "value": 56.48,
+       "page": 1,
+       "quote": "Desklamp,LED  4  56,48  225,92"
+      },
+      "amount": {
+       "value": 225.92,
+       "page": 1,
+       "quote": "Desklamp,LED  4  56,48  225,92"
+      }
+     },
+     {
+      "description": {
+       "value": "Whiteboardmarkers,packof12",
+       "page": 1,
+       "quote": "Whiteboardmarkers,packof12  12  10,24  122,88"
+      },
+      "quantity": {
+       "value": 12,
+       "page": 1,
+       "quote": "Whiteboardmarkers,packof12  12  10,24  122,88"
+      },
+      "unit_price": {
+       "value": 10.24,
+       "page": 1,
+       "quote": "Whiteboardmarkers,packof12  12  10,24  122,88"
+      },
+      "amount": {
+       "value": 122.88,
+       "page": 1,
+       "quote": "Whiteboardmarkers,packof12  12  10,24  122,88"
+      }
+     }
+    ],
+    "subtotal": {
+     "value": 1897.83,
+     "page": 1,
+     "quote": "Net:1.897,83"
+    },
+    "discount": {
+     "value": null,
+     "page": null,
+     "quote": null
+    },
+    "tax": {
+     "value": 379.57,
+     "page": 1,
+     "quote": "VAT(20%):379,57"
+    },
+    "total": {
+     "value": 2277.4,
+     "page": 1,
+     "quote": "Grosstotal:2.277,40"
+    }
+   },
+   "text": null,
+   "model": "gemini-3.1-flash-lite",
+   "usage": {
+    "input_tokens": 411,
+    "output_tokens": 1282,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "seconds": 3.5
+  }
+ ]
+}

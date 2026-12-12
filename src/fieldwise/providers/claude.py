@@ -2,10 +2,13 @@
 
 from __future__ import annotations
 
+import base64
 import json
 import os
+from collections.abc import Sequence
 from typing import Any
 
+from fieldwise.images import PageImage
 from fieldwise.types import Completion, Usage
 
 DEFAULT_MODEL = os.environ.get("FIELDWISE_CLAUDE_MODEL", "claude-haiku-5-5")
@@ -24,10 +27,17 @@ class ClaudeProvider:
         self.model = model
         self.max_tokens = max_tokens
 
-    def complete(self, system: str, prompt: str, schema: dict) -> Completion:
+    def complete(self, system: str, prompt: str, schema: dict,
+                 images: Sequence[PageImage] = ()) -> Completion:
+        content: Any = prompt
+        if images:
+            content = [{"type": "image", "source": {
+                "type": "base64", "media_type": im.mime,
+                "data": base64.b64encode(im.data).decode()}} for im in images]
+            content.append({"type": "text", "text": prompt})
         resp = self.client.messages.create(
             model=self.model, max_tokens=self.max_tokens, system=system,
-            messages=[{"role": "user", "content": prompt}],
+            messages=[{"role": "user", "content": content}],
             tools=[{"name": TOOL, "description": "Record the extracted fields.",
                     "input_schema": schema}],
             tool_choice={"type": "tool", "name": TOOL},

@@ -308,7 +308,7 @@ def report(summary: dict, docs: list[DocScore], title: str = "fieldwise eval") -
 
 # --- finding test cases ----------------------------------------------------------------
 
-DOC_SUFFIXES = (".pdf", ".txt", ".md")
+DOC_SUFFIXES = (".pdf", ".txt", ".md", ".png", ".jpg", ".jpeg", ".tif", ".tiff", ".webp")
 
 
 def find_cases(paths: list[str | Path]) -> list[tuple[str, Path, Path]]:

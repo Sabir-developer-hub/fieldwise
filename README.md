@@ -1,12 +1,12 @@
 # fieldwise
 
-**Pull structured data out of documents, with evidence for every field.**
+**Pull structured data out of documents, scans and photos, with evidence for every field.**
 
 [![CI](https://github.com/Sabir-developer-hub/fieldwise/actions/workflows/ci.yml/badge.svg)](https://github.com/Sabir-developer-hub/fieldwise/actions/workflows/ci.yml)
 
-> Status: early development (milestone 3 of 7). See the roadmap below.
+> Status: early development (milestone 4 of 7). See the roadmap below.
 
-Give fieldwise a PDF and a schema (or use the built-in invoice schema), and it returns clean JSON. Every value comes with the **page and exact text it was read from**, and fieldwise checks that text against the document before you see the result. It also checks that the numbers agree with each other (line items add up to the subtotal, and so on). Values it cannot verify are flagged for review instead of silently passing as correct.
+Give fieldwise a PDF, a scan or a photo and a schema (or use the built-in invoice schema), and it returns clean JSON. Every value comes with the **page and exact text it was read from**, and fieldwise checks that text against the document before you see the result. It also checks that the numbers agree with each other (line items add up to the subtotal, and so on). Values it cannot verify are flagged for review instead of silently passing as correct.
 
 ```text
 $ fieldwise extract examples/invoices/invoice-003.pdf
@@ -48,6 +48,7 @@ fieldwise asks the model for a quote next to every value and then checks two thi
 | status | meaning |
 |---|---|
 | `ok` | the quote is in the document and contains the value |
+| `fuzzy` | the same, on a scan or photo, where the quote matches the OCR text only approximately (see below) |
 | `empty` | no value: the document doesn't show this field |
 | `no_quote` | a value without evidence: can't be verified |
 | `quote_not_found` | the quote is not in the document (invented or paraphrased) |
@@ -77,10 +78,11 @@ git clone https://github.com/Sabir-developer-hub/fieldwise.git
 cd fieldwise
 python -m venv .venv
 .venv\Scripts\activate              # Windows; on macOS/Linux: source .venv/bin/activate
-pip install -e ".[gemini,synth]"    # or .[openai] / .[claude]
+pip install -e ".[gemini,synth,scans]"   # or .[openai] / .[claude]; scans = OCR for images
 copy .env.example .env              # then add your key (see above)
 
 fieldwise extract examples/invoices/invoice-001.pdf
+fieldwise extract examples/photos/invoice-003.jpg           # a phone photo
 fieldwise extract examples/invoices/*.pdf --out results/   # one full JSON per document
 fieldwise generate --out my-invoices --count 20            # more synthetic test invoices
 ```
@@ -99,7 +101,7 @@ Grounding checks each value against the page. Rules check the values against eac
 When a rule fails, or a value is ungrounded, fieldwise runs **one targeted repair round**. It tells the model exactly which fields disagree and by how much, shows it its previous answer, and asks it to re-read those fields. Two safeguards keep the repair honest:
 
 - The model is told to keep numbers exactly as printed and **never change a value just to make the arithmetic work**. If it does anyway, the invented number fails grounding, because it isn't on the page.
-- A repaired answer replaces the first one **only if it has fewer issues**, so a repair round can never make the result worse.
+- A repaired answer replaces the first one **only if it has fewer issues**, and every value it dropped counts as an issue. Without that rule, emptying a field whose quote didn't check out would "fix" it by deleting data. The scan evals caught exactly that (see below).
 
 When a rule still fails and every value in it was verified against the page, fieldwise says so: the document itself doesn't add up. That's a vendor error for a person to look at, not a misread.
 
@@ -180,6 +182,51 @@ fieldwise eval examples/invoices examples/invoices-with-errors \
 
 CI runs exactly this on every push. If a code change makes the same model replies score worse, the command exits with code 3 and the build fails. Examples: grounding rejects a correct quote, a rule raises a false alarm, the scorer stops matching case. It catches regressions in the code, not in the model. To compare models or prompts, run a fresh `--out` run and pass the old `scores.json` as `--baseline`. `--min-accuracy 0.98` sets an absolute floor.
 
+## Scans and photos
+
+A scan or photo has no text layer, so fieldwise needs another way to read it. There are three **routes**, chosen with `--route`:
+
+| route | what the model sees | quotes are checked against |
+|---|---|---|
+| `ocr` | text read from the image by local OCR | the OCR text |
+| `vision` | the page images | the OCR text |
+| `hybrid` | the page images plus the OCR text | the OCR text |
+
+The default, `auto`, uses the text layer when a PDF has one and **`vision`** otherwise, because vision won the comparison below. OCR runs locally and free with [RapidOCR](https://github.com/RapidAI/RapidOCR); its models come inside the pip package, so nothing else is downloaded. OCR text is always produced, even on the vision route, so a vision model's quotes are still checked against something on the page.
+
+OCR makes mistakes: "£25.87" becomes "f25.87", spaces disappear, "TI" becomes "Tl". So on scans, a quote that isn't found exactly can still match the OCR text approximately. That field is marked `fuzzy`, not `ok`. **Digits must match exactly**, so "lot 3" never matches "lot 9", and a number the OCR read differently goes to review instead.
+
+### Results: three routes, same invoices
+
+`fieldwise generate --look scan` and `--look photo` turn the 12 example invoices into **scans** (grayscale, 150 dpi, skewed, speckled, JPEG-compressed, image-only PDFs) and **phone photos** (perspective, on a desk, uneven light, warm paper). The answer keys are identical to the digital versions in `examples/invoices`, where the text route scores 100%. Gemini 3.1 Flash-Lite, free tier:
+
+| | `ocr` | `vision` | `hybrid` |
+|---|---|---|---|
+| fields correct, scans | 78.6% | **100%** | 100% |
+| fields correct, photos | 79.5% | **100%** | 100% |
+| documents fully correct, scans / photos | 0 / 0 | **12 / 12** | 12 / 12 |
+| cost per page, scans / photos | $0.0024 / $0.0034 | $0.0030 / $0.0034 | $0.0032 / $0.0035 |
+| mean latency, scans / photos | 5.1 s / 6.8 s | 12.6 s / 15.1 s | 12.4 s / 15.2 s |
+
+Full reports: [evals/runs/routes](evals/runs/routes). One run per cell, so small differences are noise: across three runs on each set, hybrid scored between 97.5% and 100%, while vision scored 100% in all four of its runs.
+
+What this shows:
+
+- **For this model, sending the image wins.** Vision was perfect on every run, costs about the same as OCR text, and needs no extra input. That's why `auto` uses it. OCR is cheaper and faster on scans, but gets a fifth of the fields wrong.
+- **The OCR route fails mostly on lost spaces.** The bundled OCR model often drops the space between English words (`RavenwoodAnalytics`). The model copies that faithfully, and it counts as wrong, because that is what would end up in a database. Numbers survived: totals, tax and unit prices were right on every route. A stronger OCR engine would narrow the gap, and the route is where you'd plug one in.
+- **Giving the model both images and OCR text didn't help.** In two of three runs, hybrid copied OCR garble ("Websit mockups, er page") into a value on one invoice, despite being told to trust the image.
+
+**Bugs these evals found and fixed:**
+
+1. **Repair could win by deleting data.** OCR squashes dates (`5May2026`), so a correctly read date failed grounding. In the repair round the model emptied the field, an empty field isn't an issue, and the answer with fewer correct values won. Accepted repairs on the OCR route lowered correct fields from 274 to 245 in the first runs. The fix: dropped values now count against a repair, and dates are recognised in squashed OCR text. OCR-route accuracy rose from 76.1% to 78.6% on scans and from 73.6% to 79.5% on photos, and fewer repair calls were needed.
+2. **Repair could copy OCR mistakes.** On the hybrid route, a repair round "fixed" ungrounded descriptions by copying the garbled OCR text, so its quotes would match (51 → 42 correct fields on one photo). The repair prompt for image routes now says the OCR text can be wrong and the image wins. In the re-run no repair round happened, so this fix is covered by a test but not yet confirmed live.
+
+On the other side, a repair round on the vision route took one scan from 14 to 23 correct fields.
+
+**A limit these evals found:** grounding can't catch an error that is already in the OCR text. If OCR reads `RavenwoodAnalytics` and the model copies it, the quote is genuinely "on the page", so the field passes. On the OCR route only 0 of 76 wrong fields (scans) and 5 of 73 (photos) reached the review queue. Milestone 5 (confidence) is about catching what grounding can't.
+
+These are synthetic scans and photos: closer to real life than digital PDFs, but still a lab test.
+
 ## Synthetic invoices with an answer key
 
 `fieldwise generate` writes realistic invoices as PDFs, each with a JSON answer key that matches the `invoice` schema exactly. The invoices are random but reproducible (`--seed`), and all companies are invented. They vary the way real invoices do:
@@ -189,7 +236,7 @@ CI runs exactly this on every push. If a code change makes the same model replie
 - **Different date formats:** `14/03/2026`, `14 Mar 2026`, `March 14, 2026`, `2026-03-14`.
 - **Four currencies**, fractional quantities, and optional fields that are sometimes missing (no due date, no tax).
 
-`--errors 0.25` makes a quarter of them contain a printed mistake (a line priced wrong, a wrong subtotal or a typo in the total); the answer key records the values as printed, the kind of mistake and the rule it should make fail.
+`--look scan` or `--look photo` turns each invoice into a scanned, image-only PDF or a phone photo (a JPEG, or a PDF of photos for two-page invoices), with the same answer key. `--errors 0.25` makes a quarter of them contain a printed mistake (a line priced wrong, a wrong subtotal or a typo in the total); the answer key records the values as printed, the kind of mistake and the rule it should make fail.
 
 Because every value is known, accuracy can be measured field by field with no hand labelling. A test generates 12 invoices and checks that every answer-key value can be found in its PDF's text, so the generator and the checker can't drift apart.
 
@@ -218,9 +265,9 @@ Behind the scenes every value in the schema is wrapped as `{value, page, quote}`
 
 | command | what it does |
 |---|---|
-| `fieldwise extract <files> [--schema invoice\|file.json] [--provider gemini\|openai\|claude] [--model M] [--repairs N] [--full] [--out DIR]` | Extract and check; `--full` prints evidence, rules and stats too; `--repairs 0` turns repair off. |
-| `fieldwise eval <folders> [--out DIR] [--replay DIR] [--baseline scores.json] [--max-drop 0.005] [--min-accuracy F] [--limit N] [--fresh]` | Score extraction against answer keys; exits 3 on a regression. Also takes `--schema`, `--provider`, `--model`, `--repairs`. |
-| `fieldwise generate --out DIR [--count N] [--seed S] [--errors F]` | Synthetic invoices with answer keys; `--errors` adds printed mistakes. |
+| `fieldwise extract <files> [--schema invoice\|file.json] [--provider gemini\|openai\|claude] [--model M] [--route auto\|text\|ocr\|vision\|hybrid] [--repairs N] [--full] [--out DIR]` | Extract and check PDFs, images (.jpg, .png, .tif, .webp), .txt or .md; `--full` prints evidence, rules and stats too; `--repairs 0` turns repair off. |
+| `fieldwise eval <folders> [--out DIR] [--replay DIR] [--baseline scores.json] [--max-drop 0.005] [--min-accuracy F] [--limit N] [--fresh]` | Score extraction against answer keys; exits 3 on a regression. Also takes `--schema`, `--provider`, `--model`, `--route`, `--repairs`. |
+| `fieldwise generate --out DIR [--count N] [--seed S] [--errors F] [--look pdf\|scan\|photo]` | Synthetic invoices with answer keys; `--errors` adds printed mistakes, `--look` makes scans or photos. |
 | `fieldwise schema [name]` | List built-in schemas or print one. |
 
 ## Roadmap
@@ -228,7 +275,7 @@ Behind the scenes every value in the schema is wrapped as `{value, page, quote}`
 - [x] **M1 Core extraction**: schema subset, evidence for every field, grounding checks, Gemini/OpenAI/Claude structured output, synthetic invoice generator, CLI, tests, CI
 - [x] **M2 Validation and repair**: business rules in the schema (sums, per-row products, date order), a targeted repair round that can't make results worse, "document doesn't add up" detection, invoices with printed mistakes
 - [x] **M3 Field-level evals**: exact and normalised match per field, whole-document accuracy, printed-mistake detection, review-queue quality, cost per page, record and replay, CI regression gate
-- [ ] **M4 Scans and photos**: OCR route vs vision-model route, on public receipt and form datasets
+- [x] **M4 Scans and photos**: OCR, vision and hybrid routes compared on synthetic scans and photos, local OCR, approximate grounding against OCR text, image input for all three providers
 - [ ] **M5 Confidence and review**: check that confidence means something, plus a review page where corrections become new test data
 - [ ] **M6 Service**: batch API, CSV/Excel export, Docker, demo
 - [ ] **M7 Benchmarks**: models × routes × prompts on accuracy, cost and speed
@@ -238,7 +285,7 @@ Behind the scenes every value in the schema is wrapped as `{value, page, quote}`
 ```bash
 pip install -e ".[dev]"
 ruff check src tests
-pytest -q          # 79 offline tests, no API key needed
+pytest -q          # 98 offline tests, no API key needed (OCR tests run the real local OCR)
 ```
 
 ## License

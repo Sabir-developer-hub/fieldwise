@@ -1,0 +1,331 @@
+{
+ "document": "invoice-011.pdf",
+ "data": {
+  "invoice_number": "QU201424",
+  "invoice_date": "2026-05-24",
+  "due_date": null,
+  "vendor_name": "Quartzline Software Inc.",
+  "vendor_address": "2200 Cedar Avenue, Suite 400, Austin, TX 78701, USA",
+  "customer_name": "Ironbridge Robotics",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "API platform subscription, monthly",
+    "quantity": 12.0,
+    "unit_price": 759.78,
+    "amount": 9117.36
+   },
+   {
+    "description": "Additional user seats",
+    "quantity": 1.0,
+    "unit_price": 28.32,
+    "amount": 28.32
+   }
+  ],
+  "subtotal": 9145.68,
+  "discount": null,
+  "tax": null,
+  "total": 9145.68
+ },
+ "fields": [
+  {
+   "path": "invoice_number",
+   "value": "QU201424",
+   "page": 1,
+   "quote": "Reference: QU201424",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "invoice_date",
+   "value": "2026-05-24",
+   "page": 1,
+   "quote": "Billing date: May 24, 2026",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "due_date",
+   "value": null,
+   "page": null,
+   "quote": null,
+   "status": "empty",
+   "detail": ""
+  },
+  {
+   "path": "vendor_name",
+   "value": "Quartzline Software Inc.",
+   "page": 1,
+   "quote": "Quartzline Software Inc.",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "vendor_address",
+   "value": "2200 Cedar Avenue, Suite 400, Austin, TX 78701, USA",
+   "page": 1,
+   "quote": "2200 Cedar Avenue, Suite 400\nAustin, TX 78701\nUSA",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "customer_name",
+   "value": "Ironbridge Robotics",
+   "page": 1,
+   "quote": "Customer: Ironbridge Robotics",
+   "status": "fuzzy",
+   "detail": "quote matches the OCR text 96%"
+  },
+  {
+   "path": "currency",
+   "value": "USD",
+   "page": 1,
+   "quote": "Amounts in USD",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].description",
+   "value": "API platform subscription, monthly",
+   "page": 1,
+   "quote": "12 x API platform subscription, monthly @ $759.78 = $9,117.36",
+   "status": "fuzzy",
+   "detail": "quote matches the OCR text 98%"
+  },
+  {
+   "path": "line_items[0].quantity",
+   "value": 12.0,
+   "page": 1,
+   "quote": "12 x API platform subscription, monthly @ $759.78 = $9,117.36",
+   "status": "fuzzy",
+   "detail": "quote matches the OCR text 98%"
+  },
+  {
+   "path": "line_items[0].unit_price",
+   "value": 759.78,
+   "page": 1,
+   "quote": "12 x API platform subscription, monthly @ $759.78 = $9,117.36",
+   "status": "fuzzy",
+   "detail": "quote matches the OCR text 98%"
+  },
+  {
+   "path": "line_items[0].amount",
+   "value": 9117.36,
+   "page": 1,
+   "quote": "12 x API platform subscription, monthly @ $759.78 = $9,117.36",
+   "status": "fuzzy",
+   "detail": "quote matches the OCR text 98%"
+  },
+  {
+   "path": "line_items[1].description",
+   "value": "Additional user seats",
+   "page": 1,
+   "quote": "1 x Additional user seats @ $28.32 = $28.32",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].quantity",
+   "value": 1.0,
+   "page": 1,
+   "quote": "1 x Additional user seats @ $28.32 = $28.32",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].unit_price",
+   "value": 28.32,
+   "page": 1,
+   "quote": "1 x Additional user seats @ $28.32 = $28.32",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].amount",
+   "value": 28.32,
+   "page": 1,
+   "quote": "1 x Additional user seats @ $28.32 = $28.32",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "subtotal",
+   "value": 9145.68,
+   "page": 1,
+   "quote": "Sum of charges: $9,145.68",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "discount",
+   "value": null,
+   "page": null,
+   "quote": null,
+   "status": "empty",
+   "detail": ""
+  },
+  {
+   "path": "tax",
+   "value": null,
+   "page": null,
+   "quote": null,
+   "status": "empty",
+   "detail": ""
+  },
+  {
+   "path": "total",
+   "value": 9145.68,
+   "page": 1,
+   "quote": "Amount due: $9,145.68",
+   "status": "ok",
+   "detail": ""
+  }
+ ],
+ "problems": [],
+ "rules": {
+  "checked": 4,
+  "violations": []
+ },
+ "repair": {
+  "rounds": 0,
+  "accepted": false,
+  "first_data": null,
+  "issues_before": 0,
+  "issues_after": 0
+ },
+ "stats": {
+  "model": "gemini-3.1-flash-lite",
+  "calls": 1,
+  "input_tokens": 1330,
+  "output_tokens": 988,
+  "cost_usd": 0.0018145,
+  "seconds": 4.33,
+  "pages": 1,
+  "fields_filled": 16,
+  "fields_grounded": 16,
+  "needs_review": 0
+ },
+ "review": [],
+ "input": {
+  "route": "vision",
+  "pages": [
+   "Quartzline SoftwareInc.\n2200 CedarAvenue,Suite400\nAustin,TX78701\nUSA\nSTATEMENTOFCHARGES\nReference:QU201424\nBilling date:May24,2026\nCustomer:lronbridge Robotics\nAmountsinUSD\n12×APIplatform subscription,monthly@$759.78=$9,117.36\n1xAdditionaluser seats@$28.32=$28.32\nSum ofcharges:$9,145.68\nAmount due:$9,145.68\nThank you foryourbusiness."
+  ]
+ },
+ "recording": [
+  {
+   "data": {
+    "invoice_number": {
+     "value": "QU201424",
+     "page": 1,
+     "quote": "Reference: QU201424"
+    },
+    "invoice_date": {
+     "value": "2026-05-24",
+     "page": 1,
+     "quote": "Billing date: May 24, 2026"
+    },
+    "due_date": {
+     "value": null,
+     "page": null,
+     "quote": null
+    },
+    "vendor_name": {
+     "value": "Quartzline Software Inc.",
+     "page": 1,
+     "quote": "Quartzline Software Inc."
+    },
+    "vendor_address": {
+     "value": "2200 Cedar Avenue, Suite 400, Austin, TX 78701, USA",
+     "page": 1,
+     "quote": "2200 Cedar Avenue, Suite 400\nAustin, TX 78701\nUSA"
+    },
+    "customer_name": {
+     "value": "Ironbridge Robotics",
+     "page": 1,
+     "quote": "Customer: Ironbridge Robotics"
+    },
+    "currency": {
+     "value": "USD",
+     "page": 1,
+     "quote": "Amounts in USD"
+    },
+    "line_items": [
+     {
+      "description": {
+       "value": "API platform subscription, monthly",
+       "page": 1,
+       "quote": "12 x API platform subscription, monthly @ $759.78 = $9,117.36"
+      },
+      "quantity": {
+       "value": 12,
+       "page": 1,
+       "quote": "12 x API platform subscription, monthly @ $759.78 = $9,117.36"
+      },
+      "unit_price": {
+       "value": 759.78,
+       "page": 1,
+       "quote": "12 x API platform subscription, monthly @ $759.78 = $9,117.36"
+      },
+      "amount": {
+       "value": 9117.36,
+       "page": 1,
+       "quote": "12 x API platform subscription, monthly @ $759.78 = $9,117.36"
+      }
+     },
+     {
+      "description": {
+       "value": "Additional user seats",
+       "page": 1,
+       "quote": "1 x Additional user seats @ $28.32 = $28.32"
+      },
+      "quantity": {
+       "value": 1,
+       "page": 1,
+       "quote": "1 x Additional user seats @ $28.32 = $28.32"
+      },
+      "unit_price": {
+       "value": 28.32,
+       "page": 1,
+       "quote": "1 x Additional user seats @ $28.32 = $28.32"
+      },
+      "amount": {
+       "value": 28.32,
+       "page": 1,
+       "quote": "1 x Additional user seats @ $28.32 = $28.32"
+      }
+     }
+    ],
+    "subtotal": {
+     "value": 9145.68,
+     "page": 1,
+     "quote": "Sum of charges: $9,145.68"
+    },
+    "discount": {
+     "value": null,
+     "page": null,
+     "quote": null
+    },
+    "tax": {
+     "value": null,
+     "page": null,
+     "quote": null
+    },
+    "total": {
+     "value": 9145.68,
+     "page": 1,
+     "quote": "Amount due: $9,145.68"
+    }
+   },
+   "text": null,
+   "model": "gemini-3.1-flash-lite",
+   "usage": {
+    "input_tokens": 1330,
+    "output_tokens": 988,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "seconds": 4.328
+  }
+ ]
+}

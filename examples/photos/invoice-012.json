@@ -1,0 +1,87 @@
+{
+  "invoice_number": "TI/2026/573",
+  "invoice_date": "2026-04-09",
+  "due_date": "2026-05-09",
+  "vendor_name": "Meridian Lab Equipment",
+  "vendor_address": "Industriestrasse 18, 70565 Stuttgart, Germany",
+  "customer_name": "Ironbridge Robotics",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Nitrile gloves, box of 100, lot 1",
+      "quantity": 5.0,
+      "unit_price": 15.45,
+      "amount": 77.25
+    },
+    {
+      "description": "Calibration service, lot 2",
+      "quantity": 9.0,
+      "unit_price": 358.11,
+      "amount": 3222.99
+    },
+    {
+      "description": "Nitrile gloves, box of 100, lot 3",
+      "quantity": 8.0,
+      "unit_price": 8.55,
+      "amount": 68.4
+    },
+    {
+      "description": "Benchtop pH meter, lot 4",
+      "quantity": 2.0,
+      "unit_price": 294.03,
+      "amount": 588.06
+    },
+    {
+      "description": "Nitrile gloves, box of 100, lot 5",
+      "quantity": 8.0,
+      "unit_price": 10.04,
+      "amount": 80.32
+    },
+    {
+      "description": "Calibration service, lot 6",
+      "quantity": 3.0,
+      "unit_price": 412.41,
+      "amount": 1237.23
+    },
+    {
+      "description": "Benchtop pH meter, lot 7",
+      "quantity": 4.0,
+      "unit_price": 391.93,
+      "amount": 1567.72
+    },
+    {
+      "description": "Pipette set, adjustable, lot 8",
+      "quantity": 7.0,
+      "unit_price": 246.21,
+      "amount": 1723.47
+    },
+    {
+      "description": "Nitrile gloves, box of 100, lot 9",
+      "quantity": 6.0,
+      "unit_price": 11.08,
+      "amount": 66.48
+    },
+    {
+      "description": "Calibration service, lot 10",
+      "quantity": 7.0,
+      "unit_price": 441.1,
+      "amount": 3087.7
+    },
+    {
+      "description": "Nitrile gloves, box of 100, lot 11",
+      "quantity": 3.0,
+      "unit_price": 8.73,
+      "amount": 26.19
+    },
+    {
+      "description": "Benchtop pH meter, lot 12",
+      "quantity": 9.0,
+      "unit_price": 566.38,
+      "amount": 5097.42
+    }
+  ],
+  "subtotal": 16843.23,
+  "discount": 1684.32,
+  "tax": 2880.19,
+  "total": 18039.1
+}

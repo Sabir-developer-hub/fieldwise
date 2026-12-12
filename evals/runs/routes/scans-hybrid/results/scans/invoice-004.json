@@ -1,0 +1,752 @@
+{
+ "document": "invoice-004.pdf",
+ "data": {
+  "invoice_number": "TI/2026/563",
+  "invoice_date": "2026-05-05",
+  "due_date": "2026-06-04",
+  "vendor_name": "Northgate Design Studio",
+  "vendor_address": "Keizersgracht 210, 1016 DZ Amsterdam, Netherlands",
+  "customer_name": "Tamarind Health Clinic",
+  "currency": "EUR",
+  "line_items": [
+   {
+    "description": "Logo design, lot 1",
+    "quantity": 2.0,
+    "unit_price": 913.16,
+    "amount": 1826.32
+   },
+   {
+    "description": "Design hours, lot 2",
+    "quantity": 1.5,
+    "unit_price": 80.75,
+    "amount": 121.12
+   },
+   {
+    "description": "Website mockups, per page, lot 3",
+    "quantity": 9.0,
+    "unit_price": 631.63,
+    "amount": 5684.67
+   },
+   {
+    "description": "Brand guidelines document, lot 4",
+    "quantity": 11.0,
+    "unit_price": 1548.44,
+    "amount": 17032.84
+   },
+   {
+    "description": "Website mockups, per page, lot 5",
+    "quantity": 12.0,
+    "unit_price": 328.14,
+    "amount": 3937.68
+   },
+   {
+    "description": "Stock image licence, lot 6",
+    "quantity": 3.0,
+    "unit_price": 47.45,
+    "amount": 142.35
+   },
+   {
+    "description": "Stock image licence, lot 7",
+    "quantity": 6.0,
+    "unit_price": 71.64,
+    "amount": 429.84
+   },
+   {
+    "description": "Stock image licence, lot 8",
+    "quantity": 8.0,
+    "unit_price": 76.73,
+    "amount": 613.84
+   },
+   {
+    "description": "Stock image licence, lot 9",
+    "quantity": 7.0,
+    "unit_price": 31.62,
+    "amount": 221.34
+   }
+  ],
+  "subtotal": 30010.0,
+  "discount": 3001.0,
+  "tax": 5131.71,
+  "total": 32140.71
+ },
+ "fields": [
+  {
+   "path": "invoice_number",
+   "value": "TI/2026/563",
+   "page": 1,
+   "quote": "Invoice number TI/2026/563",
+   "status": "fuzzy",
+   "detail": "quote matches the OCR text 95%"
+  },
+  {
+   "path": "invoice_date",
+   "value": "2026-05-05",
+   "page": 1,
+   "quote": "Date of issue 5 May 2026",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "due_date",
+   "value": "2026-06-04",
+   "page": 1,
+   "quote": "Payment due 4 June 2026",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "vendor_name",
+   "value": "Northgate Design Studio",
+   "page": 1,
+   "quote": "Northgate Design Studio",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "vendor_address",
+   "value": "Keizersgracht 210, 1016 DZ Amsterdam, Netherlands",
+   "page": 1,
+   "quote": "Keizersgracht 210, 1016 DZ Amsterdam, Netherlands",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "customer_name",
+   "value": "Tamarind Health Clinic",
+   "page": 1,
+   "quote": "Billed to Tamarind Health Clinic",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "currency",
+   "value": "EUR",
+   "page": 1,
+   "quote": "Currency EUR",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].description",
+   "value": "Logo design, lot 1",
+   "page": 1,
+   "quote": "Logo design, lot 1",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].quantity",
+   "value": 2.0,
+   "page": 1,
+   "quote": "2",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].unit_price",
+   "value": 913.16,
+   "page": 1,
+   "quote": "EUR 913.16",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].amount",
+   "value": 1826.32,
+   "page": 1,
+   "quote": "EUR 1,826.32",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].description",
+   "value": "Design hours, lot 2",
+   "page": 1,
+   "quote": "Design hours, lot 2",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].quantity",
+   "value": 1.5,
+   "page": 1,
+   "quote": "1.5",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].unit_price",
+   "value": 80.75,
+   "page": 1,
+   "quote": "EUR 80.75",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].amount",
+   "value": 121.12,
+   "page": 1,
+   "quote": "EUR 121.12",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[2].description",
+   "value": "Website mockups, per page, lot 3",
+   "page": 2,
+   "quote": "Website mockups, per page, lot 3",
+   "status": "fuzzy",
+   "detail": "quote is on page 2, not page 1; quote matches the OCR text 96%"
+  },
+  {
+   "path": "line_items[2].quantity",
+   "value": 9.0,
+   "page": 1,
+   "quote": "9",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[2].unit_price",
+   "value": 631.63,
+   "page": 1,
+   "quote": "EUR 631.63",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[2].amount",
+   "value": 5684.67,
+   "page": 1,
+   "quote": "EUR 5,684.67",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[3].description",
+   "value": "Brand guidelines document, lot 4",
+   "page": 1,
+   "quote": "Brand guidelines document, lot 4",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[3].quantity",
+   "value": 11.0,
+   "page": 1,
+   "quote": "11",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[3].unit_price",
+   "value": 1548.44,
+   "page": 1,
+   "quote": "EUR 1,548.44",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[3].amount",
+   "value": 17032.84,
+   "page": 1,
+   "quote": "EUR 17,032.84",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[4].description",
+   "value": "Website mockups, per page, lot 5",
+   "page": 2,
+   "quote": "Website mockups, per page, lot 5",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[4].quantity",
+   "value": 12.0,
+   "page": 2,
+   "quote": "12",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[4].unit_price",
+   "value": 328.14,
+   "page": 2,
+   "quote": "EUR 328.14",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[4].amount",
+   "value": 3937.68,
+   "page": 2,
+   "quote": "EUR 3,937.68",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[5].description",
+   "value": "Stock image licence, lot 6",
+   "page": 2,
+   "quote": "Stock image licence, lot 6",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[5].quantity",
+   "value": 3.0,
+   "page": 2,
+   "quote": "3",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[5].unit_price",
+   "value": 47.45,
+   "page": 2,
+   "quote": "EUR 47.45",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[5].amount",
+   "value": 142.35,
+   "page": 2,
+   "quote": "EUR 142.35",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[6].description",
+   "value": "Stock image licence, lot 7",
+   "page": 2,
+   "quote": "Stock image licence, lot 7",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[6].quantity",
+   "value": 6.0,
+   "page": 2,
+   "quote": "6",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[6].unit_price",
+   "value": 71.64,
+   "page": 2,
+   "quote": "EUR 71.64",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[6].amount",
+   "value": 429.84,
+   "page": 2,
+   "quote": "EUR 429.84",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[7].description",
+   "value": "Stock image licence, lot 8",
+   "page": 2,
+   "quote": "Stock image licence, lot 8",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[7].quantity",
+   "value": 8.0,
+   "page": 2,
+   "quote": "8",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[7].unit_price",
+   "value": 76.73,
+   "page": 2,
+   "quote": "EUR 76.73",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[7].amount",
+   "value": 613.84,
+   "page": 2,
+   "quote": "EUR 613.84",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[8].description",
+   "value": "Stock image licence, lot 9",
+   "page": 2,
+   "quote": "Stock image licence, lot 9",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[8].quantity",
+   "value": 7.0,
+   "page": 2,
+   "quote": "7",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[8].unit_price",
+   "value": 31.62,
+   "page": 2,
+   "quote": "EUR 31.62",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[8].amount",
+   "value": 221.34,
+   "page": 2,
+   "quote": "EUR 221.34",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "subtotal",
+   "value": 30010.0,
+   "page": 2,
+   "quote": "Subtotal: EUR 30,010.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "discount",
+   "value": 3001.0,
+   "page": 2,
+   "quote": "Discount (10%): -EUR 3,001.00",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "tax",
+   "value": 5131.71,
+   "page": 2,
+   "quote": "Tax (19%): EUR 5,131.71",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "total",
+   "value": 32140.71,
+   "page": 2,
+   "quote": "Total payable: EUR 32,140.71",
+   "status": "ok",
+   "detail": ""
+  }
+ ],
+ "problems": [],
+ "rules": {
+  "checked": 12,
+  "violations": []
+ },
+ "repair": {
+  "rounds": 0,
+  "accepted": false,
+  "first_data": null,
+  "issues_before": 0,
+  "issues_after": 0
+ },
+ "stats": {
+  "model": "gemini-3.1-flash-lite",
+  "calls": 1,
+  "input_tokens": 2893,
+  "output_tokens": 2182,
+  "cost_usd": 0.00399625,
+  "seconds": 17.41,
+  "pages": 2,
+  "fields_filled": 47,
+  "fields_grounded": 47,
+  "needs_review": 0
+ },
+ "review": [],
+ "input": {
+  "route": "hybrid",
+  "pages": [
+   "TAXINVOICE\nNorthgate Design Studio\nKeizersgracht210,1016DZAmsterdam,Netherlands\nInvoicenumberTl/2026/563\nDate of issue 5May2026\nPayment due 4June2026\nBilledto TamarindHealthClinic\nCurrency EUR\nDescription  Qty  Unit price  Amount\nLogo design,lot1  2  EUR913.16  EUR1,826.32\nDesign hours,lot2  1.5  EUR80.75  EUR121.12\nWebsitemockups,perpage,o  9  EUR631.63  EUR5,684.67\nBrandguidelinesdocument,lot4  11  EUR1,548.44  EUR17,032.84\nContinued on page2",
+   "InvoiceT1/2026/563(continued).page2of2\nQty  Unit price  Amount\nDescription\n12  EUR328.14  EUR3,937.68\nWebsitemockups,perpage,lot5\n3  EUR47.45  EUR142.35\nStock image licence,lot6\n6  EUR71.64  EUR429.84\nStockimage licence,lot7\n8  EUR76.73  EUR613.84\nStock image licence,lot8\n7  EUR31.62  EUR221.34\nStock image licence,lot9\nSubtotal:EUR30,010.00\nDiscount(10%):-EUR3,001.00\nTax(19%):EUR5,131.71\nTotal payable:EUR32,140.71\nThank you foryour business."
+  ]
+ },
+ "recording": [
+  {
+   "data": {
+    "invoice_number": {
+     "value": "TI/2026/563",
+     "page": 1,
+     "quote": "Invoice number TI/2026/563"
+    },
+    "invoice_date": {
+     "value": "2026-05-05",
+     "page": 1,
+     "quote": "Date of issue 5 May 2026"
+    },
+    "due_date": {
+     "value": "2026-06-04",
+     "page": 1,
+     "quote": "Payment due 4 June 2026"
+    },
+    "vendor_name": {
+     "value": "Northgate Design Studio",
+     "page": 1,
+     "quote": "Northgate Design Studio"
+    },
+    "vendor_address": {
+     "value": "Keizersgracht 210, 1016 DZ Amsterdam, Netherlands",
+     "page": 1,
+     "quote": "Keizersgracht 210, 1016 DZ Amsterdam, Netherlands"
+    },
+    "customer_name": {
+     "value": "Tamarind Health Clinic",
+     "page": 1,
+     "quote": "Billed to Tamarind Health Clinic"
+    },
+    "currency": {
+     "value": "EUR",
+     "page": 1,
+     "quote": "Currency EUR"
+    },
+    "line_items": [
+     {
+      "description": {
+       "value": "Logo design, lot 1",
+       "page": 1,
+       "quote": "Logo design, lot 1"
+      },
+      "quantity": {
+       "value": 2,
+       "page": 1,
+       "quote": "2"
+      },
+      "unit_price": {
+       "value": 913.16,
+       "page": 1,
+       "quote": "EUR 913.16"
+      },
+      "amount": {
+       "value": 1826.32,
+       "page": 1,
+       "quote": "EUR 1,826.32"
+      }
+     },
+     {
+      "description": {
+       "value": "Design hours, lot 2",
+       "page": 1,
+       "quote": "Design hours, lot 2"
+      },
+      "quantity": {
+       "value": 1.5,
+       "page": 1,
+       "quote": "1.5"
+      },
+      "unit_price": {
+       "value": 80.75,
+       "page": 1,
+       "quote": "EUR 80.75"
+      },
+      "amount": {
+       "value": 121.12,
+       "page": 1,
+       "quote": "EUR 121.12"
+      }
+     },
+     {
+      "description": {
+       "value": "Website mockups, per page, lot 3",
+       "page": 1,
+       "quote": "Website mockups, per page, lot 3"
+      },
+      "quantity": {
+       "value": 9,
+       "page": 1,
+       "quote": "9"
+      },
+      "unit_price": {
+       "value": 631.63,
+       "page": 1,
+       "quote": "EUR 631.63"
+      },
+      "amount": {
+       "value": 5684.67,
+       "page": 1,
+       "quote": "EUR 5,684.67"
+      }
+     },
+     {
+      "description": {
+       "value": "Brand guidelines document, lot 4",
+       "page": 1,
+       "quote": "Brand guidelines document, lot 4"
+      },
+      "quantity": {
+       "value": 11,
+       "page": 1,
+       "quote": "11"
+      },
+      "unit_price": {
+       "value": 1548.44,
+       "page": 1,
+       "quote": "EUR 1,548.44"
+      },
+      "amount": {
+       "value": 17032.84,
+       "page": 1,
+       "quote": "EUR 17,032.84"
+      }
+     },
+     {
+      "description": {
+       "value": "Website mockups, per page, lot 5",
+       "page": 2,
+       "quote": "Website mockups, per page, lot 5"
+      },
+      "quantity": {
+       "value": 12,
+       "page": 2,
+       "quote": "12"
+      },
+      "unit_price": {
+       "value": 328.14,
+       "page": 2,
+       "quote": "EUR 328.14"
+      },
+      "amount": {
+       "value": 3937.68,
+       "page": 2,
+       "quote": "EUR 3,937.68"
+      }
+     },
+     {
+      "description": {
+       "value": "Stock image licence, lot 6",
+       "page": 2,
+       "quote": "Stock image licence, lot 6"
+      },
+      "quantity": {
+       "value": 3,
+       "page": 2,
+       "quote": "3"
+      },
+      "unit_price": {
+       "value": 47.45,
+       "page": 2,
+       "quote": "EUR 47.45"
+      },
+      "amount": {
+       "value": 142.35,
+       "page": 2,
+       "quote": "EUR 142.35"
+      }
+     },
+     {
+      "description": {
+       "value": "Stock image licence, lot 7",
+       "page": 2,
+       "quote": "Stock image licence, lot 7"
+      },
+      "quantity": {
+       "value": 6,
+       "page": 2,
+       "quote": "6"
+      },
+      "unit_price": {
+       "value": 71.64,
+       "page": 2,
+       "quote": "EUR 71.64"
+      },
+      "amount": {
+       "value": 429.84,
+       "page": 2,
+       "quote": "EUR 429.84"
+      }
+     },
+     {
+      "description": {
+       "value": "Stock image licence, lot 8",
+       "page": 2,
+       "quote": "Stock image licence, lot 8"
+      },
+      "quantity": {
+       "value": 8,
+       "page": 2,
+       "quote": "8"
+      },
+      "unit_price": {
+       "value": 76.73,
+       "page": 2,
+       "quote": "EUR 76.73"
+      },
+      "amount": {
+       "value": 613.84,
+       "page": 2,
+       "quote": "EUR 613.84"
+      }
+     },
+     {
+      "description": {
+       "value": "Stock image licence, lot 9",
+       "page": 2,
+       "quote": "Stock image licence, lot 9"
+      },
+      "quantity": {
+       "value": 7,
+       "page": 2,
+       "quote": "7"
+      },
+      "unit_price": {
+       "value": 31.62,
+       "page": 2,
+       "quote": "EUR 31.62"
+      },
+      "amount": {
+       "value": 221.34,
+       "page": 2,
+       "quote": "EUR 221.34"
+      }
+     }
+    ],
+    "subtotal": {
+     "value": 30010,
+     "page": 2,
+     "quote": "Subtotal: EUR 30,010.00"
+    },
+    "discount": {
+     "value": 3001,
+     "page": 2,
+     "quote": "Discount (10%): -EUR 3,001.00"
+    },
+    "tax": {
+     "value": 5131.71,
+     "page": 2,
+     "quote": "Tax (19%): EUR 5,131.71"
+    },
+    "total": {
+     "value": 32140.71,
+     "page": 2,
+     "quote": "Total payable: EUR 32,140.71"
+    }
+   },
+   "text": null,
+   "model": "gemini-3.1-flash-lite",
+   "usage": {
+    "input_tokens": 2893,
+    "output_tokens": 2182,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "seconds": 17.406
+  }
+ ]
+}

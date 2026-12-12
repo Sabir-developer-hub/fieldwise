@@ -174,7 +174,7 @@ def test_load_document_errors(tmp_path):
     (tmp_path / "blank.txt").write_text("  \f ")
     with pytest.raises(DocumentError, match="unsupported"):
         load_document(tmp_path / "a.docx")
-    with pytest.raises(DocumentError, match="no text layer"):
+    with pytest.raises(DocumentError, match="is empty"):
         load_document(tmp_path / "blank.txt")
 
 

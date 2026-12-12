@@ -16,6 +16,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python-version }}
+      - name: OpenCV system libraries (for the local OCR)
+        run: sudo apt-get update -q && sudo apt-get install -y -q libgl1 libglib2.0-0
       - run: pip install -e ".[dev]"
       - run: ruff check src tests
       - run: pytest -q
@@ -24,4 +26,9 @@ jobs:
           fieldwise eval examples/invoices examples/invoices-with-errors
           --replay evals/runs/gemini-3.1-flash-lite
           --baseline evals/runs/gemini-3.1-flash-lite/scores.json
-
+      - name: Eval regression gate for scans and photos (recorded OCR text and replies)
+        run: |
+          for run in evals/runs/routes/*/; do
+            set=$(basename "$run" | cut -d- -f1)
+            fieldwise eval "examples/$set" --replay "$run" --baseline "$run/scores.json"
+          done

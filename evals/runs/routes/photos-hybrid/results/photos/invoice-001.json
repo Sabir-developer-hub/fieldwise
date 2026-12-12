@@ -1,0 +1,391 @@
+{
+ "document": "invoice-001.jpg",
+ "data": {
+  "invoice_number": "INV-2026-0917",
+  "invoice_date": "2026-11-17",
+  "due_date": "2026-12-01",
+  "vendor_name": "Meridian Lab Equipment",
+  "vendor_address": "Industriestrasse 18, 70565 Stuttgart, Germany",
+  "customer_name": "Orchid Bay Hotel",
+  "currency": "EUR",
+  "line_items": [
+   {
+    "description": "Benchtop pH meter",
+    "quantity": 11.0,
+    "unit_price": 379.21,
+    "amount": 4171.31
+   },
+   {
+    "description": "Nitrile gloves, box of 100",
+    "quantity": 6.0,
+    "unit_price": 8.84,
+    "amount": 53.04
+   },
+   {
+    "description": "Calibration service",
+    "quantity": 6.0,
+    "unit_price": 243.06,
+    "amount": 1458.36
+   }
+  ],
+  "subtotal": 5682.71,
+  "discount": null,
+  "tax": 1079.71,
+  "total": 6762.42
+ },
+ "fields": [
+  {
+   "path": "invoice_number",
+   "value": "INV-2026-0917",
+   "page": 1,
+   "quote": "Invoice No: INV-2026-0917",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "invoice_date",
+   "value": "2026-11-17",
+   "page": 1,
+   "quote": "Invoice Date: 17/11/2026",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "due_date",
+   "value": "2026-12-01",
+   "page": 1,
+   "quote": "Due Date: 01 Dec 2026",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "vendor_name",
+   "value": "Meridian Lab Equipment",
+   "page": 1,
+   "quote": "Meridian Lab Equipment",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "vendor_address",
+   "value": "Industriestrasse 18, 70565 Stuttgart, Germany",
+   "page": 1,
+   "quote": "Industriestrasse 18\n70565 Stuttgart\nGermany",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "customer_name",
+   "value": "Orchid Bay Hotel",
+   "page": 1,
+   "quote": "Orchid Bay Hotel",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "currency",
+   "value": "EUR",
+   "page": 1,
+   "quote": "Currency: EUR",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].description",
+   "value": "Benchtop pH meter",
+   "page": 1,
+   "quote": "Benchtop pH meter",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].quantity",
+   "value": 11.0,
+   "page": 1,
+   "quote": "11",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].unit_price",
+   "value": 379.21,
+   "page": 1,
+   "quote": "EUR 379.21",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[0].amount",
+   "value": 4171.31,
+   "page": 1,
+   "quote": "EUR 4,171.31",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].description",
+   "value": "Nitrile gloves, box of 100",
+   "page": 1,
+   "quote": "Nitrile gloves, box of 100",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].quantity",
+   "value": 6.0,
+   "page": 1,
+   "quote": "6",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].unit_price",
+   "value": 8.84,
+   "page": 1,
+   "quote": "EUR 8.84",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[1].amount",
+   "value": 53.04,
+   "page": 1,
+   "quote": "EUR 53.04",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[2].description",
+   "value": "Calibration service",
+   "page": 1,
+   "quote": "Calibration service",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[2].quantity",
+   "value": 6.0,
+   "page": 1,
+   "quote": "6",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[2].unit_price",
+   "value": 243.06,
+   "page": 1,
+   "quote": "EUR 243.06",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "line_items[2].amount",
+   "value": 1458.36,
+   "page": 1,
+   "quote": "EUR 1,458.36",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "subtotal",
+   "value": 5682.71,
+   "page": 1,
+   "quote": "Subtotal: EUR 5,682.71",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "discount",
+   "value": null,
+   "page": null,
+   "quote": null,
+   "status": "empty",
+   "detail": ""
+  },
+  {
+   "path": "tax",
+   "value": 1079.71,
+   "page": 1,
+   "quote": "Tax (19%): EUR 1,079.71",
+   "status": "ok",
+   "detail": ""
+  },
+  {
+   "path": "total",
+   "value": 6762.42,
+   "page": 1,
+   "quote": "Total Due: EUR 6,762.42",
+   "status": "ok",
+   "detail": ""
+  }
+ ],
+ "problems": [],
+ "rules": {
+  "checked": 6,
+  "violations": []
+ },
+ "repair": {
+  "rounds": 0,
+  "accepted": false,
+  "first_data": null,
+  "issues_before": 0,
+  "issues_after": 0
+ },
+ "stats": {
+  "model": "gemini-3.1-flash-lite",
+  "calls": 1,
+  "input_tokens": 1552,
+  "output_tokens": 1075,
+  "cost_usd": 0.0020005,
+  "seconds": 4.12,
+  "pages": 1,
+  "fields_filled": 22,
+  "fields_grounded": 22,
+  "needs_review": 0
+ },
+ "review": [],
+ "input": {
+  "route": "hybrid",
+  "pages": [
+   "INVOICE\nMeridianLabEquipment\nIndustriestrasse 18\n70565Stuttgart\nGermany\nInvoiceNo:INV-2026-0917\nInvoiceDate:17/11/2026\nDueDate:01Dec2026\nCurrency:EUR\nBill To:\nOrchidBay Hotel\nDescription  Qty  Unit price  Amount\nBenchtoppHmeter  11  EUR379.21  EUR4,171.31\nNitrile gloves,boxof100  6  EUR8.84  EUR53.04\nCalibration service  6  EUR243.06  EUR1,458.36\nSubtotal:EUR5,682.71\nTax(19%):EUR1,079.71\nTotal Due:EUR6,762.42\nThank youforyourbusiness."
+  ]
+ },
+ "recording": [
+  {
+   "data": {
+    "invoice_number": {
+     "value": "INV-2026-0917",
+     "page": 1,
+     "quote": "Invoice No: INV-2026-0917"
+    },
+    "invoice_date": {
+     "value": "2026-11-17",
+     "page": 1,
+     "quote": "Invoice Date: 17/11/2026"
+    },
+    "due_date": {
+     "value": "2026-12-01",
+     "page": 1,
+     "quote": "Due Date: 01 Dec 2026"
+    },
+    "vendor_name": {
+     "value": "Meridian Lab Equipment",
+     "page": 1,
+     "quote": "Meridian Lab Equipment"
+    },
+    "vendor_address": {
+     "value": "Industriestrasse 18, 70565 Stuttgart, Germany",
+     "page": 1,
+     "quote": "Industriestrasse 18\n70565 Stuttgart\nGermany"
+    },
+    "customer_name": {
+     "value": "Orchid Bay Hotel",
+     "page": 1,
+     "quote": "Orchid Bay Hotel"
+    },
+    "currency": {
+     "value": "EUR",
+     "page": 1,
+     "quote": "Currency: EUR"
+    },
+    "line_items": [
+     {
+      "description": {
+       "value": "Benchtop pH meter",
+       "page": 1,
+       "quote": "Benchtop pH meter"
+      },
+      "quantity": {
+       "value": 11,
+       "page": 1,
+       "quote": "11"
+      },
+      "unit_price": {
+       "value": 379.21,
+       "page": 1,
+       "quote": "EUR 379.21"
+      },
+      "amount": {
+       "value": 4171.31,
+       "page": 1,
+       "quote": "EUR 4,171.31"
+      }
+     },
+     {
+      "description": {
+       "value": "Nitrile gloves, box of 100",
+       "page": 1,
+       "quote": "Nitrile gloves, box of 100"
+      },
+      "quantity": {
+       "value": 6,
+       "page": 1,
+       "quote": "6"
+      },
+      "unit_price": {
+       "value": 8.84,
+       "page": 1,
+       "quote": "EUR 8.84"
+      },
+      "amount": {
+       "value": 53.04,
+       "page": 1,
+       "quote": "EUR 53.04"
+      }
+     },
+     {
+      "description": {
+       "value": "Calibration service",
+       "page": 1,
+       "quote": "Calibration service"
+      },
+      "quantity": {
+       "value": 6,
+       "page": 1,
+       "quote": "6"
+      },
+      "unit_price": {
+       "value": 243.06,
+       "page": 1,
+       "quote": "EUR 243.06"
+      },
+      "amount": {
+       "value": 1458.36,
+       "page": 1,
+       "quote": "EUR 1,458.36"
+      }
+     }
+    ],
+    "subtotal": {
+     "value": 5682.71,
+     "page": 1,
+     "quote": "Subtotal: EUR 5,682.71"
+    },
+    "discount": {
+     "value": null,
+     "page": null,
+     "quote": null
+    },
+    "tax": {
+     "value": 1079.71,
+     "page": 1,
+     "quote": "Tax (19%): EUR 1,079.71"
+    },
+    "total": {
+     "value": 6762.42,
+     "page": 1,
+     "quote": "Total Due: EUR 6,762.42"
+    }
+   },
+   "text": null,
+   "model": "gemini-3.1-flash-lite",
+   "usage": {
+    "input_tokens": 1552,
+    "output_tokens": 1075,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "seconds": 4.125
+  }
+ ]
+}

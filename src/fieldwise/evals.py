@@ -91,6 +91,7 @@ class FieldScore:
     truth: Any
     value: Any
     flagged: bool = False  # the extraction put this field in the review queue
+    confidence: float | None = None  # None: the field is not in the answer at all
 
     @property
     def correct(self) -> bool:
@@ -98,7 +99,8 @@ class FieldScore:
 
 
 def score_fields(schema: dict, data: dict, truth: dict,
-                 review: set[str] | frozenset[str] = frozenset()) -> list[FieldScore]:
+                 review: set[str] | frozenset[str] = frozenset(),
+                 confidences: dict[str, float] | None = None) -> list[FieldScore]:
     want = leaves(schema, truth)
     got = leaves(schema, data)
     out = []
@@ -107,7 +109,8 @@ def score_fields(schema: dict, data: dict, truth: dict,
         v = got[path][2] if path in got else None
         if path not in want:
             tv = None
-        out.append(FieldScore(path, compare(v, tv, t, fmt), tv, v, path in review))
+        out.append(FieldScore(path, compare(v, tv, t, fmt), tv, v, path in review,
+                              (confidences or {}).get(path)))
     return out
 
 
@@ -148,7 +151,9 @@ def score_result(case: str, schema: dict, result: dict, truth: dict) -> DocScore
     """Score one saved extraction result (as Extraction.to_json writes it)."""
     stats = result.get("stats", {})
     return DocScore(
-        case, score_fields(schema, result.get("data") or {}, truth, set(result.get("review", []))),
+        case, score_fields(schema, result.get("data") or {}, truth, set(result.get("review", [])),
+                           {f["path"]: f["confidence"] for f in result.get("fields", [])
+                            if f.get("confidence") is not None}),
         list(truth.get("_expected_violations", [])),
         [v["rule"] for v in result.get("rules", {}).get("violations", [])],
         stats.get("cost_usd"), stats.get("seconds", 0.0), stats.get("pages", 0),
@@ -212,8 +217,47 @@ def summarize(docs: list[DocScore]) -> dict:
                     "p95_s": round(seconds[min(len(seconds) - 1,
                                                int(0.95 * len(seconds)))], 2)
                     if seconds else None},
+        "confidence": calibration(fields),
         "per_field": dict(sorted(per_field.items())),
     }
+
+
+# --- does confidence mean anything? ----------------------------------------------------
+
+BANDS = ((0.0, 0.5), (0.5, 0.7), (0.7, 0.9), (0.9, 1.0), (1.0, 1.01))
+THRESHOLDS = (0.5, 0.7, 0.8, 0.95, 1.0)
+
+
+def calibration(fields: list[FieldScore]) -> dict:
+    """Accuracy by confidence band, how well confidence separates right from wrong, and
+    what each review threshold would catch for how much review work."""
+    scored = [f for f in fields if f.confidence is not None]
+    wrong = [f for f in fields if not f.correct]
+    bands = []
+    for lo, hi in BANDS:
+        inside = [f for f in scored if lo <= f.confidence < hi]
+        label = "1.0" if lo == 1.0 else f"{lo:.1f}-{hi:.1f}"
+        bands.append({"band": label, "fields": len(inside),
+                      "correct": sum(f.correct for f in inside)})
+    curve = []
+    for t in THRESHOLDS:
+        flagged = [f for f in scored if f.confidence < t]
+        curve.append({"review_below": t, "fields_reviewed": len(flagged),
+                      "wrong_caught": sum(not f.correct for f in flagged)})
+    return {"fields": len(scored), "wrong_fields": len(wrong),
+            "wrong_without_confidence": sum(f.confidence is None for f in wrong),
+            "auroc": _auroc(scored), "bands": bands, "review_curve": curve}
+
+
+def _auroc(fields: list[FieldScore]) -> float | None:
+    """The chance that a correct field has higher confidence than a wrong one (ties count
+    half): 0.5 is no better than chance, 1.0 separates them perfectly."""
+    right = [f.confidence for f in fields if f.correct]
+    bad = [f.confidence for f in fields if not f.correct]
+    if not right or not bad:
+        return None
+    wins = sum((r > b) + 0.5 * (r == b) for r in right for b in bad)
+    return round(wins / (len(right) * len(bad)), 4)
 
 
 # --- the regression gate ---------------------------------------------------------------
@@ -255,6 +299,29 @@ def _show(v: Any) -> str:
     return "—" if v is None else f"`{json.dumps(v, ensure_ascii=False)}`"
 
 
+def _confidence_section(c: dict | None) -> list[str]:
+    if not c or not c["fields"]:
+        return []
+    auroc = "n/a (no wrong fields)" if c["auroc"] is None else f"{c['auroc']:.2f}"
+    out = ["## Confidence", "",
+           f"Separation of right from wrong fields (AUROC, 0.5 = chance, 1 = perfect): "
+           f"**{auroc}**", "",
+           "| Confidence | Fields | Correct |", "|---|---|---|"]
+    for b in c["bands"]:
+        if b["fields"]:
+            out.append(f"| {b['band']} | {b['fields']} | {b['correct']} "
+                       f"({b['correct'] / b['fields']:.0%}) |")
+    out += ["", f"Review queue at each threshold ({c['wrong_fields']} wrong fields in all"
+            + (f"; {c['wrong_without_confidence']} of them are rows missing from the answer, "
+               "which no field score can flag" if c["wrong_without_confidence"] else "")
+            + "):", "",
+            "| Review fields below | Fields to review | Wrong fields caught |", "|---|---|---|"]
+    for r in c["review_curve"]:
+        out.append(f"| {r['review_below']} | {r['fields_reviewed']} of {c['fields']} | "
+                   f"{r['wrong_caught']} of {c['wrong_fields']} |")
+    return out + [""]
+
+
 def report(summary: dict, docs: list[DocScore], title: str = "fieldwise eval") -> str:
     s, o, r, ru = summary, summary["outcomes"], summary["review"], summary["rules"]
     lines = [f"# {title}", "",
@@ -279,8 +346,9 @@ def report(summary: dict, docs: list[DocScore], title: str = "fieldwise eval") -
               f"{_usd(s['cost']['per_page_usd'])} per page |",
               f"| Latency | {s['latency']['mean_s']}s mean, {s['latency']['p95_s']}s p95 |",
               f"| Model calls | {s['repair']['calls']} |", "",
-              "Outcomes: " + ", ".join(f"{k} {v}" for k, v in o.items()), "",
-              "## By field", "", "| Field | Correct | Exact |", "|---|---|---|"]
+              "Outcomes: " + ", ".join(f"{k} {v}" for k, v in o.items()), ""]
+    lines += _confidence_section(s.get("confidence"))
+    lines += ["## By field", "", "| Field | Correct | Exact |", "|---|---|---|"]
     for name, f in s["per_field"].items():
         lines.append(f"| {name} | {f['correct']}/{f['n']} | {f['exact']}/{f['n']} |")
 

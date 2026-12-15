@@ -1,0 +1,708 @@
+{
+ "document": "invoice-005.jpg",
+ "data": {
+  "invoice_number": "INV-2026-9737",
+  "invoice_date": "2026-01-09",
+  "due_date": null,
+  "vendor_name": "Meridian LabEquipment",
+  "vendor_address": "Industriestrasse 18, 70565Stuttgart, Germany",
+  "customer_name": "Pinecrest Property Management",
+  "currency": "EUR",
+  "line_items": [
+   {
+    "description": "Pipett etadjustab",
+    "quantity": 8.0,
+    "unit_price": 138.17,
+    "amount": 1105.36
+   },
+   {
+    "description": "Centrifuge tubes,caseof500",
+    "quantity": 8.0,
+    "unit_price": 54.5,
+    "amount": 436.0
+   },
+   {
+    "description": "Nitrilegloves,boxof100",
+    "quantity": 5.0,
+    "unit_price": 10.77,
+    "amount": 53.85
+   },
+   {
+    "description": "Calibration service",
+    "quantity": 10.0,
+    "unit_price": 364.89,
+    "amount": 3648.9
+   }
+  ],
+  "subtotal": 5244.11,
+  "discount": null,
+  "tax": null,
+  "total": 5244.11
+ },
+ "fields": [
+  {
+   "path": "invoice_number",
+   "value": "INV-2026-9737",
+   "page": 1,
+   "quote": "Invoice No:INV-2026-9737",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "invoice_date",
+   "value": "2026-01-09",
+   "page": 1,
+   "quote": "InvoiceDate:09Jan2026",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "due_date",
+   "value": null,
+   "page": null,
+   "quote": null,
+   "status": "empty",
+   "detail": "",
+   "confidence": 0.9,
+   "why": "left empty: nothing on the page can confirm a field is absent"
+  },
+  {
+   "path": "vendor_name",
+   "value": "Meridian LabEquipment",
+   "page": 1,
+   "quote": "Meridian LabEquipment",
+   "status": "ok",
+   "detail": "",
+   "confidence": 0.5,
+   "why": "looks like OCR damage: words run together"
+  },
+  {
+   "path": "vendor_address",
+   "value": "Industriestrasse 18, 70565Stuttgart, Germany",
+   "page": 1,
+   "quote": "Industriestrasse 18\n70565Stuttgart\nGermany",
+   "status": "ok",
+   "detail": "",
+   "confidence": 0.5,
+   "why": "looks like OCR damage: a number run into a word"
+  },
+  {
+   "path": "customer_name",
+   "value": "Pinecrest Property Management",
+   "page": 1,
+   "quote": "Pinecrest Property Management",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "currency",
+   "value": "EUR",
+   "page": 1,
+   "quote": "Currency:EUR",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[0].description",
+   "value": "Pipett etadjustab",
+   "page": 1,
+   "quote": "Pipett etadjustab  8  EUR138.17 EUR1,105.36",
+   "status": "quote_not_found",
+   "detail": "quote is not in the document",
+   "confidence": 0.2,
+   "why": "quote is not in the document"
+  },
+  {
+   "path": "line_items[0].quantity",
+   "value": 8.0,
+   "page": 1,
+   "quote": "8",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[0].unit_price",
+   "value": 138.17,
+   "page": 1,
+   "quote": "EUR138.17",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[0].amount",
+   "value": 1105.36,
+   "page": 1,
+   "quote": "EUR1,105.36",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[1].description",
+   "value": "Centrifuge tubes,caseof500",
+   "page": 1,
+   "quote": "Centrifuge tubes,caseof500  8  EUR54.50  EUR436.00",
+   "status": "quote_not_found",
+   "detail": "quote is not in the document",
+   "confidence": 0.1,
+   "why": "looks like OCR damage: no space after a comma"
+  },
+  {
+   "path": "line_items[1].quantity",
+   "value": 8.0,
+   "page": 1,
+   "quote": "8",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[1].unit_price",
+   "value": 54.5,
+   "page": 1,
+   "quote": "EUR54.50",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[1].amount",
+   "value": 436.0,
+   "page": 1,
+   "quote": "EUR436.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[2].description",
+   "value": "Nitrilegloves,boxof100",
+   "page": 1,
+   "quote": "Nitrilegloves,boxof100  5  EUR10.77  EUR53.85",
+   "status": "quote_not_found",
+   "detail": "quote is not in the document",
+   "confidence": 0.1,
+   "why": "looks like OCR damage: no space after a comma"
+  },
+  {
+   "path": "line_items[2].quantity",
+   "value": 5.0,
+   "page": 1,
+   "quote": "5",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[2].unit_price",
+   "value": 10.77,
+   "page": 1,
+   "quote": "EUR10.77",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[2].amount",
+   "value": 53.85,
+   "page": 1,
+   "quote": "EUR53.85",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[3].description",
+   "value": "Calibration service",
+   "page": 1,
+   "quote": "Calibration service  10  EUR364.89 EUR3,648.90",
+   "status": "quote_not_found",
+   "detail": "quote is not in the document",
+   "confidence": 0.2,
+   "why": "quote is not in the document"
+  },
+  {
+   "path": "line_items[3].quantity",
+   "value": 10.0,
+   "page": 1,
+   "quote": "10",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[3].unit_price",
+   "value": 364.89,
+   "page": 1,
+   "quote": "EUR364.89",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[3].amount",
+   "value": 3648.9,
+   "page": 1,
+   "quote": "EUR3,648.90",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "subtotal",
+   "value": 5244.11,
+   "page": 1,
+   "quote": "Subtotal:EUR5,244.11",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "discount",
+   "value": null,
+   "page": null,
+   "quote": null,
+   "status": "empty",
+   "detail": "",
+   "confidence": 0.9,
+   "why": "left empty: nothing on the page can confirm a field is absent"
+  },
+  {
+   "path": "tax",
+   "value": null,
+   "page": null,
+   "quote": null,
+   "status": "empty",
+   "detail": "",
+   "confidence": 0.9,
+   "why": "left empty: nothing on the page can confirm a field is absent"
+  },
+  {
+   "path": "total",
+   "value": 5244.11,
+   "page": 1,
+   "quote": "Total Due:EUR5,244.11",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  }
+ ],
+ "problems": [],
+ "rules": {
+  "checked": 6,
+  "violations": []
+ },
+ "repair": {
+  "rounds": 1,
+  "accepted": true,
+  "first_data": {
+   "invoice_number": "INV-2026-9737",
+   "invoice_date": "2026-01-09",
+   "due_date": null,
+   "vendor_name": "Meridian LabEquipment",
+   "vendor_address": "Industriestrasse 18, 70565Stuttgart, Germany",
+   "customer_name": "Pinecrest Property Management",
+   "currency": "EUR",
+   "line_items": [
+    {
+     "description": "Pipett etadjustab",
+     "quantity": 8.0,
+     "unit_price": 138.17,
+     "amount": 1105.36
+    },
+    {
+     "description": "Centrifuge tubes,caseof500",
+     "quantity": 8.0,
+     "unit_price": 54.5,
+     "amount": 436.0
+    },
+    {
+     "description": "Nitrilegloves,boxof100",
+     "quantity": 5.0,
+     "unit_price": 10.77,
+     "amount": 53.85
+    },
+    {
+     "description": "Calibration service",
+     "quantity": 10.0,
+     "unit_price": 364.89,
+     "amount": 3648.9
+    }
+   ],
+   "subtotal": 5244.11,
+   "discount": null,
+   "tax": null,
+   "total": 5244.11
+  },
+  "issues_before": 16,
+  "issues_after": 4
+ },
+ "stats": {
+  "model": "gemini-3.1-flash-lite",
+  "calls": 2,
+  "input_tokens": 3307,
+  "output_tokens": 2769,
+  "cost_usd": 0.00498025,
+  "seconds": 10.11,
+  "pages": 1,
+  "fields_filled": 24,
+  "fields_grounded": 20,
+  "needs_review": 6
+ },
+ "review": [
+  "vendor_name",
+  "vendor_address",
+  "line_items[0].description",
+  "line_items[1].description",
+  "line_items[2].description",
+  "line_items[3].description"
+ ],
+ "input": {
+  "route": "ocr",
+  "pages": [
+   "INVOICE\nMeridian LabEquipment\nIndustriestrasse 18\n70565Stuttgart\nGermany\nInvoice No:INV-2026-9737\nInvoiceDate:09Jan2026\nCurrency:EUR\nBill To:\nPinecrest Property Management\nQty  Unit price  Amount\nDescription  8  EUR138.17 EUR1,105.36\nPipett etadjustab  8  EUR54.50  EUR436.00\nCentrifuge tubes,caseof500  5  EUR10.77  EUR53.85\nNitrilegloves,boxof100  10  EUR364.89 EUR3,648.90\nCalibration service  Subtotal:EUR5,244.11\nTotal Due:EUR5,244.11\nThank you foryourbusiness."
+  ]
+ },
+ "recording": [
+  {
+   "data": {
+    "invoice_number": {
+     "value": "INV-2026-9737",
+     "page": 1,
+     "quote": "Invoice No:INV-2026-9737"
+    },
+    "invoice_date": {
+     "value": "2026-01-09",
+     "page": 1,
+     "quote": "InvoiceDate:09Jan2026"
+    },
+    "due_date": {
+     "value": null,
+     "page": null,
+     "quote": null
+    },
+    "vendor_name": {
+     "value": "Meridian LabEquipment",
+     "page": 1,
+     "quote": "Meridian LabEquipment"
+    },
+    "vendor_address": {
+     "value": "Industriestrasse 18, 70565Stuttgart, Germany",
+     "page": 1,
+     "quote": "Industriestrasse 18\n70565Stuttgart\nGermany"
+    },
+    "customer_name": {
+     "value": "Pinecrest Property Management",
+     "page": 1,
+     "quote": "Pinecrest Property Management"
+    },
+    "currency": {
+     "value": "EUR",
+     "page": 1,
+     "quote": "Currency:EUR"
+    },
+    "line_items": [
+     {
+      "description": {
+       "value": "Pipett etadjustab",
+       "page": 1,
+       "quote": "Pipett etadjustab  8  EUR138.17 EUR1,105.36"
+      },
+      "quantity": {
+       "value": 8,
+       "page": 1,
+       "quote": "Pipett etadjustab  8  EUR138.17 EUR1,105.36"
+      },
+      "unit_price": {
+       "value": 138.17,
+       "page": 1,
+       "quote": "Pipett etadjustab  8  EUR138.17 EUR1,105.36"
+      },
+      "amount": {
+       "value": 1105.36,
+       "page": 1,
+       "quote": "Pipett etadjustab  8  EUR138.17 EUR1,105.36"
+      }
+     },
+     {
+      "description": {
+       "value": "Centrifuge tubes,caseof500",
+       "page": 1,
+       "quote": "Centrifuge tubes,caseof500  8  EUR54.50  EUR436.00"
+      },
+      "quantity": {
+       "value": 8,
+       "page": 1,
+       "quote": "Centrifuge tubes,caseof500  8  EUR54.50  EUR436.00"
+      },
+      "unit_price": {
+       "value": 54.5,
+       "page": 1,
+       "quote": "Centrifuge tubes,caseof500  8  EUR54.50  EUR436.00"
+      },
+      "amount": {
+       "value": 436.0,
+       "page": 1,
+       "quote": "Centrifuge tubes,caseof500  8  EUR54.50  EUR436.00"
+      }
+     },
+     {
+      "description": {
+       "value": "Nitrilegloves,boxof100",
+       "page": 1,
+       "quote": "Nitrilegloves,boxof100  5  EUR10.77  EUR53.85"
+      },
+      "quantity": {
+       "value": 5,
+       "page": 1,
+       "quote": "Nitrilegloves,boxof100  5  EUR10.77  EUR53.85"
+      },
+      "unit_price": {
+       "value": 10.77,
+       "page": 1,
+       "quote": "Nitrilegloves,boxof100  5  EUR10.77  EUR53.85"
+      },
+      "amount": {
+       "value": 53.85,
+       "page": 1,
+       "quote": "Nitrilegloves,boxof100  5  EUR10.77  EUR53.85"
+      }
+     },
+     {
+      "description": {
+       "value": "Calibration service",
+       "page": 1,
+       "quote": "Calibration service  10  EUR364.89 EUR3,648.90"
+      },
+      "quantity": {
+       "value": 10,
+       "page": 1,
+       "quote": "Calibration service  10  EUR364.89 EUR3,648.90"
+      },
+      "unit_price": {
+       "value": 364.89,
+       "page": 1,
+       "quote": "Calibration service  10  EUR364.89 EUR3,648.90"
+      },
+      "amount": {
+       "value": 3648.9,
+       "page": 1,
+       "quote": "Calibration service  10  EUR364.89 EUR3,648.90"
+      }
+     }
+    ],
+    "subtotal": {
+     "value": 5244.11,
+     "page": 1,
+     "quote": "Subtotal:EUR5,244.11"
+    },
+    "discount": {
+     "value": null,
+     "page": null,
+     "quote": null
+    },
+    "tax": {
+     "value": null,
+     "page": null,
+     "quote": null
+    },
+    "total": {
+     "value": 5244.11,
+     "page": 1,
+     "quote": "Total Due:EUR5,244.11"
+    }
+   },
+   "text": null,
+   "model": "gemini-3.1-flash-lite",
+   "usage": {
+    "input_tokens": 419,
+    "output_tokens": 1502,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "seconds": 4.203
+  },
+  {
+   "data": {
+    "invoice_number": {
+     "value": "INV-2026-9737",
+     "page": 1,
+     "quote": "Invoice No:INV-2026-9737"
+    },
+    "invoice_date": {
+     "value": "2026-01-09",
+     "page": 1,
+     "quote": "InvoiceDate:09Jan2026"
+    },
+    "due_date": {
+     "value": null,
+     "page": null,
+     "quote": null
+    },
+    "vendor_name": {
+     "value": "Meridian LabEquipment",
+     "page": 1,
+     "quote": "Meridian LabEquipment"
+    },
+    "vendor_address": {
+     "value": "Industriestrasse 18, 70565Stuttgart, Germany",
+     "page": 1,
+     "quote": "Industriestrasse 18\n70565Stuttgart\nGermany"
+    },
+    "customer_name": {
+     "value": "Pinecrest Property Management",
+     "page": 1,
+     "quote": "Pinecrest Property Management"
+    },
+    "currency": {
+     "value": "EUR",
+     "page": 1,
+     "quote": "Currency:EUR"
+    },
+    "line_items": [
+     {
+      "description": {
+       "value": "Pipett etadjustab",
+       "page": 1,
+       "quote": "Pipett etadjustab  8  EUR138.17 EUR1,105.36"
+      },
+      "quantity": {
+       "value": 8,
+       "page": 1,
+       "quote": "8"
+      },
+      "unit_price": {
+       "value": 138.17,
+       "page": 1,
+       "quote": "EUR138.17"
+      },
+      "amount": {
+       "value": 1105.36,
+       "page": 1,
+       "quote": "EUR1,105.36"
+      }
+     },
+     {
+      "description": {
+       "value": "Centrifuge tubes,caseof500",
+       "page": 1,
+       "quote": "Centrifuge tubes,caseof500  8  EUR54.50  EUR436.00"
+      },
+      "quantity": {
+       "value": 8,
+       "page": 1,
+       "quote": "8"
+      },
+      "unit_price": {
+       "value": 54.5,
+       "page": 1,
+       "quote": "EUR54.50"
+      },
+      "amount": {
+       "value": 436.0,
+       "page": 1,
+       "quote": "EUR436.00"
+      }
+     },
+     {
+      "description": {
+       "value": "Nitrilegloves,boxof100",
+       "page": 1,
+       "quote": "Nitrilegloves,boxof100  5  EUR10.77  EUR53.85"
+      },
+      "quantity": {
+       "value": 5,
+       "page": 1,
+       "quote": "5"
+      },
+      "unit_price": {
+       "value": 10.77,
+       "page": 1,
+       "quote": "EUR10.77"
+      },
+      "amount": {
+       "value": 53.85,
+       "page": 1,
+       "quote": "EUR53.85"
+      }
+     },
+     {
+      "description": {
+       "value": "Calibration service",
+       "page": 1,
+       "quote": "Calibration service  10  EUR364.89 EUR3,648.90"
+      },
+      "quantity": {
+       "value": 10,
+       "page": 1,
+       "quote": "10"
+      },
+      "unit_price": {
+       "value": 364.89,
+       "page": 1,
+       "quote": "EUR364.89"
+      },
+      "amount": {
+       "value": 3648.9,
+       "page": 1,
+       "quote": "EUR3,648.90"
+      }
+     }
+    ],
+    "subtotal": {
+     "value": 5244.11,
+     "page": 1,
+     "quote": "Subtotal:EUR5,244.11"
+    },
+    "discount": {
+     "value": null,
+     "page": null,
+     "quote": null
+    },
+    "tax": {
+     "value": null,
+     "page": null,
+     "quote": null
+    },
+    "total": {
+     "value": 5244.11,
+     "page": 1,
+     "quote": "Total Due:EUR5,244.11"
+    }
+   },
+   "text": null,
+   "model": "gemini-3.1-flash-lite",
+   "usage": {
+    "input_tokens": 2888,
+    "output_tokens": 1267,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "seconds": 5.906
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>fieldwise review</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{--bg:#f6f5f2;--card:#fff;--ink:#1d1d1b;--muted:#6b6a66;--line:#e3e1dc;--warn:#b45309;
+--warnbg:#fff7ed;--bad:#b91c1c;--badbg:#fef2f2;--ok:#15803d;--accent:#1d4ed8}
+*{box-sizing:border-box}body{margin:0;font:14px/1.45 system-ui,-apple-system,Segoe UI,sans-serif;
+background:var(--bg);color:var(--ink);display:grid;grid-template-columns:220px minmax(0,1fr) minmax(0,1.25fr);height:100vh}
+@media (max-width:1000px){body{grid-template-columns:180px minmax(0,1fr)}#pages{display:none}}
+aside{border-right:1px solid var(--line);overflow:auto;background:var(--card)}
+aside h1{font-size:15px;margin:14px 14px 4px}aside p{margin:0 14px 10px;color:var(--muted);font-size:12px}
+.doc{display:flex;justify-content:space-between;gap:8px;padding:9px 14px;cursor:pointer;border-top:1px solid var(--line)}
+.doc:hover{background:var(--bg)}.doc.on{background:#eef2ff}
+.pill{font-size:11px;padding:1px 7px;border-radius:9px;background:var(--warnbg);color:var(--warn);white-space:nowrap}
+.pill.done{background:#f0fdf4;color:var(--ok)}.pill.zero{background:var(--bg);color:var(--muted)}
+#pages{overflow:auto;padding:14px;border-right:1px solid var(--line)}
+#pages img{width:100%;display:block;margin-bottom:12px;border:1px solid var(--line);background:#fff}
+#pages .note{color:var(--muted);padding:20px}
+main{overflow:auto;padding:14px 18px}
+.bar{display:flex;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.bar h2{font-size:16px;margin:0;flex:1}
+button{font:inherit;padding:6px 14px;border-radius:6px;border:1px solid var(--line);background:var(--card);cursor:pointer}
+button.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+label.toggle{color:var(--muted);font-size:13px}
+.rule{background:var(--badbg);color:var(--bad);padding:8px 10px;border-radius:6px;margin-bottom:8px;font-size:13px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line)}
+th,td{text-align:left;padding:6px 8px;border-top:1px solid var(--line);vertical-align:top}
+th{font-size:12px;color:var(--muted);font-weight:600;background:var(--bg)}
+tr.flag td{background:var(--warnbg)}td.path{font-family:ui-monospace,Consolas,monospace;font-size:12px;width:32%;word-break:break-all}
+input{width:100%;font:inherit;padding:4px 6px;border:1px solid var(--line);border-radius:4px}
+input.edited{border-color:var(--accent);background:#eff6ff}
+.conf{font-variant-numeric:tabular-nums;font-weight:600}.low{color:var(--bad)}.mid{color:var(--warn)}.high{color:var(--ok)}
+.why,.quote{color:var(--muted);font-size:12px;margin-top:3px}.quote{font-style:italic}
+#msg{font-size:13px;color:var(--ok)}#msg.err{color:var(--bad)}
+.empty{color:var(--muted);padding:40px}
+</style></head><body>
+<aside><h1>fieldwise review</h1><p>Check the highlighted fields against the page, correct
+anything wrong, then save. Saved documents become answer keys for <code>fieldwise eval</code>.</p>
+<div id="docs"></div></aside>
+<section id="pages"><div class="note">Pick a document.</div></section>
+<main id="main"><div class="empty">Documents with fields to review are marked in orange.</div></main>
+<script>
+const $ = (t, a = {}, ...kids) => { const e = document.createElement(t);
+  for (const [k, v] of Object.entries(a)) k === "class" ? e.className = v : e.setAttribute(k, v);
+  for (const k of kids) e.append(k); return e; };
+let docs = [], cur = null, onlyFlagged = true;
+async function api(u, opt) { const r = await fetch(u, opt); const j = await r.json();
+  if (!r.ok) throw new Error(j.error || r.statusText); return j; }
+function pill(d) { if (d.saved) return $("span", {class: "pill done"}, "saved");
+  return d.review.length ? $("span", {class: "pill"}, d.review.length + " to check")
+                         : $("span", {class: "pill zero"}, "ok"); }
+function list() { const box = document.getElementById("docs"); box.replaceChildren();
+  for (const d of docs) { const row = $("div", {class: "doc" + (cur && cur.id === d.id ? " on" : "")},
+    $("span", {}, d.document), pill(d)); row.onclick = () => open(d.id); box.append(row); } }
+function confCell(c) { if (c === null || c === undefined) return $("span", {class: "conf"}, "–");
+  const cls = c < 0.7 ? "low" : c < 0.95 ? "mid" : "high";
+  return $("span", {class: "conf " + cls}, c.toFixed(2)); }
+async function open(id) {
+  const d = await api("/api/doc/" + id); cur = d; list();
+  const pages = document.getElementById("pages"); pages.replaceChildren();
+  if (!d.has_image) pages.append($("div", {class: "note"}, "The document file was not found, so the page can't be shown. Start review with --docs <folder>."));
+  else for (let n = 1; n <= (d.pages || 1); n++) { const img = $("img", {src: `/api/page/${id}/${n}`, alt: "page " + n});
+    img.onerror = () => img.replaceWith($("div", {class: "note"}, "Page " + n + " could not be shown (install the scans extra to render pages).")); pages.append(img); }
+  render(); }
+function render() {
+  const d = cur, main = document.getElementById("main"), queued = new Set(d.review);
+  const save = $("button", {class: "primary"}, "Save as answer key");
+  const toggle = $("input", {type: "checkbox", style: "width:auto"}); toggle.checked = onlyFlagged;
+  toggle.onchange = () => { onlyFlagged = toggle.checked; render(); };
+  const msg = $("span", {id: "msg"}, d.saved ? "Saved to " + d.saved : "");
+  const tip = $("div", {class: "why", style: "margin:0 0 8px"}, "Saving makes this document test data: "
+    + "fields you didn't check go into the answer key as they are, so untick the box and check every field first.");
+  main.replaceChildren($("div", {class: "bar"}, $("h2", {}, d.document),
+    $("label", {class: "toggle"}, toggle, " only fields to check (" + queued.size + ")"), save), tip, msg);
+  for (const v of d.violations) main.append($("div", {class: "rule"}, "Rule failed: " + v.message +
+    (v.as_printed ? " — every value is printed this way, so the document itself may not add up." : "")));
+  const tbody = $("tbody");
+  main.append($("table", {}, $("thead", {}, $("tr", {}, ...["Field", "Value and evidence", "Conf."].map(h => $("th", {}, h)))), tbody));
+  const shown = d.fields.filter(f => !onlyFlagged || queued.has(f.path));
+  if (!shown.length) tbody.append($("tr", {}, $("td", {colspan: 3, class: "why"}, "Nothing to check: every field was verified. Untick the box to see all fields.")));
+  for (const f of shown) {
+    const inp = $("input", {value: f.value === null ? "" : String(f.value), "data-path": f.path});
+    inp.dataset.orig = inp.value; inp.oninput = () => inp.classList.toggle("edited", inp.value !== inp.dataset.orig);
+    const ev = $("div", {}); if (f.quote) ev.append($("div", {class: "quote"}, "“" + f.quote + "” (page " + f.page + ")"));
+    if (f.why) ev.append($("div", {class: "why"}, f.why));
+    tbody.append($("tr", {class: queued.has(f.path) ? "flag" : ""}, $("td", {class: "path"}, f.path), $("td", {}, inp, ev), $("td", {}, confCell(f.confidence))));
+  }
+  save.onclick = async () => { const edits = {};
+    for (const i of main.querySelectorAll("input[data-path]")) if (i.value !== i.dataset.orig) edits[i.dataset.path] = i.value;
+    try { const r = await api("/api/doc/" + d.id, {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({edits})});
+      msg.className = ""; msg.textContent = "Saved to " + r.saved + (r.changed.length ? " (" + r.changed.length + " corrected)" : " (no changes)");
+      const s = docs.find(x => x.id === d.id); s.saved = r.saved; cur.saved = r.saved; list();
+    } catch (e) { msg.className = "err"; msg.textContent = e.message; } };
+}
+api("/api/docs").then(d => { docs = d; list(); const first = docs.find(x => x.review.length) || docs[0]; if (first) open(first.id); })
+  .catch(e => document.getElementById("main").replaceChildren($("div", {class: "empty"}, e.message)));
+</script></body></html>

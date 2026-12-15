@@ -1,0 +1,437 @@
+{
+ "document": "invoice-003.pdf",
+ "data": {
+  "invoice_number": "ME235854",
+  "invoice_date": "2026-02-27",
+  "due_date": "2026-04-13",
+  "vendor_name": "Meridian Lab Equipment",
+  "vendor_address": "Industriestrasse 18, 70565 Stuttgart, Germany",
+  "customer_name": "Ironbridge Robotics",
+  "currency": "EUR",
+  "line_items": [
+   {
+    "description": "Calibration service",
+    "quantity": 1.0,
+    "unit_price": 380.62,
+    "amount": 380.62
+   },
+   {
+    "description": "Pipette set, adjustable",
+    "quantity": 7.0,
+    "unit_price": 245.19,
+    "amount": 1716.33
+   },
+   {
+    "description": "Nitrile gloves, box of 100",
+    "quantity": 10.0,
+    "unit_price": 12.3,
+    "amount": 123.0
+   }
+  ],
+  "subtotal": 2219.95,
+  "discount": null,
+  "tax": 421.79,
+  "total": 2641.74
+ },
+ "fields": [
+  {
+   "path": "invoice_number",
+   "value": "ME235854",
+   "page": 1,
+   "quote": "Reference: ME235854",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "invoice_date",
+   "value": "2026-02-27",
+   "page": 1,
+   "quote": "Billing date: February 27, 2026",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "due_date",
+   "value": "2026-04-13",
+   "page": 1,
+   "quote": "Please pay by April 13, 2026",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "vendor_name",
+   "value": "Meridian Lab Equipment",
+   "page": 1,
+   "quote": "Meridian Lab Equipment",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "vendor_address",
+   "value": "Industriestrasse 18, 70565 Stuttgart, Germany",
+   "page": 1,
+   "quote": "Industriestrasse 18\n70565 Stuttgart\nGermany",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "customer_name",
+   "value": "Ironbridge Robotics",
+   "page": 1,
+   "quote": "Customer: Ironbridge Robotics",
+   "status": "fuzzy",
+   "detail": "quote matches the OCR text 96%",
+   "confidence": 0.72,
+   "why": "quote matches the OCR text 96%"
+  },
+  {
+   "path": "currency",
+   "value": "EUR",
+   "page": 1,
+   "quote": "Amounts in EUR",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[0].description",
+   "value": "Calibration service",
+   "page": 1,
+   "quote": "1 x Calibration service @ EUR 380.62 = EUR 380.62",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[0].quantity",
+   "value": 1.0,
+   "page": 1,
+   "quote": "1 x Calibration service @ EUR 380.62 = EUR 380.62",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[0].unit_price",
+   "value": 380.62,
+   "page": 1,
+   "quote": "1 x Calibration service @ EUR 380.62 = EUR 380.62",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[0].amount",
+   "value": 380.62,
+   "page": 1,
+   "quote": "1 x Calibration service @ EUR 380.62 = EUR 380.62",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[1].description",
+   "value": "Pipette set, adjustable",
+   "page": 1,
+   "quote": "7 x Pipette set, adjustable @ EUR 245.19 = EUR 1,716.33",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[1].quantity",
+   "value": 7.0,
+   "page": 1,
+   "quote": "7 x Pipette set, adjustable @ EUR 245.19 = EUR 1,716.33",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[1].unit_price",
+   "value": 245.19,
+   "page": 1,
+   "quote": "7 x Pipette set, adjustable @ EUR 245.19 = EUR 1,716.33",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[1].amount",
+   "value": 1716.33,
+   "page": 1,
+   "quote": "7 x Pipette set, adjustable @ EUR 245.19 = EUR 1,716.33",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[2].description",
+   "value": "Nitrile gloves, box of 100",
+   "page": 1,
+   "quote": "10 x Nitrile gloves, box of 100 @ EUR 12.30 = EUR 123.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[2].quantity",
+   "value": 10.0,
+   "page": 1,
+   "quote": "10 x Nitrile gloves, box of 100 @ EUR 12.30 = EUR 123.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[2].unit_price",
+   "value": 12.3,
+   "page": 1,
+   "quote": "10 x Nitrile gloves, box of 100 @ EUR 12.30 = EUR 123.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[2].amount",
+   "value": 123.0,
+   "page": 1,
+   "quote": "10 x Nitrile gloves, box of 100 @ EUR 12.30 = EUR 123.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "subtotal",
+   "value": 2219.95,
+   "page": 1,
+   "quote": "Sum of charges: EUR 2,219.95",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "discount",
+   "value": null,
+   "page": null,
+   "quote": null,
+   "status": "empty",
+   "detail": "",
+   "confidence": 0.9,
+   "why": "left empty: nothing on the page can confirm a field is absent"
+  },
+  {
+   "path": "tax",
+   "value": 421.79,
+   "page": 1,
+   "quote": "Sales tax (19%): EUR 421.79",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "total",
+   "value": 2641.74,
+   "page": 1,
+   "quote": "Amount due: EUR 2,641.74",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  }
+ ],
+ "problems": [],
+ "rules": {
+  "checked": 6,
+  "violations": []
+ },
+ "repair": {
+  "rounds": 0,
+  "accepted": false,
+  "first_data": null,
+  "issues_before": 0,
+  "issues_after": 0
+ },
+ "stats": {
+  "model": "gemini-3.1-flash-lite",
+  "calls": 1,
+  "input_tokens": 1330,
+  "output_tokens": 1310,
+  "cost_usd": 0.0022975,
+  "seconds": 5.67,
+  "pages": 1,
+  "fields_filled": 22,
+  "fields_grounded": 22,
+  "needs_review": 0
+ },
+ "review": [],
+ "input": {
+  "route": "vision",
+  "pages": [
+   "Meridian Lab Equipment\nIndustriestrasse 18\n70565Stuttgart\nGermany\nSTATEMENTOFCHARGES\nReference:ME235854\nBillingdate:February27,2026\nPlease pay byApril13,2026\nCustomer:lronbridge Robotics\nAmountsinEUR\n1xCalibrationservice@EUR380.62=EUR380.62\n7xPipetteset,adjustable@EUR245.19=EUR1,716.33\n10xNitrilegloves,boxof100@EUR12.30=EUR123.00\nSumofcharges:EUR2,219.95\nSalestax(19%):EUR421.79\nAmountdue:EUR2,641.74\nThankyou foryourbusiness."
+  ]
+ },
+ "recording": [
+  {
+   "data": {
+    "invoice_number": {
+     "value": "ME235854",
+     "page": 1,
+     "quote": "Reference: ME235854"
+    },
+    "invoice_date": {
+     "value": "2026-02-27",
+     "page": 1,
+     "quote": "Billing date: February 27, 2026"
+    },
+    "due_date": {
+     "value": "2026-04-13",
+     "page": 1,
+     "quote": "Please pay by April 13, 2026"
+    },
+    "vendor_name": {
+     "value": "Meridian Lab Equipment",
+     "page": 1,
+     "quote": "Meridian Lab Equipment"
+    },
+    "vendor_address": {
+     "value": "Industriestrasse 18, 70565 Stuttgart, Germany",
+     "page": 1,
+     "quote": "Industriestrasse 18\n70565 Stuttgart\nGermany"
+    },
+    "customer_name": {
+     "value": "Ironbridge Robotics",
+     "page": 1,
+     "quote": "Customer: Ironbridge Robotics"
+    },
+    "currency": {
+     "value": "EUR",
+     "page": 1,
+     "quote": "Amounts in EUR"
+    },
+    "line_items": [
+     {
+      "description": {
+       "value": "Calibration service",
+       "page": 1,
+       "quote": "1 x Calibration service @ EUR 380.62 = EUR 380.62"
+      },
+      "quantity": {
+       "value": 1,
+       "page": 1,
+       "quote": "1 x Calibration service @ EUR 380.62 = EUR 380.62"
+      },
+      "unit_price": {
+       "value": 380.62,
+       "page": 1,
+       "quote": "1 x Calibration service @ EUR 380.62 = EUR 380.62"
+      },
+      "amount": {
+       "value": 380.62,
+       "page": 1,
+       "quote": "1 x Calibration service @ EUR 380.62 = EUR 380.62"
+      }
+     },
+     {
+      "description": {
+       "value": "Pipette set, adjustable",
+       "page": 1,
+       "quote": "7 x Pipette set, adjustable @ EUR 245.19 = EUR 1,716.33"
+      },
+      "quantity": {
+       "value": 7,
+       "page": 1,
+       "quote": "7 x Pipette set, adjustable @ EUR 245.19 = EUR 1,716.33"
+      },
+      "unit_price": {
+       "value": 245.19,
+       "page": 1,
+       "quote": "7 x Pipette set, adjustable @ EUR 245.19 = EUR 1,716.33"
+      },
+      "amount": {
+       "value": 1716.33,
+       "page": 1,
+       "quote": "7 x Pipette set, adjustable @ EUR 245.19 = EUR 1,716.33"
+      }
+     },
+     {
+      "description": {
+       "value": "Nitrile gloves, box of 100",
+       "page": 1,
+       "quote": "10 x Nitrile gloves, box of 100 @ EUR 12.30 = EUR 123.00"
+      },
+      "quantity": {
+       "value": 10,
+       "page": 1,
+       "quote": "10 x Nitrile gloves, box of 100 @ EUR 12.30 = EUR 123.00"
+      },
+      "unit_price": {
+       "value": 12.3,
+       "page": 1,
+       "quote": "10 x Nitrile gloves, box of 100 @ EUR 12.30 = EUR 123.00"
+      },
+      "amount": {
+       "value": 123,
+       "page": 1,
+       "quote": "10 x Nitrile gloves, box of 100 @ EUR 12.30 = EUR 123.00"
+      }
+     }
+    ],
+    "subtotal": {
+     "value": 2219.95,
+     "page": 1,
+     "quote": "Sum of charges: EUR 2,219.95"
+    },
+    "discount": {
+     "value": null,
+     "page": null,
+     "quote": null
+    },
+    "tax": {
+     "value": 421.79,
+     "page": 1,
+     "quote": "Sales tax (19%): EUR 421.79"
+    },
+    "total": {
+     "value": 2641.74,
+     "page": 1,
+     "quote": "Amount due: EUR 2,641.74"
+    }
+   },
+   "text": null,
+   "model": "gemini-3.1-flash-lite",
+   "usage": {
+    "input_tokens": 1330,
+    "output_tokens": 1310,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "seconds": 5.672
+  }
+ ]
+}

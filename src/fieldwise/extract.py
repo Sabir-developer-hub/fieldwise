@@ -7,6 +7,7 @@ import time
 from dataclasses import asdict, dataclass, field
 from typing import Any
 
+from fieldwise import confidence
 from fieldwise.document import Document
 from fieldwise.grounding import GROUNDED, VERIFIED, check_fields
 from fieldwise.pricing import cost_usd
@@ -95,6 +96,10 @@ def check_answer(answer: dict, schema: dict, doc: Document) -> Attempt:
     ok = {f.path for f in fields if f.status in VERIFIED}
     for v in violations:
         v.as_printed = all(p in ok for p in v.paths)
+    for f in fields:
+        hits = [v for v in violations if f.path in v.paths]
+        f.confidence, f.why = confidence.score(f, doc, bool(hits),
+                                               all(v.as_printed for v in hits))
     return Attempt(answer, data, fields, problems, checked, violations)
 
 
@@ -142,10 +147,11 @@ class Extraction:
 
     @property
     def needs_review(self) -> list[Field]:
-        """Fields a person should look at: ungrounded, wrongly typed or in a failed rule."""
+        """Fields a person should look at: low confidence, or in a failed rule (even one the
+        document itself breaks: a person should see that too)."""
         in_rules = {p for v in self.violations for p in v.paths}
-        return [f for f in self.fields
-                if f.status not in GROUNDED or type_problem(f) or f.path in in_rules]
+        return [f for f in self.fields if f.path in in_rules or f.confidence is None
+                or f.confidence < confidence.REVIEW_BELOW]
 
     def to_json(self) -> dict:
         return {"document": self.document, "data": self.data,

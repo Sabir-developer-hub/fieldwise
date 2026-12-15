@@ -18,6 +18,25 @@
 
 Outcomes: exact 561, match 5, empty 26, wrong 0, missed 0, invented 0
 
+## Confidence
+
+Separation of right from wrong fields (AUROC, 0.5 = chance, 1 = perfect): **n/a (no wrong fields)**
+
+| Confidence | Fields | Correct |
+|---|---|---|
+| 0.9-1.0 | 26 | 26 (100%) |
+| 1.0 | 566 | 566 (100%) |
+
+Review queue at each threshold (0 wrong fields in all):
+
+| Review fields below | Fields to review | Wrong fields caught |
+|---|---|---|
+| 0.5 | 0 of 592 | 0 of 0 |
+| 0.7 | 0 of 592 | 0 of 0 |
+| 0.8 | 0 of 592 | 0 of 0 |
+| 0.95 | 26 of 592 | 0 of 0 |
+| 1.0 | 26 of 592 | 0 of 0 |
+
 ## By field
 
 | Field | Correct | Exact |

@@ -1,0 +1,437 @@
+{
+ "document": "invoice-007.pdf",
+ "data": {
+  "invoice_number": "QU110503",
+  "invoice_date": "2026-10-10",
+  "due_date": null,
+  "vendor_name": "Quartzline Software Inc.",
+  "vendor_address": "2200 Cedar Avenue, Suite 400, Austin, TX 78701, USA",
+  "customer_name": "Ravenwood Analytics",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Data migration service",
+    "quantity": 12.0,
+    "unit_price": 3576.39,
+    "amount": 42916.68
+   },
+   {
+    "description": "Support hours",
+    "quantity": 12.5,
+    "unit_price": 99.04,
+    "amount": 1238.0
+   },
+   {
+    "description": "Onboarding workshop",
+    "quantity": 1.0,
+    "unit_price": 1578.67,
+    "amount": 1578.67
+   }
+  ],
+  "subtotal": 45733.35,
+  "discount": null,
+  "tax": 3773.0,
+  "total": 49506.35
+ },
+ "fields": [
+  {
+   "path": "invoice_number",
+   "value": "QU110503",
+   "page": 1,
+   "quote": "Reference: QU110503",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "invoice_date",
+   "value": "2026-10-10",
+   "page": 1,
+   "quote": "Billing date: October 10, 2026",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "due_date",
+   "value": null,
+   "page": null,
+   "quote": null,
+   "status": "empty",
+   "detail": "",
+   "confidence": 0.9,
+   "why": "left empty: nothing on the page can confirm a field is absent"
+  },
+  {
+   "path": "vendor_name",
+   "value": "Quartzline Software Inc.",
+   "page": 1,
+   "quote": "Quartzline Software Inc.",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "vendor_address",
+   "value": "2200 Cedar Avenue, Suite 400, Austin, TX 78701, USA",
+   "page": 1,
+   "quote": "2200 Cedar Avenue, Suite 400\nAustin, TX 78701\nUSA",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "customer_name",
+   "value": "Ravenwood Analytics",
+   "page": 1,
+   "quote": "Customer: Ravenwood Analytics",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "currency",
+   "value": "USD",
+   "page": 1,
+   "quote": "Amounts in USD",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[0].description",
+   "value": "Data migration service",
+   "page": 1,
+   "quote": "12 x Data migration service @ $3,576.39 = $42,916.68",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[0].quantity",
+   "value": 12.0,
+   "page": 1,
+   "quote": "12 x Data migration service @ $3,576.39 = $42,916.68",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[0].unit_price",
+   "value": 3576.39,
+   "page": 1,
+   "quote": "12 x Data migration service @ $3,576.39 = $42,916.68",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[0].amount",
+   "value": 42916.68,
+   "page": 1,
+   "quote": "12 x Data migration service @ $3,576.39 = $42,916.68",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[1].description",
+   "value": "Support hours",
+   "page": 1,
+   "quote": "12.5 x Support hours @ $99.04 = $1,238.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[1].quantity",
+   "value": 12.5,
+   "page": 1,
+   "quote": "12.5 x Support hours @ $99.04 = $1,238.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[1].unit_price",
+   "value": 99.04,
+   "page": 1,
+   "quote": "12.5 x Support hours @ $99.04 = $1,238.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[1].amount",
+   "value": 1238.0,
+   "page": 1,
+   "quote": "12.5 x Support hours @ $99.04 = $1,238.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[2].description",
+   "value": "Onboarding workshop",
+   "page": 1,
+   "quote": "1 x Onboarding workshop @ $1,578.67 = $1,578.67",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[2].quantity",
+   "value": 1.0,
+   "page": 1,
+   "quote": "1 x Onboarding workshop @ $1,578.67 = $1,578.67",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[2].unit_price",
+   "value": 1578.67,
+   "page": 1,
+   "quote": "1 x Onboarding workshop @ $1,578.67 = $1,578.67",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[2].amount",
+   "value": 1578.67,
+   "page": 1,
+   "quote": "1 x Onboarding workshop @ $1,578.67 = $1,578.67",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "subtotal",
+   "value": 45733.35,
+   "page": 1,
+   "quote": "Sum of charges: $45,733.35",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "discount",
+   "value": null,
+   "page": null,
+   "quote": null,
+   "status": "empty",
+   "detail": "",
+   "confidence": 0.9,
+   "why": "left empty: nothing on the page can confirm a field is absent"
+  },
+  {
+   "path": "tax",
+   "value": 3773.0,
+   "page": 1,
+   "quote": "Sales tax (8.25%): $3,773.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "total",
+   "value": 49506.35,
+   "page": 1,
+   "quote": "Amount due: $49,506.35",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  }
+ ],
+ "problems": [],
+ "rules": {
+  "checked": 5,
+  "violations": []
+ },
+ "repair": {
+  "rounds": 0,
+  "accepted": false,
+  "first_data": null,
+  "issues_before": 0,
+  "issues_after": 0
+ },
+ "stats": {
+  "model": "gemini-3.1-flash-lite",
+  "calls": 1,
+  "input_tokens": 1330,
+  "output_tokens": 1298,
+  "cost_usd": 0.0022795,
+  "seconds": 6.2,
+  "pages": 1,
+  "fields_filled": 21,
+  "fields_grounded": 21,
+  "needs_review": 0
+ },
+ "review": [],
+ "input": {
+  "route": "vision",
+  "pages": [
+   "Quartzline SoftwareInc.\n2200 CedarAvenue,Suite400\nAustin,TX78701\nUSA\nSTATEMENTOFCHARGES\nReference:QU110503\nBilling date:October10,2026\nCustomer:Ravenwood Analytics\nAmounts inUSD\n12xData migration service @ $3,576.39=$42,916.68\n12.5xSupporthours@$99.04=$1,238.00\n1xOnboardingworkshop@$1,578.67=$1,578.67\nSum of charges:$45,733.35\nSales tax(8.25%):$3,773.00\nAmount due:$49,506.35\nThank you for yourbusiness."
+  ]
+ },
+ "recording": [
+  {
+   "data": {
+    "invoice_number": {
+     "value": "QU110503",
+     "page": 1,
+     "quote": "Reference: QU110503"
+    },
+    "invoice_date": {
+     "value": "2026-10-10",
+     "page": 1,
+     "quote": "Billing date: October 10, 2026"
+    },
+    "due_date": {
+     "value": null,
+     "page": null,
+     "quote": null
+    },
+    "vendor_name": {
+     "value": "Quartzline Software Inc.",
+     "page": 1,
+     "quote": "Quartzline Software Inc."
+    },
+    "vendor_address": {
+     "value": "2200 Cedar Avenue, Suite 400, Austin, TX 78701, USA",
+     "page": 1,
+     "quote": "2200 Cedar Avenue, Suite 400\nAustin, TX 78701\nUSA"
+    },
+    "customer_name": {
+     "value": "Ravenwood Analytics",
+     "page": 1,
+     "quote": "Customer: Ravenwood Analytics"
+    },
+    "currency": {
+     "value": "USD",
+     "page": 1,
+     "quote": "Amounts in USD"
+    },
+    "line_items": [
+     {
+      "description": {
+       "value": "Data migration service",
+       "page": 1,
+       "quote": "12 x Data migration service @ $3,576.39 = $42,916.68"
+      },
+      "quantity": {
+       "value": 12,
+       "page": 1,
+       "quote": "12 x Data migration service @ $3,576.39 = $42,916.68"
+      },
+      "unit_price": {
+       "value": 3576.39,
+       "page": 1,
+       "quote": "12 x Data migration service @ $3,576.39 = $42,916.68"
+      },
+      "amount": {
+       "value": 42916.68,
+       "page": 1,
+       "quote": "12 x Data migration service @ $3,576.39 = $42,916.68"
+      }
+     },
+     {
+      "description": {
+       "value": "Support hours",
+       "page": 1,
+       "quote": "12.5 x Support hours @ $99.04 = $1,238.00"
+      },
+      "quantity": {
+       "value": 12.5,
+       "page": 1,
+       "quote": "12.5 x Support hours @ $99.04 = $1,238.00"
+      },
+      "unit_price": {
+       "value": 99.04,
+       "page": 1,
+       "quote": "12.5 x Support hours @ $99.04 = $1,238.00"
+      },
+      "amount": {
+       "value": 1238.0,
+       "page": 1,
+       "quote": "12.5 x Support hours @ $99.04 = $1,238.00"
+      }
+     },
+     {
+      "description": {
+       "value": "Onboarding workshop",
+       "page": 1,
+       "quote": "1 x Onboarding workshop @ $1,578.67 = $1,578.67"
+      },
+      "quantity": {
+       "value": 1,
+       "page": 1,
+       "quote": "1 x Onboarding workshop @ $1,578.67 = $1,578.67"
+      },
+      "unit_price": {
+       "value": 1578.67,
+       "page": 1,
+       "quote": "1 x Onboarding workshop @ $1,578.67 = $1,578.67"
+      },
+      "amount": {
+       "value": 1578.67,
+       "page": 1,
+       "quote": "1 x Onboarding workshop @ $1,578.67 = $1,578.67"
+      }
+     }
+    ],
+    "subtotal": {
+     "value": 45733.35,
+     "page": 1,
+     "quote": "Sum of charges: $45,733.35"
+    },
+    "discount": {
+     "value": null,
+     "page": null,
+     "quote": null
+    },
+    "tax": {
+     "value": 3773.0,
+     "page": 1,
+     "quote": "Sales tax (8.25%): $3,773.00"
+    },
+    "total": {
+     "value": 49506.35,
+     "page": 1,
+     "quote": "Amount due: $49,506.35"
+    }
+   },
+   "text": null,
+   "model": "gemini-3.1-flash-lite",
+   "usage": {
+    "input_tokens": 1330,
+    "output_tokens": 1298,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "seconds": 6.203
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+  "invoice_number": "INV-2026-9500",
+  "invoice_date": "2026-10-17",
+  "due_date": "2026-12-01",
+  "vendor_name": "Copperleaf Catering Co.",
+  "vendor_address": "88 Wharf Street, Portland, OR 97209, USA",
+  "customer_name": "Orchid Bay Hotel",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Dessert platter",
+      "quantity": 5.0,
+      "unit_price": 87.62,
+      "amount": 438.1
+    },
+    {
+      "description": "Lunch buffet, per guest",
+      "quantity": 11.0,
+      "unit_price": 30.32,
+      "amount": 333.52
+    },
+    {
+      "description": "Equipment rental",
+      "quantity": 4.0,
+      "unit_price": 178.11,
+      "amount": 712.44
+    }
+  ],
+  "subtotal": 1484.06,
+  "discount": null,
+  "tax": 122.43,
+  "total": 1606.49
+}

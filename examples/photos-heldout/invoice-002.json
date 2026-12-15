@@ -1,0 +1,27 @@
+{
+  "invoice_number": "83/26-7495",
+  "invoice_date": "2026-05-21",
+  "due_date": "2026-06-20",
+  "vendor_name": "Quartzline Software Inc.",
+  "vendor_address": "2200 Cedar Avenue, Suite 400, Austin, TX 78701, USA",
+  "customer_name": "Aurora Mobile Ltd",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "API platform subscription, monthly",
+      "quantity": 11.0,
+      "unit_price": 601.0,
+      "amount": 6611.0
+    },
+    {
+      "description": "Data migration service",
+      "quantity": 1.0,
+      "unit_price": 1719.5,
+      "amount": 1719.5
+    }
+  ],
+  "subtotal": 8330.5,
+  "discount": null,
+  "tax": 687.27,
+  "total": 9017.77
+}

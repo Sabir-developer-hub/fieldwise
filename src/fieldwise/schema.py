@@ -50,10 +50,14 @@ class Field:
     required: bool = False
     status: str = "unchecked"  # set by grounding.check_fields
     detail: str = ""
+    match: float | None = None  # how well a fuzzy quote matched the OCR text, 0-1
+    confidence: float | None = None  # set by confidence.score
+    why: str = ""  # the main reason confidence is below 1
 
     def to_json(self) -> dict:
         return {"path": self.path, "value": self.value, "page": self.page,
-                "quote": self.quote, "status": self.status, "detail": self.detail}
+                "quote": self.quote, "status": self.status, "detail": self.detail,
+                "confidence": self.confidence, "why": self.why}
 
 
 def builtin_names() -> list[str]:

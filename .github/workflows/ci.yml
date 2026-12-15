@@ -29,6 +29,6 @@ jobs:
       - name: Eval regression gate for scans and photos (recorded OCR text and replies)
         run: |
           for run in evals/runs/routes/*/; do
-            set=$(basename "$run" | cut -d- -f1)
+            name=$(basename "$run"); set=${name%-*}   # scans-heldout-ocr -> scans-heldout
             fieldwise eval "examples/$set" --replay "$run" --baseline "$run/scores.json"
           done

@@ -1,0 +1,21 @@
+{
+  "invoice_number": "16/26-8023",
+  "invoice_date": "2026-08-11",
+  "due_date": "2026-08-25",
+  "vendor_name": "Kestrel Office Supply",
+  "vendor_address": "41 Larkspur Road, Leeds LS2 7HD, United Kingdom",
+  "customer_name": "Tamarind Health Clinic",
+  "currency": "GBP",
+  "line_items": [
+    {
+      "description": "Toner cartridge, black",
+      "quantity": 8.0,
+      "unit_price": 99.1,
+      "amount": 792.8
+    }
+  ],
+  "subtotal": 792.8,
+  "discount": null,
+  "tax": 158.56,
+  "total": 951.36
+}

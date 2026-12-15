@@ -9,13 +9,35 @@
 | Documents fully correct | 12/12 |
 | Documents with a false rule alarm | 0 |
 | Wrong fields sent to review | 0/0 |
-| Review queue | 6 fields, 6 of them read correctly (a failed rule queues all its fields, even when the document is what is wrong) |
+| Review queue | 7 fields, 7 of them read correctly (a failed rule queues all its fields, even when the document is what is wrong) |
 | Repairs accepted | 0 |
 | Cost | $0.0475 total, $0.0040 per document, $0.0032 per page |
 | Latency | 12.35s mean, 26.78s p95 |
 | Model calls | 17 |
 
 Outcomes: exact 335, match 3, empty 18, wrong 0, missed 0, invented 0
+
+## Confidence
+
+Separation of right from wrong fields (AUROC, 0.5 = chance, 1 = perfect): **n/a (no wrong fields)**
+
+| Confidence | Fields | Correct |
+|---|---|---|
+| 0.0-0.5 | 6 | 6 (100%) |
+| 0.5-0.7 | 1 | 1 (100%) |
+| 0.7-0.9 | 7 | 7 (100%) |
+| 0.9-1.0 | 18 | 18 (100%) |
+| 1.0 | 324 | 324 (100%) |
+
+Review queue at each threshold (0 wrong fields in all):
+
+| Review fields below | Fields to review | Wrong fields caught |
+|---|---|---|
+| 0.5 | 6 of 356 | 0 of 0 |
+| 0.7 | 7 of 356 | 0 of 0 |
+| 0.8 | 14 of 356 | 0 of 0 |
+| 0.95 | 32 of 356 | 0 of 0 |
+| 1.0 | 32 of 356 | 0 of 0 |
 
 ## By field
 

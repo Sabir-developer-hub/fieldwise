@@ -39,9 +39,9 @@
     },
     "review": {
       "wrong_fields": 76,
-      "wrong_flagged": 0,
-      "flagged": 5,
-      "flagged_correct": 5
+      "wrong_flagged": 67,
+      "flagged": 75,
+      "flagged_correct": 8
     },
     "rules": {
       "documents_with_printed_errors": 0,
@@ -61,6 +61,66 @@
     "latency": {
       "mean_s": 5.14,
       "p95_s": 11.59
+    },
+    "confidence": {
+      "fields": 356,
+      "wrong_fields": 76,
+      "wrong_without_confidence": 0,
+      "auroc": 0.9148,
+      "bands": [
+        {
+          "band": "0.0-0.5",
+          "fields": 5,
+          "correct": 5
+        },
+        {
+          "band": "0.5-0.7",
+          "fields": 70,
+          "correct": 3
+        },
+        {
+          "band": "0.7-0.9",
+          "fields": 0,
+          "correct": 0
+        },
+        {
+          "band": "0.9-1.0",
+          "fields": 18,
+          "correct": 18
+        },
+        {
+          "band": "1.0",
+          "fields": 263,
+          "correct": 254
+        }
+      ],
+      "review_curve": [
+        {
+          "review_below": 0.5,
+          "fields_reviewed": 5,
+          "wrong_caught": 0
+        },
+        {
+          "review_below": 0.7,
+          "fields_reviewed": 75,
+          "wrong_caught": 67
+        },
+        {
+          "review_below": 0.8,
+          "fields_reviewed": 75,
+          "wrong_caught": 67
+        },
+        {
+          "review_below": 0.95,
+          "fields_reviewed": 93,
+          "wrong_caught": 67
+        },
+        {
+          "review_below": 1.0,
+          "fields_reviewed": 93,
+          "wrong_caught": 67
+        }
+      ]
     },
     "per_field": {
       "currency": {

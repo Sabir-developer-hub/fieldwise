@@ -4,7 +4,7 @@
 
 [![CI](https://github.com/Sabir-developer-hub/fieldwise/actions/workflows/ci.yml/badge.svg)](https://github.com/Sabir-developer-hub/fieldwise/actions/workflows/ci.yml)
 
-> Status: early development (milestone 4 of 7). See the roadmap below.
+> Status: early development (milestone 5 of 7). See the roadmap below.
 
 Give fieldwise a PDF, a scan or a photo and a schema (or use the built-in invoice schema), and it returns clean JSON. Every value comes with the **page and exact text it was read from**, and fieldwise checks that text against the document before you see the result. It also checks that the numbers agree with each other (line items add up to the subtotal, and so on). Values it cannot verify are flagged for review instead of silently passing as correct.
 
@@ -223,9 +223,49 @@ What this shows:
 
 On the other side, a repair round on the vision route took one scan from 14 to 23 correct fields.
 
-**A limit these evals found:** grounding can't catch an error that is already in the OCR text. If OCR reads `RavenwoodAnalytics` and the model copies it, the quote is genuinely "on the page", so the field passes. On the OCR route only 0 of 76 wrong fields (scans) and 5 of 73 (photos) reached the review queue. Milestone 5 (confidence) is about catching what grounding can't.
+**A limit these evals found:** grounding can't catch an error that is already in the OCR text. If OCR reads `RavenwoodAnalytics` and the model copies it, the quote is genuinely "on the page", so the field passes. On the OCR route only 0 of 76 wrong fields (scans) and 5 of 73 (photos) reached the review queue. [Confidence scores](#confidence-and-review) fixed most of that.
 
 These are synthetic scans and photos: closer to real life than digital PDFs, but still a lab test.
+
+## Confidence and review
+
+Every field gets a **confidence score** from 0 to 1, built from evidence fieldwise already has, with no extra model calls:
+
+| signal | effect |
+|---|---|
+| grounding | `ok` 1.0, `fuzzy` 0.75 × how well the quote matched, unverifiable 0.2–0.3 |
+| a failed business rule | halved, unless every value in it was verified (then the document is what's wrong) |
+| OCR damage, on scans and photos | halved for text that looks like OCR output rather than print: words run together (`RavenwoodAnalytics`), no space after a comma or full stop, a number run into a word, long runs of capitals |
+| left empty | 0.9: nothing on a page proves a field is absent |
+| missing required value, wrong type | 0 |
+
+Fields below 0.7, and every field in a failed rule, go to the **review queue**. Each field carries its score and the main reason for it (`"why": "looks like OCR damage: words run together"`).
+
+### Does confidence mean anything?
+
+`fieldwise eval` now measures that on every run: accuracy per confidence band, AUROC (the chance a correct field scores higher than a wrong one; 0.5 is a coin flip), and how many wrong fields each review threshold catches for how much review work. On the OCR route, where the errors are:
+
+| | wrong fields caught by review | fields reviewed | AUROC |
+|---|---|---|---|
+| before confidence, scans / photos | 0 of 76 / 5 of 73 | | |
+| scans (used to design the signals) | 67 of 76 | 75 of 356 | 0.91 |
+| photos (used to design the signals) | 60 of 73 | 84 of 356 | 0.85 |
+| **held-out scans** | **39 of 45** | 43 of 228 | **0.92** |
+| **held-out photos** | **38 of 44** | 63 of 228 | **0.84** |
+
+I designed the OCR-damage signals by looking at the scan and photo errors, so those first two rows flatter them. The held-out rows are the honest test: 8 new scans and 8 new photos (`examples/*-heldout`, seed 4242), run live after the scoring code was frozen. There the queue caught 77 of 89 wrong fields (86%), while sending 19–28% of all fields to review.
+
+What the held-out queue still missed: lowercase words run together (`Calibrationservice`), look-alike characters (`lronbridge Robotics`, `T1/2026/621` for `TI/2026/621`), a shorter run of capitals, and one missed quantity. On the vision route, which made no errors, 5–12 correct fields per set still went to review, because the OCR text couldn't confirm their quotes. That's the cost of checking a vision model's answers against noisy OCR.
+
+### The review page
+
+```bash
+fieldwise extract invoices/*.pdf --out results/
+fieldwise review results/ --save-to reviewed/     # opens http://127.0.0.1:8765
+fieldwise eval reviewed/                          # your corrections are now an eval set
+```
+
+A local page (Python standard library only, bound to 127.0.0.1) lists documents with the number of fields to check. Each shows the page image next to its queued fields, with the confidence, the quote and the reason. Correct what's wrong and save: the corrected data becomes an **answer key** beside a copy of the document, with a note of what changed. That's how real documents become test data. Saving makes the document test data, so check every field, not just the queued ones: unqueued errors would go into the answer key too.
 
 ## Synthetic invoices with an answer key
 
@@ -267,6 +307,7 @@ Behind the scenes every value in the schema is wrapped as `{value, page, quote}`
 |---|---|
 | `fieldwise extract <files> [--schema invoice\|file.json] [--provider gemini\|openai\|claude] [--model M] [--route auto\|text\|ocr\|vision\|hybrid] [--repairs N] [--full] [--out DIR]` | Extract and check PDFs, images (.jpg, .png, .tif, .webp), .txt or .md; `--full` prints evidence, rules and stats too; `--repairs 0` turns repair off. |
 | `fieldwise eval <folders> [--out DIR] [--replay DIR] [--baseline scores.json] [--max-drop 0.005] [--min-accuracy F] [--limit N] [--fresh]` | Score extraction against answer keys; exits 3 on a regression. Also takes `--schema`, `--provider`, `--model`, `--route`, `--repairs`. |
+| `fieldwise review <results> [--save-to DIR] [--docs DIR] [--port N] [--no-browser]` | Local review page for low-confidence fields; saved corrections become answer keys. |
 | `fieldwise generate --out DIR [--count N] [--seed S] [--errors F] [--look pdf\|scan\|photo]` | Synthetic invoices with answer keys; `--errors` adds printed mistakes, `--look` makes scans or photos. |
 | `fieldwise schema [name]` | List built-in schemas or print one. |
 
@@ -276,7 +317,7 @@ Behind the scenes every value in the schema is wrapped as `{value, page, quote}`
 - [x] **M2 Validation and repair**: business rules in the schema (sums, per-row products, date order), a targeted repair round that can't make results worse, "document doesn't add up" detection, invoices with printed mistakes
 - [x] **M3 Field-level evals**: exact and normalised match per field, whole-document accuracy, printed-mistake detection, review-queue quality, cost per page, record and replay, CI regression gate
 - [x] **M4 Scans and photos**: OCR, vision and hybrid routes compared on synthetic scans and photos, local OCR, approximate grounding against OCR text, image input for all three providers
-- [ ] **M5 Confidence and review**: check that confidence means something, plus a review page where corrections become new test data
+- [x] **M5 Confidence and review**: per-field confidence from evidence signals, calibration in every eval (bands, AUROC, review curve) with a held-out check, a local review page where corrections become answer keys
 - [ ] **M6 Service**: batch API, CSV/Excel export, Docker, demo
 - [ ] **M7 Benchmarks**: models × routes × prompts on accuracy, cost and speed
 
@@ -285,7 +326,7 @@ Behind the scenes every value in the schema is wrapped as `{value, page, quote}`
 ```bash
 pip install -e ".[dev]"
 ruff check src tests
-pytest -q          # 98 offline tests, no API key needed (OCR tests run the real local OCR)
+pytest -q          # 124 offline tests, no API key needed (OCR tests run the real local OCR)
 ```
 
 ## License

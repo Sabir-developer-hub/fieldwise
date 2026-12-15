@@ -1,0 +1,997 @@
+{
+ "document": "invoice-008.pdf",
+ "data": {
+  "invoice_number": "TI/2026/900",
+  "invoice_date": "2026-02-17",
+  "due_date": "2026-03-19",
+  "vendor_name": "SaffronPrint House",
+  "vendor_address": "Plot14,1-9/2,Islamabad44000,Pakistan",
+  "customer_name": "TamarindHealth Clinic",
+  "currency": "PKR",
+  "line_items": [
+   {
+    "description": "Brochure,tri-fold,1000pcs,lot1",
+    "quantity": 9.0,
+    "unit_price": 28550.0,
+    "amount": 256950.0
+   },
+   {
+    "description": "A1posterprint,lot2",
+    "quantity": 3.0,
+    "unit_price": 3000.0,
+    "amount": 9000.0
+   },
+   {
+    "description": "Businesscards,500pcs,lot3",
+    "quantity": 9.0,
+    "unit_price": 2800.0,
+    "amount": 25200.0
+   },
+   {
+    "description": "A1posterprint,lot4",
+    "quantity": 9.0,
+    "unit_price": 2250.0,
+    "amount": 20250.0
+   },
+   {
+    "description": "Business cards,500pcs,lot5",
+    "quantity": 2.0,
+    "unit_price": 5850.0,
+    "amount": 11700.0
+   },
+   {
+    "description": "Design proof revision,lot6",
+    "quantity": 6.0,
+    "unit_price": 3600.0,
+    "amount": 21600.0
+   },
+   {
+    "description": "Business cards,500pcs,lot7",
+    "quantity": 12.0,
+    "unit_price": 2600.0,
+    "amount": 31200.0
+   },
+   {
+    "description": "Banner,viny,o",
+    "quantity": 11.0,
+    "unit_price": 9000.0,
+    "amount": 99000.0
+   },
+   {
+    "description": "Brochure,tri-fold,1000pcs,lot9",
+    "quantity": 2.0,
+    "unit_price": 36450.0,
+    "amount": 72900.0
+   },
+   {
+    "description": "Brochure,tri-fold,1000pcs,lot10",
+    "quantity": 3.0,
+    "unit_price": 21500.0,
+    "amount": 64500.0
+   },
+   {
+    "description": "Banner,vinyl,ot11",
+    "quantity": 7.0,
+    "unit_price": 12700.0,
+    "amount": 88900.0
+   }
+  ],
+  "subtotal": 701200.0,
+  "discount": 105180.0,
+  "tax": 101323.4,
+  "total": 697343.4
+ },
+ "fields": [
+  {
+   "path": "invoice_number",
+   "value": "TI/2026/900",
+   "page": 1,
+   "quote": "Invoicenumber TI/2026/900",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "invoice_date",
+   "value": "2026-02-17",
+   "page": 1,
+   "quote": "Dateofissue 17February2026",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "due_date",
+   "value": "2026-03-19",
+   "page": 1,
+   "quote": "Paymentdue 19March2026",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "vendor_name",
+   "value": "SaffronPrint House",
+   "page": 1,
+   "quote": "SaffronPrint House",
+   "status": "ok",
+   "detail": "",
+   "confidence": 0.5,
+   "why": "looks like OCR damage: words run together"
+  },
+  {
+   "path": "vendor_address",
+   "value": "Plot14,1-9/2,Islamabad44000,Pakistan",
+   "page": 1,
+   "quote": "Plot14,1-9/2,Islamabad44000,Pakistan",
+   "status": "ok",
+   "detail": "",
+   "confidence": 0.5,
+   "why": "looks like OCR damage: letters and digits run together"
+  },
+  {
+   "path": "customer_name",
+   "value": "TamarindHealth Clinic",
+   "page": 1,
+   "quote": "Billedto TamarindHealth Clinic",
+   "status": "ok",
+   "detail": "",
+   "confidence": 0.5,
+   "why": "looks like OCR damage: words run together"
+  },
+  {
+   "path": "currency",
+   "value": "PKR",
+   "page": 1,
+   "quote": "Currency PKR",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[0].description",
+   "value": "Brochure,tri-fold,1000pcs,lot1",
+   "page": 1,
+   "quote": "Brochure,tri-fold,1000pcs,lot1",
+   "status": "ok",
+   "detail": "",
+   "confidence": 0.5,
+   "why": "looks like OCR damage: no space after a comma"
+  },
+  {
+   "path": "line_items[0].quantity",
+   "value": 9.0,
+   "page": 1,
+   "quote": "9",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[0].unit_price",
+   "value": 28550.0,
+   "page": 1,
+   "quote": "Rs.28,550.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[0].amount",
+   "value": 256950.0,
+   "page": 1,
+   "quote": "Rs.256,950.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[1].description",
+   "value": "A1posterprint,lot2",
+   "page": 1,
+   "quote": "A1posterprint,lot2",
+   "status": "ok",
+   "detail": "",
+   "confidence": 0.5,
+   "why": "looks like OCR damage: no space after a comma"
+  },
+  {
+   "path": "line_items[1].quantity",
+   "value": 3.0,
+   "page": 1,
+   "quote": "3",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[1].unit_price",
+   "value": 3000.0,
+   "page": 1,
+   "quote": "Rs.3,000.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[1].amount",
+   "value": 9000.0,
+   "page": 1,
+   "quote": "Rs.9,000.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[2].description",
+   "value": "Businesscards,500pcs,lot3",
+   "page": 1,
+   "quote": "Businesscards,500pcs,lot3",
+   "status": "ok",
+   "detail": "",
+   "confidence": 0.5,
+   "why": "looks like OCR damage: no space after a comma"
+  },
+  {
+   "path": "line_items[2].quantity",
+   "value": 9.0,
+   "page": 1,
+   "quote": "9",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[2].unit_price",
+   "value": 2800.0,
+   "page": 1,
+   "quote": "Rs.2,800.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[2].amount",
+   "value": 25200.0,
+   "page": 1,
+   "quote": "Rs.25,200.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[3].description",
+   "value": "A1posterprint,lot4",
+   "page": 1,
+   "quote": "A1posterprint,lot4",
+   "status": "ok",
+   "detail": "",
+   "confidence": 0.5,
+   "why": "looks like OCR damage: no space after a comma"
+  },
+  {
+   "path": "line_items[3].quantity",
+   "value": 9.0,
+   "page": 1,
+   "quote": "9",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[3].unit_price",
+   "value": 2250.0,
+   "page": 1,
+   "quote": "Rs.2,250.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[3].amount",
+   "value": 20250.0,
+   "page": 1,
+   "quote": "Rs.20,250.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[4].description",
+   "value": "Business cards,500pcs,lot5",
+   "page": 1,
+   "quote": "Business cards,500pcs,lot5",
+   "status": "ok",
+   "detail": "",
+   "confidence": 0.5,
+   "why": "looks like OCR damage: no space after a comma"
+  },
+  {
+   "path": "line_items[4].quantity",
+   "value": 2.0,
+   "page": 1,
+   "quote": "2",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[4].unit_price",
+   "value": 5850.0,
+   "page": 1,
+   "quote": "Rs.5,850.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[4].amount",
+   "value": 11700.0,
+   "page": 1,
+   "quote": "Rs.11,700.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[5].description",
+   "value": "Design proof revision,lot6",
+   "page": 2,
+   "quote": "Design proof revision,lot6",
+   "status": "ok",
+   "detail": "",
+   "confidence": 0.5,
+   "why": "looks like OCR damage: no space after a comma"
+  },
+  {
+   "path": "line_items[5].quantity",
+   "value": 6.0,
+   "page": 2,
+   "quote": "6",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[5].unit_price",
+   "value": 3600.0,
+   "page": 2,
+   "quote": "Rs.3,600.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[5].amount",
+   "value": 21600.0,
+   "page": 2,
+   "quote": "Rs.21,600.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[6].description",
+   "value": "Business cards,500pcs,lot7",
+   "page": 2,
+   "quote": "Business cards,500pcs,lot7",
+   "status": "ok",
+   "detail": "",
+   "confidence": 0.5,
+   "why": "looks like OCR damage: no space after a comma"
+  },
+  {
+   "path": "line_items[6].quantity",
+   "value": 12.0,
+   "page": 2,
+   "quote": "12",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[6].unit_price",
+   "value": 2600.0,
+   "page": 2,
+   "quote": "Rs.2,600.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[6].amount",
+   "value": 31200.0,
+   "page": 2,
+   "quote": "Rs.31,200.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[7].description",
+   "value": "Banner,viny,o",
+   "page": 2,
+   "quote": "Banner,viny,o",
+   "status": "ok",
+   "detail": "",
+   "confidence": 0.5,
+   "why": "looks like OCR damage: no space after a comma"
+  },
+  {
+   "path": "line_items[7].quantity",
+   "value": 11.0,
+   "page": 2,
+   "quote": "11",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[7].unit_price",
+   "value": 9000.0,
+   "page": 2,
+   "quote": "Rs.9,000.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[7].amount",
+   "value": 99000.0,
+   "page": 2,
+   "quote": "Rs.99,000.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[8].description",
+   "value": "Brochure,tri-fold,1000pcs,lot9",
+   "page": 2,
+   "quote": "Brochure,tri-fold,1000pcs,lot9",
+   "status": "ok",
+   "detail": "",
+   "confidence": 0.5,
+   "why": "looks like OCR damage: no space after a comma"
+  },
+  {
+   "path": "line_items[8].quantity",
+   "value": 2.0,
+   "page": 2,
+   "quote": "2",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[8].unit_price",
+   "value": 36450.0,
+   "page": 2,
+   "quote": "Rs.36,450.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[8].amount",
+   "value": 72900.0,
+   "page": 2,
+   "quote": "Rs.72,900.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[9].description",
+   "value": "Brochure,tri-fold,1000pcs,lot10",
+   "page": 2,
+   "quote": "Brochure,tri-fold,1000pcs,lot10",
+   "status": "ok",
+   "detail": "",
+   "confidence": 0.5,
+   "why": "looks like OCR damage: no space after a comma"
+  },
+  {
+   "path": "line_items[9].quantity",
+   "value": 3.0,
+   "page": 2,
+   "quote": "3",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[9].unit_price",
+   "value": 21500.0,
+   "page": 2,
+   "quote": "Rs.21,500.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[9].amount",
+   "value": 64500.0,
+   "page": 2,
+   "quote": "Rs:64,500.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[10].description",
+   "value": "Banner,vinyl,ot11",
+   "page": 2,
+   "quote": "Banner,vinyl,ot11",
+   "status": "ok",
+   "detail": "",
+   "confidence": 0.5,
+   "why": "looks like OCR damage: no space after a comma"
+  },
+  {
+   "path": "line_items[10].quantity",
+   "value": 7.0,
+   "page": 2,
+   "quote": "7",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[10].unit_price",
+   "value": 12700.0,
+   "page": 2,
+   "quote": "Rs.12,700.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[10].amount",
+   "value": 88900.0,
+   "page": 2,
+   "quote": "Rs.88,900.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "subtotal",
+   "value": 701200.0,
+   "page": 2,
+   "quote": "Subtotal:Rs.701,200.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "discount",
+   "value": 105180.0,
+   "page": 2,
+   "quote": "Discount(15%):-Rs.105,180.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "tax",
+   "value": 101323.4,
+   "page": 2,
+   "quote": "Tax(17%):Rs.101,323.40",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "total",
+   "value": 697343.4,
+   "page": 2,
+   "quote": "Total payable:Rs.697,343.40",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  }
+ ],
+ "problems": [],
+ "rules": {
+  "checked": 14,
+  "violations": []
+ },
+ "repair": {
+  "rounds": 0,
+  "accepted": false,
+  "first_data": null,
+  "issues_before": 0,
+  "issues_after": 0
+ },
+ "stats": {
+  "model": "gemini-3.1-flash-lite",
+  "calls": 1,
+  "input_tokens": 818,
+  "output_tokens": 2630,
+  "cost_usd": 0.0041495,
+  "seconds": 6.09,
+  "pages": 2,
+  "fields_filled": 55,
+  "fields_grounded": 55,
+  "needs_review": 14
+ },
+ "review": [
+  "vendor_name",
+  "vendor_address",
+  "customer_name",
+  "line_items[0].description",
+  "line_items[1].description",
+  "line_items[2].description",
+  "line_items[3].description",
+  "line_items[4].description",
+  "line_items[5].description",
+  "line_items[6].description",
+  "line_items[7].description",
+  "line_items[8].description",
+  "line_items[9].description",
+  "line_items[10].description"
+ ],
+ "input": {
+  "route": "ocr",
+  "pages": [
+   "TAX INVOICE\nSaffronPrint House\nPlot14,1-9/2,Islamabad44000,Pakistan\nInvoicenumber TI/2026/900\nDateofissue 17February2026\nPaymentdue 19March2026\nBilledto TamarindHealth Clinic\nCurrency PKR\nDescription  Qty  Unit price  Amount\nBrochure,tri-fold,1000pcs,lot1  9  Rs.28,550.00  Rs.256,950.00\nA1posterprint,lot2  3  Rs.3,000.00  Rs.9,000.00\nBusinesscards,500pcs,lot3  9  Rs.2,800.00  Rs.25,200.00\nA1posterprint,lot4  9  Rs.2,250.00  Rs.20,250.00\nBusiness cards,500pcs,lot5  2  Rs.5,850.00  Rs.11,700.00\nContinued on page 2",
+   "InvoiceT/2026/900(continued）,page2of2\nDescription  Qty  Unit price  Amount\nDesign proof revision,lot6  6  Rs.3,600.00  Rs.21,600.00\nBusiness cards,500pcs,lot7  12  Rs.2,600.00  Rs.31,200.00\nBanner,viny,o  11  Rs.9,000.00  Rs.99,000.00\nBrochure,tri-fold,1000pcs,lot9  2  Rs.36,450.00  Rs.72,900.00\nBrochure,tri-fold,1000pcs,lot10  3  Rs.21,500.00  Rs:64,500.00\nBanner,vinyl,ot11  7  Rs.12,700.00  Rs.88,900.00\nSubtotal:Rs.701,200.00\nDiscount(15%):-Rs.105,180.00\nTax(17%):Rs.101,323.40\nTotal payable:Rs.697,343.40\nThankyou foryourbusiness."
+  ]
+ },
+ "recording": [
+  {
+   "data": {
+    "invoice_number": {
+     "value": "TI/2026/900",
+     "page": 1,
+     "quote": "Invoicenumber TI/2026/900"
+    },
+    "invoice_date": {
+     "value": "2026-02-17",
+     "page": 1,
+     "quote": "Dateofissue 17February2026"
+    },
+    "due_date": {
+     "value": "2026-03-19",
+     "page": 1,
+     "quote": "Paymentdue 19March2026"
+    },
+    "vendor_name": {
+     "value": "SaffronPrint House",
+     "page": 1,
+     "quote": "SaffronPrint House"
+    },
+    "vendor_address": {
+     "value": "Plot14,1-9/2,Islamabad44000,Pakistan",
+     "page": 1,
+     "quote": "Plot14,1-9/2,Islamabad44000,Pakistan"
+    },
+    "customer_name": {
+     "value": "TamarindHealth Clinic",
+     "page": 1,
+     "quote": "Billedto TamarindHealth Clinic"
+    },
+    "currency": {
+     "value": "PKR",
+     "page": 1,
+     "quote": "Currency PKR"
+    },
+    "line_items": [
+     {
+      "description": {
+       "value": "Brochure,tri-fold,1000pcs,lot1",
+       "page": 1,
+       "quote": "Brochure,tri-fold,1000pcs,lot1"
+      },
+      "quantity": {
+       "value": 9,
+       "page": 1,
+       "quote": "9"
+      },
+      "unit_price": {
+       "value": 28550,
+       "page": 1,
+       "quote": "Rs.28,550.00"
+      },
+      "amount": {
+       "value": 256950,
+       "page": 1,
+       "quote": "Rs.256,950.00"
+      }
+     },
+     {
+      "description": {
+       "value": "A1posterprint,lot2",
+       "page": 1,
+       "quote": "A1posterprint,lot2"
+      },
+      "quantity": {
+       "value": 3,
+       "page": 1,
+       "quote": "3"
+      },
+      "unit_price": {
+       "value": 3000,
+       "page": 1,
+       "quote": "Rs.3,000.00"
+      },
+      "amount": {
+       "value": 9000,
+       "page": 1,
+       "quote": "Rs.9,000.00"
+      }
+     },
+     {
+      "description": {
+       "value": "Businesscards,500pcs,lot3",
+       "page": 1,
+       "quote": "Businesscards,500pcs,lot3"
+      },
+      "quantity": {
+       "value": 9,
+       "page": 1,
+       "quote": "9"
+      },
+      "unit_price": {
+       "value": 2800,
+       "page": 1,
+       "quote": "Rs.2,800.00"
+      },
+      "amount": {
+       "value": 25200,
+       "page": 1,
+       "quote": "Rs.25,200.00"
+      }
+     },
+     {
+      "description": {
+       "value": "A1posterprint,lot4",
+       "page": 1,
+       "quote": "A1posterprint,lot4"
+      },
+      "quantity": {
+       "value": 9,
+       "page": 1,
+       "quote": "9"
+      },
+      "unit_price": {
+       "value": 2250,
+       "page": 1,
+       "quote": "Rs.2,250.00"
+      },
+      "amount": {
+       "value": 20250,
+       "page": 1,
+       "quote": "Rs.20,250.00"
+      }
+     },
+     {
+      "description": {
+       "value": "Business cards,500pcs,lot5",
+       "page": 1,
+       "quote": "Business cards,500pcs,lot5"
+      },
+      "quantity": {
+       "value": 2,
+       "page": 1,
+       "quote": "2"
+      },
+      "unit_price": {
+       "value": 5850,
+       "page": 1,
+       "quote": "Rs.5,850.00"
+      },
+      "amount": {
+       "value": 11700,
+       "page": 1,
+       "quote": "Rs.11,700.00"
+      }
+     },
+     {
+      "description": {
+       "value": "Design proof revision,lot6",
+       "page": 2,
+       "quote": "Design proof revision,lot6"
+      },
+      "quantity": {
+       "value": 6,
+       "page": 2,
+       "quote": "6"
+      },
+      "unit_price": {
+       "value": 3600,
+       "page": 2,
+       "quote": "Rs.3,600.00"
+      },
+      "amount": {
+       "value": 21600,
+       "page": 2,
+       "quote": "Rs.21,600.00"
+      }
+     },
+     {
+      "description": {
+       "value": "Business cards,500pcs,lot7",
+       "page": 2,
+       "quote": "Business cards,500pcs,lot7"
+      },
+      "quantity": {
+       "value": 12,
+       "page": 2,
+       "quote": "12"
+      },
+      "unit_price": {
+       "value": 2600,
+       "page": 2,
+       "quote": "Rs.2,600.00"
+      },
+      "amount": {
+       "value": 31200,
+       "page": 2,
+       "quote": "Rs.31,200.00"
+      }
+     },
+     {
+      "description": {
+       "value": "Banner,viny,o",
+       "page": 2,
+       "quote": "Banner,viny,o"
+      },
+      "quantity": {
+       "value": 11,
+       "page": 2,
+       "quote": "11"
+      },
+      "unit_price": {
+       "value": 9000,
+       "page": 2,
+       "quote": "Rs.9,000.00"
+      },
+      "amount": {
+       "value": 99000,
+       "page": 2,
+       "quote": "Rs.99,000.00"
+      }
+     },
+     {
+      "description": {
+       "value": "Brochure,tri-fold,1000pcs,lot9",
+       "page": 2,
+       "quote": "Brochure,tri-fold,1000pcs,lot9"
+      },
+      "quantity": {
+       "value": 2,
+       "page": 2,
+       "quote": "2"
+      },
+      "unit_price": {
+       "value": 36450,
+       "page": 2,
+       "quote": "Rs.36,450.00"
+      },
+      "amount": {
+       "value": 72900,
+       "page": 2,
+       "quote": "Rs.72,900.00"
+      }
+     },
+     {
+      "description": {
+       "value": "Brochure,tri-fold,1000pcs,lot10",
+       "page": 2,
+       "quote": "Brochure,tri-fold,1000pcs,lot10"
+      },
+      "quantity": {
+       "value": 3,
+       "page": 2,
+       "quote": "3"
+      },
+      "unit_price": {
+       "value": 21500,
+       "page": 2,
+       "quote": "Rs.21,500.00"
+      },
+      "amount": {
+       "value": 64500,
+       "page": 2,
+       "quote": "Rs:64,500.00"
+      }
+     },
+     {
+      "description": {
+       "value": "Banner,vinyl,ot11",
+       "page": 2,
+       "quote": "Banner,vinyl,ot11"
+      },
+      "quantity": {
+       "value": 7,
+       "page": 2,
+       "quote": "7"
+      },
+      "unit_price": {
+       "value": 12700,
+       "page": 2,
+       "quote": "Rs.12,700.00"
+      },
+      "amount": {
+       "value": 88900,
+       "page": 2,
+       "quote": "Rs.88,900.00"
+      }
+     }
+    ],
+    "subtotal": {
+     "value": 701200,
+     "page": 2,
+     "quote": "Subtotal:Rs.701,200.00"
+    },
+    "discount": {
+     "value": 105180,
+     "page": 2,
+     "quote": "Discount(15%):-Rs.105,180.00"
+    },
+    "tax": {
+     "value": 101323.4,
+     "page": 2,
+     "quote": "Tax(17%):Rs.101,323.40"
+    },
+    "total": {
+     "value": 697343.4,
+     "page": 2,
+     "quote": "Total payable:Rs.697,343.40"
+    }
+   },
+   "text": null,
+   "model": "gemini-3.1-flash-lite",
+   "usage": {
+    "input_tokens": 818,
+    "output_tokens": 2630,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "seconds": 6.094
+  }
+ ]
+}

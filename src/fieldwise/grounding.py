@@ -161,6 +161,7 @@ def check_field(f: Field, doc: Document) -> Field:
                 f.page = found
             if value_in_quote(f, f.quote):
                 f.status = "ok" if fuzzy is None else "fuzzy"
+                f.match = None if fuzzy is None else round(fuzzy / 100, 3)
                 if fuzzy is not None:
                     f.detail = (f.detail + "; " if f.detail else "") + \
                         f"quote matches the OCR text {fuzzy:.0f}%"

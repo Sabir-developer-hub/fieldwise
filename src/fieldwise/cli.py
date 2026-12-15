@@ -13,6 +13,7 @@ from fieldwise.document import ROUTES, Document, DocumentError, load_document
 from fieldwise.extract import Extraction, ExtractionError, extract
 from fieldwise.providers import PROVIDERS, get_provider
 from fieldwise.providers.replay import ReplayError
+from fieldwise.review import ReviewError
 from fieldwise.schema import SchemaError, builtin_names, load_schema
 
 MARK = {"ok": "ok", "fuzzy": "~~", "empty": "--", "no_quote": "??", "quote_not_found": "XX",
@@ -74,7 +75,8 @@ def cmd_extract(args) -> int:
         results.append(x.to_json() if args.full else x.data)
         if out_dir:
             (out_dir / (Path(path).stem + ".json")).write_text(
-                json.dumps(x.to_json(), indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+                json.dumps({**x.to_json(), "source": str(path)}, indent=2, ensure_ascii=False)
+                + "\n", encoding="utf-8")
     print(json.dumps(results[0] if len(results) == 1 else results, indent=2, ensure_ascii=False))
     return 0
 
@@ -176,6 +178,14 @@ def _run_case(case, doc_path, schema, repairs, route, provider, replay, out) -> 
         raise
 
 
+def cmd_review(args) -> int:
+    from fieldwise.review import serve
+
+    serve(Path(args.results), load_schema(args.schema), Path(args.save_to),
+          Path(args.docs) if args.docs else None, args.port, not args.no_browser)
+    return 0
+
+
 def cmd_generate(args) -> int:
     from fieldwise.synth import generate
 
@@ -238,6 +248,16 @@ def main(argv: list[str] | None = None) -> int:
     ev.add_argument("--min-accuracy", type=float, help="exit 3 if field accuracy is lower")
     ev.add_argument("--limit", type=int, help="only the first N documents")
 
+    rv = sub.add_parser("review", help="check low-confidence fields in a local web page; "
+                        "corrections become answer keys")
+    rv.add_argument("results", help="folder written by `extract --out` (or `eval --out`)")
+    rv.add_argument("--save-to", default="reviewed",
+                    help="where corrected answer keys (and document copies) go")
+    rv.add_argument("--docs", help="folder holding the documents, if they have moved")
+    rv.add_argument("--schema", default="invoice")
+    rv.add_argument("--port", type=int, default=8765)
+    rv.add_argument("--no-browser", action="store_true", help="don't open a browser")
+
     gen = sub.add_parser("generate", help="make synthetic invoices with answer keys")
     gen.add_argument("--out", required=True)
     gen.add_argument("--count", type=int, default=10)
@@ -251,11 +271,12 @@ def main(argv: list[str] | None = None) -> int:
     sc.add_argument("name", nargs="?")
 
     args = ap.parse_args(argv)
-    handler = {"extract": cmd_extract, "eval": cmd_eval, "generate": cmd_generate,
-               "schema": cmd_schema}[args.cmd]
+    handler = {"extract": cmd_extract, "eval": cmd_eval, "review": cmd_review,
+               "generate": cmd_generate, "schema": cmd_schema}[args.cmd]
     try:
         return handler(args)
-    except (SchemaError, DocumentError, ExtractionError, ReplayError, FileNotFoundError) as e:
+    except (SchemaError, DocumentError, ExtractionError, ReplayError, ReviewError,
+            FileNotFoundError) as e:
         print(f"error: {e}", file=sys.stderr)
         return 2
     except Exception as e:  # provider/network errors: one readable line, not a traceback

@@ -4,6 +4,7 @@
     "provider": "gemini",
     "model": "gemini-3.1-flash-lite",
     "repairs": 1,
+    "route": "auto",
     "documents": [
       "invoices/invoice-001",
       "invoices/invoice-002",
@@ -68,6 +69,66 @@
     "latency": {
       "mean_s": 7.34,
       "p95_s": 17.06
+    },
+    "confidence": {
+      "fields": 592,
+      "wrong_fields": 0,
+      "wrong_without_confidence": 0,
+      "auroc": null,
+      "bands": [
+        {
+          "band": "0.0-0.5",
+          "fields": 0,
+          "correct": 0
+        },
+        {
+          "band": "0.5-0.7",
+          "fields": 0,
+          "correct": 0
+        },
+        {
+          "band": "0.7-0.9",
+          "fields": 0,
+          "correct": 0
+        },
+        {
+          "band": "0.9-1.0",
+          "fields": 26,
+          "correct": 26
+        },
+        {
+          "band": "1.0",
+          "fields": 566,
+          "correct": 566
+        }
+      ],
+      "review_curve": [
+        {
+          "review_below": 0.5,
+          "fields_reviewed": 0,
+          "wrong_caught": 0
+        },
+        {
+          "review_below": 0.7,
+          "fields_reviewed": 0,
+          "wrong_caught": 0
+        },
+        {
+          "review_below": 0.8,
+          "fields_reviewed": 0,
+          "wrong_caught": 0
+        },
+        {
+          "review_below": 0.95,
+          "fields_reviewed": 26,
+          "wrong_caught": 0
+        },
+        {
+          "review_below": 1.0,
+          "fields_reviewed": 26,
+          "wrong_caught": 0
+        }
+      ]
     },
     "per_field": {
       "currency": {

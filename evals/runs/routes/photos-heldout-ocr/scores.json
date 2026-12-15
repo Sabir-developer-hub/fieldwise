@@ -1,0 +1,199 @@
+{
+  "run": {
+    "schema": "invoice",
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "repairs": 1,
+    "route": "ocr",
+    "documents": [
+      "photos-heldout/invoice-001",
+      "photos-heldout/invoice-002",
+      "photos-heldout/invoice-003",
+      "photos-heldout/invoice-004",
+      "photos-heldout/invoice-005",
+      "photos-heldout/invoice-006",
+      "photos-heldout/invoice-007",
+      "photos-heldout/invoice-008"
+    ],
+    "date": "2026-12-16"
+  },
+  "summary": {
+    "documents": 8,
+    "fields": 228,
+    "accuracy": 0.807,
+    "exact_accuracy": 0.8026,
+    "value_accuracy": 0.7991,
+    "documents_perfect": 0,
+    "documents_failed": 0,
+    "outcomes": {
+      "exact": 174,
+      "match": 1,
+      "empty": 9,
+      "wrong": 43,
+      "missed": 1,
+      "invented": 0
+    },
+    "review": {
+      "wrong_fields": 44,
+      "wrong_flagged": 38,
+      "flagged": 63,
+      "flagged_correct": 25
+    },
+    "rules": {
+      "documents_with_printed_errors": 0,
+      "caught": 0,
+      "false_alarm_documents": 0
+    },
+    "repair": {
+      "accepted": 2,
+      "calls": 14
+    },
+    "cost": {
+      "total_usd": 0.039765,
+      "per_document_usd": 0.004971,
+      "per_page_usd": 0.003976,
+      "pages": 10
+    },
+    "latency": {
+      "mean_s": 18.41,
+      "p95_s": 65.67
+    },
+    "confidence": {
+      "fields": 228,
+      "wrong_fields": 44,
+      "wrong_without_confidence": 0,
+      "auroc": 0.8398,
+      "bands": [
+        {
+          "band": "0.0-0.5",
+          "fields": 33,
+          "correct": 24
+        },
+        {
+          "band": "0.5-0.7",
+          "fields": 30,
+          "correct": 1
+        },
+        {
+          "band": "0.7-0.9",
+          "fields": 0,
+          "correct": 0
+        },
+        {
+          "band": "0.9-1.0",
+          "fields": 10,
+          "correct": 9
+        },
+        {
+          "band": "1.0",
+          "fields": 155,
+          "correct": 150
+        }
+      ],
+      "review_curve": [
+        {
+          "review_below": 0.5,
+          "fields_reviewed": 33,
+          "wrong_caught": 9
+        },
+        {
+          "review_below": 0.7,
+          "fields_reviewed": 63,
+          "wrong_caught": 38
+        },
+        {
+          "review_below": 0.8,
+          "fields_reviewed": 63,
+          "wrong_caught": 38
+        },
+        {
+          "review_below": 0.95,
+          "fields_reviewed": 73,
+          "wrong_caught": 39
+        },
+        {
+          "review_below": 1.0,
+          "fields_reviewed": 73,
+          "wrong_caught": 39
+        }
+      ]
+    },
+    "per_field": {
+      "currency": {
+        "n": 8,
+        "correct": 8,
+        "exact": 8
+      },
+      "customer_name": {
+        "n": 8,
+        "correct": 6,
+        "exact": 6
+      },
+      "discount": {
+        "n": 8,
+        "correct": 8,
+        "exact": 8
+      },
+      "due_date": {
+        "n": 8,
+        "correct": 8,
+        "exact": 8
+      },
+      "invoice_date": {
+        "n": 8,
+        "correct": 8,
+        "exact": 8
+      },
+      "invoice_number": {
+        "n": 8,
+        "correct": 6,
+        "exact": 6
+      },
+      "line_items[].amount": {
+        "n": 35,
+        "correct": 35,
+        "exact": 35
+      },
+      "line_items[].description": {
+        "n": 35,
+        "correct": 8,
+        "exact": 7
+      },
+      "line_items[].quantity": {
+        "n": 35,
+        "correct": 34,
+        "exact": 34
+      },
+      "line_items[].unit_price": {
+        "n": 35,
+        "correct": 35,
+        "exact": 35
+      },
+      "subtotal": {
+        "n": 8,
+        "correct": 8,
+        "exact": 8
+      },
+      "tax": {
+        "n": 8,
+        "correct": 8,
+        "exact": 8
+      },
+      "total": {
+        "n": 8,
+        "correct": 8,
+        "exact": 8
+      },
+      "vendor_address": {
+        "n": 8,
+        "correct": 0,
+        "exact": 0
+      },
+      "vendor_name": {
+        "n": 8,
+        "correct": 4,
+        "exact": 4
+      }
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "invoice_number": "TI/2026/900",
+  "invoice_date": "2026-02-17",
+  "due_date": "2026-03-19",
+  "vendor_name": "Saffron Print House",
+  "vendor_address": "Plot 14, I-9/2, Islamabad 44000, Pakistan",
+  "customer_name": "Tamarind Health Clinic",
+  "currency": "PKR",
+  "line_items": [
+    {
+      "description": "Brochure, tri-fold, 1000 pcs, lot 1",
+      "quantity": 9.0,
+      "unit_price": 28550.0,
+      "amount": 256950.0
+    },
+    {
+      "description": "A1 poster print, lot 2",
+      "quantity": 3.0,
+      "unit_price": 3000.0,
+      "amount": 9000.0
+    },
+    {
+      "description": "Business cards, 500 pcs, lot 3",
+      "quantity": 9.0,
+      "unit_price": 2800.0,
+      "amount": 25200.0
+    },
+    {
+      "description": "A1 poster print, lot 4",
+      "quantity": 9.0,
+      "unit_price": 2250.0,
+      "amount": 20250.0
+    },
+    {
+      "description": "Business cards, 500 pcs, lot 5",
+      "quantity": 2.0,
+      "unit_price": 5850.0,
+      "amount": 11700.0
+    },
+    {
+      "description": "Design proof revision, lot 6",
+      "quantity": 6.0,
+      "unit_price": 3600.0,
+      "amount": 21600.0
+    },
+    {
+      "description": "Business cards, 500 pcs, lot 7",
+      "quantity": 12.0,
+      "unit_price": 2600.0,
+      "amount": 31200.0
+    },
+    {
+      "description": "Banner, vinyl, lot 8",
+      "quantity": 11.0,
+      "unit_price": 9000.0,
+      "amount": 99000.0
+    },
+    {
+      "description": "Brochure, tri-fold, 1000 pcs, lot 9",
+      "quantity": 2.0,
+      "unit_price": 36450.0,
+      "amount": 72900.0
+    },
+    {
+      "description": "Brochure, tri-fold, 1000 pcs, lot 10",
+      "quantity": 3.0,
+      "unit_price": 21500.0,
+      "amount": 64500.0
+    },
+    {
+      "description": "Banner, vinyl, lot 11",
+      "quantity": 7.0,
+      "unit_price": 12700.0,
+      "amount": 88900.0
+    }
+  ],
+  "subtotal": 701200.0,
+  "discount": 105180.0,
+  "tax": 101323.4,
+  "total": 697343.4
+}

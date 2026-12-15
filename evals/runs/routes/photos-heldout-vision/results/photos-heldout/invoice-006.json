@@ -1,0 +1,301 @@
+{
+ "document": "invoice-006.jpg",
+ "data": {
+  "invoice_number": "16/26-8023",
+  "invoice_date": "2026-08-11",
+  "due_date": "2026-08-25",
+  "vendor_name": "KESTREL OFFICE SUPPLY",
+  "vendor_address": "41 Larkspur Road, Leeds LS2 7HD, United Kingdom",
+  "customer_name": "Tamarind Health Clinic",
+  "currency": "GBP",
+  "line_items": [
+   {
+    "description": "Toner cartridge, black",
+    "quantity": 8.0,
+    "unit_price": 99.1,
+    "amount": 792.8
+   }
+  ],
+  "subtotal": 792.8,
+  "discount": null,
+  "tax": 158.56,
+  "total": 951.36
+ },
+ "fields": [
+  {
+   "path": "invoice_number",
+   "value": "16/26-8023",
+   "page": 1,
+   "quote": "Rechnung / Invoice 16/26-8023",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "invoice_date",
+   "value": "2026-08-11",
+   "page": 1,
+   "quote": "Issued 2026-08-11",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "due_date",
+   "value": "2026-08-25",
+   "page": 1,
+   "quote": "Payable by 2026-08-25",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "vendor_name",
+   "value": "KESTREL OFFICE SUPPLY",
+   "page": 1,
+   "quote": "KESTREL OFFICE SUPPLY",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "vendor_address",
+   "value": "41 Larkspur Road, Leeds LS2 7HD, United Kingdom",
+   "page": 1,
+   "quote": "41 Larkspur Road | Leeds LS2 7HD | United Kingdom",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "customer_name",
+   "value": "Tamarind Health Clinic",
+   "page": 1,
+   "quote": "Client: Tamarind Health Clinic",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "currency",
+   "value": "GBP",
+   "page": 1,
+   "quote": "All amounts in GBP",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[0].description",
+   "value": "Toner cartridge, black",
+   "page": 1,
+   "quote": "Toner cartridge, black",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[0].quantity",
+   "value": 8.0,
+   "page": 1,
+   "quote": "8",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[0].unit_price",
+   "value": 99.1,
+   "page": 1,
+   "quote": "£99,10",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[0].amount",
+   "value": 792.8,
+   "page": 1,
+   "quote": "£792,80",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "subtotal",
+   "value": 792.8,
+   "page": 1,
+   "quote": "Net: £792,80",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "discount",
+   "value": null,
+   "page": null,
+   "quote": null,
+   "status": "empty",
+   "detail": "",
+   "confidence": 0.9,
+   "why": "left empty: nothing on the page can confirm a field is absent"
+  },
+  {
+   "path": "tax",
+   "value": 158.56,
+   "page": 1,
+   "quote": "VAT (20%): £158,56",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "total",
+   "value": 951.36,
+   "page": 1,
+   "quote": "Gross total: £951,36",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  }
+ ],
+ "problems": [],
+ "rules": {
+  "checked": 4,
+  "violations": []
+ },
+ "repair": {
+  "rounds": 0,
+  "accepted": false,
+  "first_data": null,
+  "issues_before": 0,
+  "issues_after": 0
+ },
+ "stats": {
+  "model": "gemini-3.1-flash-lite",
+  "calls": 1,
+  "input_tokens": 1302,
+  "output_tokens": 708,
+  "cost_usd": 0.0013875,
+  "seconds": 7.09,
+  "pages": 1,
+  "fields_filled": 14,
+  "fields_grounded": 14,
+  "needs_review": 0
+ },
+ "review": [],
+ "input": {
+  "route": "vision",
+  "pages": [
+   "KESTRELOFFICE SUPPLY\n41LarkspurRoad|LeedsLS27HD|UnitedKingdom\nRechnung/Invoice 16/26-8023\nIssued2026-08-11Payable by2026-08-25\nClient:Tamarind Health Clinic\nAllamounts in GBP\nItem  Qty  Rate  Line total\nTonercartridge,black  8  99,10  792,80\nNet:792,80\nVAT(20%）:158.56\nGross total:951,36\nThankyou foryourbusiness."
+  ]
+ },
+ "recording": [
+  {
+   "data": {
+    "invoice_number": {
+     "value": "16/26-8023",
+     "page": 1,
+     "quote": "Rechnung / Invoice 16/26-8023"
+    },
+    "invoice_date": {
+     "value": "2026-08-11",
+     "page": 1,
+     "quote": "Issued 2026-08-11"
+    },
+    "due_date": {
+     "value": "2026-08-25",
+     "page": 1,
+     "quote": "Payable by 2026-08-25"
+    },
+    "vendor_name": {
+     "value": "KESTREL OFFICE SUPPLY",
+     "page": 1,
+     "quote": "KESTREL OFFICE SUPPLY"
+    },
+    "vendor_address": {
+     "value": "41 Larkspur Road, Leeds LS2 7HD, United Kingdom",
+     "page": 1,
+     "quote": "41 Larkspur Road | Leeds LS2 7HD | United Kingdom"
+    },
+    "customer_name": {
+     "value": "Tamarind Health Clinic",
+     "page": 1,
+     "quote": "Client: Tamarind Health Clinic"
+    },
+    "currency": {
+     "value": "GBP",
+     "page": 1,
+     "quote": "All amounts in GBP"
+    },
+    "line_items": [
+     {
+      "description": {
+       "value": "Toner cartridge, black",
+       "page": 1,
+       "quote": "Toner cartridge, black"
+      },
+      "quantity": {
+       "value": 8,
+       "page": 1,
+       "quote": "8"
+      },
+      "unit_price": {
+       "value": 99.1,
+       "page": 1,
+       "quote": "£99,10"
+      },
+      "amount": {
+       "value": 792.8,
+       "page": 1,
+       "quote": "£792,80"
+      }
+     }
+    ],
+    "subtotal": {
+     "value": 792.8,
+     "page": 1,
+     "quote": "Net: £792,80"
+    },
+    "discount": {
+     "value": null,
+     "page": null,
+     "quote": null
+    },
+    "tax": {
+     "value": 158.56,
+     "page": 1,
+     "quote": "VAT (20%): £158,56"
+    },
+    "total": {
+     "value": 951.36,
+     "page": 1,
+     "quote": "Gross total: £951,36"
+    }
+   },
+   "text": null,
+   "model": "gemini-3.1-flash-lite",
+   "usage": {
+    "input_tokens": 1302,
+    "output_tokens": 708,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "seconds": 7.094
+  }
+ ]
+}

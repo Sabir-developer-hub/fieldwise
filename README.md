@@ -4,7 +4,7 @@
 
 [![CI](https://github.com/Sabir-developer-hub/fieldwise/actions/workflows/ci.yml/badge.svg)](https://github.com/Sabir-developer-hub/fieldwise/actions/workflows/ci.yml)
 
-> Status: early development (milestone 5 of 7). See the roadmap below.
+> Status: early development (milestone 6 of 7). See the roadmap below.
 
 Give fieldwise a PDF, a scan or a photo and a schema (or use the built-in invoice schema), and it returns clean JSON. Every value comes with the **page and exact text it was read from**, and fieldwise checks that text against the document before you see the result. It also checks that the numbers agree with each other (line items add up to the subtotal, and so on). Values it cannot verify are flagged for review instead of silently passing as correct.
 
@@ -267,6 +267,46 @@ fieldwise eval reviewed/                          # your corrections are now an 
 
 A local page (Python standard library only, bound to 127.0.0.1) lists documents with the number of fields to check. Each shows the page image next to its queued fields, with the confidence, the quote and the reason. Correct what's wrong and save: the corrected data becomes an **answer key** beside a copy of the document, with a note of what changed. That's how real documents become test data. Saving makes the document test data, so check every field, not just the queued ones: unqueued errors would go into the answer key too.
 
+## Service, API and export
+
+```bash
+pip install -e ".[gemini,scans,service]"
+fieldwise serve --data data/        # http://127.0.0.1:8000, interactive API docs at /docs
+```
+
+![The upload page with a finished batch: a digital PDF, a scan and a photo](docs/service.jpg)
+
+| endpoint | what it does |
+|---|---|
+| `POST /extract` | one file (`file`, plus optional `schema`, `route`, `repairs`) → its result, with evidence and confidence for every field |
+| `POST /jobs` | several files → a job id (202); they're processed in the background |
+| `GET /jobs/{id}` | progress, then every document's result |
+| `GET /jobs/{id}/export.xlsx` | an Excel workbook: documents, line items, review queue |
+| `GET /jobs/{id}/export.csv`, `/line_items.csv`, `/review.csv` | the same tables as CSV |
+| `GET /schemas`, `GET /health`, `GET /` | built-in schemas, a health check, and a small upload page |
+
+```bash
+curl -F files=@a.pdf -F files=@b.jpg http://127.0.0.1:8000/jobs          # {"id": "…", "status": "queued"}
+curl http://127.0.0.1:8000/jobs/<id>                                      # progress, then results
+curl -o out.xlsx http://127.0.0.1:8000/jobs/<id>/export.xlsx
+```
+
+- **Jobs are saved to disk** under `--data`: the uploaded documents and one result per document. They survive a restart, and `fieldwise review data/jobs/<id>/results` opens a finished job in the review page.
+- **One bad document never stops a batch.** It's marked `failed` with the reason, and the export shows it in an `error` column.
+- **Set `FIELDWISE_API_TOKEN`** to require `Authorization: Bearer <token>` on every call except `/health`. Uploads are limited to 20 MB each and 50 per job. File names are sanitised, and job ids are checked before they touch the disk.
+- API responses leave out the raw model replies and OCR text; those stay on disk for replay.
+
+The same tables come from the command line: `fieldwise export results/ --out invoices.xlsx` (or `.csv`, which writes one file per table). Excel needs `pip install "fieldwise[export]"`.
+
+### Docker
+
+```bash
+docker build -t fieldwise .
+docker run -p 8000:8000 --env-file .env -v fieldwise-data:/data fieldwise
+```
+
+The image includes the local OCR, runs as a non-root user and has a health check. CI builds it on every push, starts it, and checks that it answers.
+
 ## Synthetic invoices with an answer key
 
 `fieldwise generate` writes realistic invoices as PDFs, each with a JSON answer key that matches the `invoice` schema exactly. The invoices are random but reproducible (`--seed`), and all companies are invented. They vary the way real invoices do:
@@ -308,6 +348,8 @@ Behind the scenes every value in the schema is wrapped as `{value, page, quote}`
 | `fieldwise extract <files> [--schema invoice\|file.json] [--provider gemini\|openai\|claude] [--model M] [--route auto\|text\|ocr\|vision\|hybrid] [--repairs N] [--full] [--out DIR]` | Extract and check PDFs, images (.jpg, .png, .tif, .webp), .txt or .md; `--full` prints evidence, rules and stats too; `--repairs 0` turns repair off. |
 | `fieldwise eval <folders> [--out DIR] [--replay DIR] [--baseline scores.json] [--max-drop 0.005] [--min-accuracy F] [--limit N] [--fresh]` | Score extraction against answer keys; exits 3 on a regression. Also takes `--schema`, `--provider`, `--model`, `--route`, `--repairs`. |
 | `fieldwise review <results> [--save-to DIR] [--docs DIR] [--port N] [--no-browser]` | Local review page for low-confidence fields; saved corrections become answer keys. |
+| `fieldwise serve [--host H] [--port N] [--data DIR] [--workers N]` | The HTTP service: single and batch extraction, job storage, CSV/Excel downloads, upload page. |
+| `fieldwise export <results> --out FILE.xlsx\|FILE.csv` | Results as Excel or CSV tables: documents, line items, review queue. |
 | `fieldwise generate --out DIR [--count N] [--seed S] [--errors F] [--look pdf\|scan\|photo]` | Synthetic invoices with answer keys; `--errors` adds printed mistakes, `--look` makes scans or photos. |
 | `fieldwise schema [name]` | List built-in schemas or print one. |
 
@@ -318,7 +360,7 @@ Behind the scenes every value in the schema is wrapped as `{value, page, quote}`
 - [x] **M3 Field-level evals**: exact and normalised match per field, whole-document accuracy, printed-mistake detection, review-queue quality, cost per page, record and replay, CI regression gate
 - [x] **M4 Scans and photos**: OCR, vision and hybrid routes compared on synthetic scans and photos, local OCR, approximate grounding against OCR text, image input for all three providers
 - [x] **M5 Confidence and review**: per-field confidence from evidence signals, calibration in every eval (bands, AUROC, review curve) with a held-out check, a local review page where corrections become answer keys
-- [ ] **M6 Service**: batch API, CSV/Excel export, Docker, demo
+- [x] **M6 Service**: HTTP API with background batch jobs saved to disk, CSV/Excel export, optional API token, upload page, Docker image checked in CI
 - [ ] **M7 Benchmarks**: models × routes × prompts on accuracy, cost and speed
 
 ## Development
@@ -326,7 +368,7 @@ Behind the scenes every value in the schema is wrapped as `{value, page, quote}`
 ```bash
 pip install -e ".[dev]"
 ruff check src tests
-pytest -q          # 124 offline tests, no API key needed (OCR tests run the real local OCR)
+pytest -q          # 134 offline tests, no API key needed (OCR tests run the real local OCR)
 ```
 
 ## License

@@ -10,6 +10,7 @@ from datetime import date
 from pathlib import Path
 
 from fieldwise.document import ROUTES, Document, DocumentError, load_document
+from fieldwise.export import ExportError
 from fieldwise.extract import Extraction, ExtractionError, extract
 from fieldwise.providers import PROVIDERS, get_provider
 from fieldwise.providers.replay import ReplayError
@@ -186,6 +187,21 @@ def cmd_review(args) -> int:
     return 0
 
 
+def cmd_export(args) -> int:
+    from fieldwise.export import export, load_results
+
+    written = export(load_results(Path(args.results)), load_schema(args.schema), Path(args.out))
+    print("wrote " + ", ".join(str(p) for p in written), file=sys.stderr)
+    return 0
+
+
+def cmd_serve(args) -> int:
+    from fieldwise.service import serve
+
+    serve(args.host, args.port, args.data, args.workers)
+    return 0
+
+
 def cmd_generate(args) -> int:
     from fieldwise.synth import generate
 
@@ -258,6 +274,17 @@ def main(argv: list[str] | None = None) -> int:
     rv.add_argument("--port", type=int, default=8765)
     rv.add_argument("--no-browser", action="store_true", help="don't open a browser")
 
+    xp = sub.add_parser("export", help="results to Excel (.xlsx) or CSV tables")
+    xp.add_argument("results", help="folder written by `extract --out`, or a job's results")
+    xp.add_argument("--out", required=True, help="a .xlsx file, or a .csv (one file per table)")
+    xp.add_argument("--schema", default="invoice")
+
+    sv = sub.add_parser("serve", help="run the HTTP service (batch API and upload page)")
+    sv.add_argument("--host", default="127.0.0.1")
+    sv.add_argument("--port", type=int, default=8000)
+    sv.add_argument("--data", default="fieldwise-data", help="where jobs are saved")
+    sv.add_argument("--workers", type=int, default=2, help="jobs processed at once")
+
     gen = sub.add_parser("generate", help="make synthetic invoices with answer keys")
     gen.add_argument("--out", required=True)
     gen.add_argument("--count", type=int, default=10)
@@ -272,11 +299,12 @@ def main(argv: list[str] | None = None) -> int:
 
     args = ap.parse_args(argv)
     handler = {"extract": cmd_extract, "eval": cmd_eval, "review": cmd_review,
-               "generate": cmd_generate, "schema": cmd_schema}[args.cmd]
+               "export": cmd_export, "serve": cmd_serve, "generate": cmd_generate,
+               "schema": cmd_schema}[args.cmd]
     try:
         return handler(args)
     except (SchemaError, DocumentError, ExtractionError, ReplayError, ReviewError,
-            FileNotFoundError) as e:
+            ExportError, FileNotFoundError) as e:
         print(f"error: {e}", file=sys.stderr)
         return 2
     except Exception as e:  # provider/network errors: one readable line, not a traceback

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>fieldwise</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{--bg:#f6f5f2;--card:#fff;--ink:#1d1d1b;--muted:#6b6a66;--line:#e3e1dc;
+--warn:#b45309;--warnbg:#fff7ed;--bad:#b91c1c;--ok:#15803d;--accent:#1d4ed8}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);
+color:var(--ink)}
+.wrap{max-width:980px;margin:0 auto;padding:28px 20px 60px}
+h1{font-size:22px;margin:0 0 4px}
+.sub{color:var(--muted);margin:0 0 22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px;
+margin-bottom:16px}
+.drop{border:2px dashed var(--line);border-radius:10px;padding:26px;text-align:center;
+color:var(--muted);cursor:pointer}
+.drop.over{border-color:var(--accent);background:#eff6ff}
+.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:12px}
+select,button{font:inherit;padding:7px 12px;border-radius:6px;border:1px solid var(--line);
+background:var(--card)}
+button.primary{background:var(--accent);border-color:var(--accent);color:#fff;cursor:pointer}
+button:disabled{opacity:.5;cursor:default}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:6px 8px;border-top:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-size:12px;font-weight:600}
+.pill{font-size:12px;padding:1px 8px;border-radius:9px;background:var(--bg);color:var(--muted)}
+.pill.done{background:#f0fdf4;color:var(--ok)}.pill.failed{background:#fef2f2;color:var(--bad)}
+.pill.review{background:var(--warnbg);color:var(--warn)}
+.low{color:var(--bad);font-weight:600}.mid{color:var(--warn);font-weight:600}
+.muted{color:var(--muted);font-size:13px}
+a{color:var(--accent)}
+code{background:var(--bg);padding:1px 5px;border-radius:4px}
+</style></head><body><div class="wrap">
+<h1>fieldwise</h1>
+<p class="sub">Upload invoices (PDF, scan or photo). Every value comes back with the text it
+was read from and a confidence; anything doubtful is marked for review.</p>
+
+<div class="card">
+  <div class="drop" id="drop">Drop files here, or click to choose
+    <input type="file" id="files" multiple hidden accept=".pdf,.png,.jpg,.jpeg,.tif,.tiff,.webp,.txt,.md"></div>
+  <div class="row">
+    <label>Schema <select id="schema"><option>invoice</option></select></label>
+    <label>Route <select id="route"><option value="auto">auto</option><option>text</option>
+      <option>vision</option><option>ocr</option><option>hybrid</option></select></label>
+    <button class="primary" id="go" disabled>Extract</button>
+    <span class="muted" id="chosen"></span>
+  </div>
+</div>
+
+<div class="card" id="jobcard" hidden>
+  <div class="row" style="margin-top:0;justify-content:space-between">
+    <strong id="jobtitle">Job</strong>
+    <span id="downloads" class="muted"></span>
+  </div>
+  <table><thead><tr><th>Document</th><th>Status</th><th>To review</th></tr></thead>
+    <tbody id="docs"></tbody></table>
+</div>
+
+<div class="card" id="detail" hidden></div>
+
+<p class="muted">API: <a href="/docs">/docs</a>. Review a finished job with
+<code>fieldwise review &lt;data&gt;/jobs/&lt;id&gt;/results</code>.</p>
+</div>
+<script>
+const $ = (t, a = {}, ...kids) => { const e = document.createElement(t);
+  for (const [k, v] of Object.entries(a)) k === "class" ? e.className = v : e.setAttribute(k, v);
+  for (const k of kids) e.append(k ?? ""); return e; };
+const filesIn = document.getElementById("files"), drop = document.getElementById("drop");
+const go = document.getElementById("go"); let chosen = [];
+function pick(list) { chosen = [...list]; go.disabled = !chosen.length;
+  document.getElementById("chosen").textContent = chosen.length ? chosen.length + " file(s)" : ""; }
+drop.onclick = () => filesIn.click(); filesIn.onchange = () => pick(filesIn.files);
+drop.ondragover = e => { e.preventDefault(); drop.classList.add("over"); };
+drop.ondragleave = () => drop.classList.remove("over");
+drop.ondrop = e => { e.preventDefault(); drop.classList.remove("over"); pick(e.dataTransfer.files); };
+fetch("/schemas").then(r => r.json()).then(j => { const s = document.getElementById("schema");
+  s.replaceChildren(...j.builtin.map(n => $("option", {}, n))); s.value = "invoice"; }).catch(() => {});
+
+go.onclick = async () => {
+  const fd = new FormData(); for (const f of chosen) fd.append("files", f);
+  fd.append("schema", document.getElementById("schema").value);
+  fd.append("route", document.getElementById("route").value);
+  go.disabled = true;
+  const r = await fetch("/jobs", {method: "POST", body: fd}); const job = await r.json();
+  if (!r.ok) { alertBox(job.detail || r.statusText); go.disabled = false; return; }
+  location.hash = "job=" + job.id; poll(job.id);
+};
+const fromHash = location.hash.match(/^#job=([0-9a-f]{32})$/); if (fromHash) poll(fromHash[1]);
+function alertBox(msg) { const d = document.getElementById("detail"); d.hidden = false;
+  d.replaceChildren($("span", {class: "low"}, String(msg))); }
+async function poll(id) {
+  const r = await fetch("/jobs/" + id); const job = await r.json();
+  document.getElementById("jobcard").hidden = false;
+  document.getElementById("jobtitle").textContent = "Job " + id.slice(0, 8) + " · " + job.progress;
+  const tb = document.getElementById("docs"); tb.replaceChildren();
+  job.documents.forEach((d, i) => {
+    const st = $("span", {class: "pill " + d.status}, d.status);
+    const rv = d.status === "done" ? (d.review ? $("span", {class: "pill review"}, d.review + " field(s)") : "none") : "";
+    const name = job.results ? $("a", {href: "#"}, d.name) : d.name;
+    if (job.results) name.onclick = e => { e.preventDefault(); show(job.results.find(x => x.source && x.source.endsWith(d.name)) || job.results[i]); };
+    tb.append($("tr", {}, $("td", {}, name), $("td", {}, st), $("td", {}, rv)));
+  });
+  const dl = document.getElementById("downloads");
+  if (job.status === "done") {
+    dl.replaceChildren("Download: ", $("a", {href: `/jobs/${id}/export.xlsx`}, "Excel"), " · ",
+      $("a", {href: `/jobs/${id}/export.csv`}, "CSV"), " · ",
+      $("a", {href: `/jobs/${id}/line_items.csv`}, "line items"), " · ",
+      $("a", {href: `/jobs/${id}/review.csv`}, "review queue"));
+    go.disabled = !chosen.length; if (job.results.length) show(job.results[0]);
+  } else { dl.textContent = "working…"; setTimeout(() => poll(id), 1500); }
+}
+function show(r) {
+  const d = document.getElementById("detail"); d.hidden = false;
+  if (r.error) { d.replaceChildren($("strong", {}, r.document), $("p", {class: "low"}, r.error)); return; }
+  const queued = new Set(r.review || []);
+  const tb = $("tbody");
+  for (const f of r.fields) {
+    const c = f.confidence; const cls = c === null ? "" : c < 0.7 ? "low" : c < 0.95 ? "mid" : "";
+    tb.append($("tr", {}, $("td", {}, $("code", {}, f.path)),
+      $("td", {}, f.value === null ? $("span", {class: "muted"}, "—") : String(f.value)),
+      $("td", {class: cls}, c === null ? "–" : c.toFixed(2)),
+      $("td", {class: "muted"}, queued.has(f.path) ? "review: " + (f.why || f.status) : (f.quote ? "“" + f.quote + "”" : ""))));
+  }
+  const st = r.stats || {};
+  d.replaceChildren($("strong", {}, r.document),
+    $("p", {class: "muted"}, `${st.fields_grounded ?? "?"} of ${st.fields_filled ?? "?"} values found on the page · ${queued.size} to review · ${st.model || ""}` + (st.cost_usd != null ? ` · $${st.cost_usd.toFixed(5)}` : "")),
+    $("table", {}, $("thead", {}, $("tr", {}, ...["Field", "Value", "Conf.", "Evidence"].map(h => $("th", {}, h)))), tb));
+}
+</script></body></html>

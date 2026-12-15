@@ -19,8 +19,10 @@ synth = ["fpdf2>=2.7"]
 # scans and photos: page rendering, local OCR (models bundled, no download), fuzzy matching
 scans = ["pypdfium2>=4", "pillow>=9", "numpy>=1.24", "rapidfuzz>=3",
          "rapidocr-onnxruntime>=1.3; python_version < '3.13'"]
+export = ["openpyxl>=3.1"]
+service = ["fastapi>=0.110", "uvicorn>=0.29", "python-multipart>=0.0.9", "openpyxl>=3.1"]
 dev = ["pytest>=8", "ruff>=0.6", "google-genai>=1.0", "openai>=1.40", "anthropic>=0.40",
-       "fpdf2>=2.7", "fieldwise[scans]"]
+       "fpdf2>=2.7", "httpx>=0.27", "fieldwise[scans,service]"]
 
 [project.scripts]
 fieldwise = "fieldwise.cli:main"
@@ -37,3 +39,6 @@ target-version = "py310"
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "B", "UP", "SIM"]
+
+[tool.ruff.lint.per-file-ignores]
+"src/fieldwise/service.py" = ["B008"]  # FastAPI declares form fields as File(...)/Form(...)

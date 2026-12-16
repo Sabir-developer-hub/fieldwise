@@ -1,0 +1,199 @@
+{
+  "run": {
+    "schema": "invoice",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash",
+    "repairs": 1,
+    "route": "vision",
+    "documents": [
+      "photos-heldout/invoice-001",
+      "photos-heldout/invoice-002",
+      "photos-heldout/invoice-003",
+      "photos-heldout/invoice-004",
+      "photos-heldout/invoice-005",
+      "photos-heldout/invoice-006",
+      "photos-heldout/invoice-007",
+      "photos-heldout/invoice-008"
+    ],
+    "date": "2026-12-16"
+  },
+  "summary": {
+    "documents": 8,
+    "fields": 228,
+    "accuracy": 1.0,
+    "exact_accuracy": 0.9912,
+    "value_accuracy": 1.0,
+    "documents_perfect": 8,
+    "documents_failed": 0,
+    "outcomes": {
+      "exact": 217,
+      "match": 2,
+      "empty": 9,
+      "wrong": 0,
+      "missed": 0,
+      "invented": 0
+    },
+    "review": {
+      "wrong_fields": 0,
+      "wrong_flagged": 0,
+      "flagged": 12,
+      "flagged_correct": 12
+    },
+    "rules": {
+      "documents_with_printed_errors": 0,
+      "caught": 0,
+      "false_alarm_documents": 0
+    },
+    "repair": {
+      "accepted": 1,
+      "calls": 13
+    },
+    "cost": {
+      "total_usd": null,
+      "per_document_usd": null,
+      "per_page_usd": null,
+      "pages": 10
+    },
+    "latency": {
+      "mean_s": 44.97,
+      "p95_s": 87.42
+    },
+    "confidence": {
+      "fields": 228,
+      "wrong_fields": 0,
+      "wrong_without_confidence": 0,
+      "auroc": null,
+      "bands": [
+        {
+          "band": "0.0-0.5",
+          "fields": 9,
+          "correct": 9
+        },
+        {
+          "band": "0.5-0.7",
+          "fields": 3,
+          "correct": 3
+        },
+        {
+          "band": "0.7-0.9",
+          "fields": 6,
+          "correct": 6
+        },
+        {
+          "band": "0.9-1.0",
+          "fields": 9,
+          "correct": 9
+        },
+        {
+          "band": "1.0",
+          "fields": 201,
+          "correct": 201
+        }
+      ],
+      "review_curve": [
+        {
+          "review_below": 0.5,
+          "fields_reviewed": 9,
+          "wrong_caught": 0
+        },
+        {
+          "review_below": 0.7,
+          "fields_reviewed": 12,
+          "wrong_caught": 0
+        },
+        {
+          "review_below": 0.8,
+          "fields_reviewed": 18,
+          "wrong_caught": 0
+        },
+        {
+          "review_below": 0.95,
+          "fields_reviewed": 27,
+          "wrong_caught": 0
+        },
+        {
+          "review_below": 1.0,
+          "fields_reviewed": 27,
+          "wrong_caught": 0
+        }
+      ]
+    },
+    "per_field": {
+      "currency": {
+        "n": 8,
+        "correct": 8,
+        "exact": 8
+      },
+      "customer_name": {
+        "n": 8,
+        "correct": 8,
+        "exact": 8
+      },
+      "discount": {
+        "n": 8,
+        "correct": 8,
+        "exact": 8
+      },
+      "due_date": {
+        "n": 8,
+        "correct": 8,
+        "exact": 8
+      },
+      "invoice_date": {
+        "n": 8,
+        "correct": 8,
+        "exact": 8
+      },
+      "invoice_number": {
+        "n": 8,
+        "correct": 8,
+        "exact": 8
+      },
+      "line_items[].amount": {
+        "n": 35,
+        "correct": 35,
+        "exact": 35
+      },
+      "line_items[].description": {
+        "n": 35,
+        "correct": 35,
+        "exact": 35
+      },
+      "line_items[].quantity": {
+        "n": 35,
+        "correct": 35,
+        "exact": 35
+      },
+      "line_items[].unit_price": {
+        "n": 35,
+        "correct": 35,
+        "exact": 35
+      },
+      "subtotal": {
+        "n": 8,
+        "correct": 8,
+        "exact": 8
+      },
+      "tax": {
+        "n": 8,
+        "correct": 8,
+        "exact": 8
+      },
+      "total": {
+        "n": 8,
+        "correct": 8,
+        "exact": 8
+      },
+      "vendor_address": {
+        "n": 8,
+        "correct": 8,
+        "exact": 8
+      },
+      "vendor_name": {
+        "n": 8,
+        "correct": 8,
+        "exact": 6
+      }
+    }
+  }
+}

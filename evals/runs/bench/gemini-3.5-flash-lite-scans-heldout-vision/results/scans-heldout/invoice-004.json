@@ -1,0 +1,1028 @@
+{
+ "document": "invoice-004.pdf",
+ "data": {
+  "invoice_number": "TI/2026/621",
+  "invoice_date": "2026-09-08",
+  "due_date": "2026-10-08",
+  "vendor_name": "Saffron Print House",
+  "vendor_address": "Plot 14, I-9/2, Islamabad 44000, Pakistan",
+  "customer_name": "Ravenwood Analytics",
+  "currency": "PKR",
+  "line_items": [
+   {
+    "description": "Banner, vinyl, lot 1",
+    "quantity": 2.0,
+    "unit_price": 9050.0,
+    "amount": 18100.0
+   },
+   {
+    "description": "Business cards, 500 pcs, lot 2",
+    "quantity": 3.0,
+    "unit_price": 3900.0,
+    "amount": 11700.0
+   },
+   {
+    "description": "Brochure, tri-fold, 1000 pcs, lot 3",
+    "quantity": 12.0,
+    "unit_price": 40550.0,
+    "amount": 486600.0
+   },
+   {
+    "description": "Business cards, 500 pcs, lot 4",
+    "quantity": 11.0,
+    "unit_price": 3500.0,
+    "amount": 38500.0
+   },
+   {
+    "description": "Business cards, 500 pcs, lot 5",
+    "quantity": 2.0,
+    "unit_price": 4950.0,
+    "amount": 9900.0
+   },
+   {
+    "description": "Design proof revision, lot 6",
+    "quantity": 6.0,
+    "unit_price": 2950.0,
+    "amount": 17700.0
+   },
+   {
+    "description": "Business cards, 500 pcs, lot 7",
+    "quantity": 5.0,
+    "unit_price": 2650.0,
+    "amount": 13250.0
+   },
+   {
+    "description": "Brochure, tri-fold, 1000 pcs, lot 8",
+    "quantity": 6.0,
+    "unit_price": 32700.0,
+    "amount": 196200.0
+   }
+  ],
+  "subtotal": 791950.0,
+  "discount": 79195.0,
+  "tax": 121168.35,
+  "total": 833923.35
+ },
+ "fields": [
+  {
+   "path": "invoice_number",
+   "value": "TI/2026/621",
+   "page": 1,
+   "quote": "Invoice number  TI/2026/621",
+   "status": "fuzzy",
+   "detail": "quote matches the OCR text 95%",
+   "confidence": 0.72,
+   "why": "quote matches the OCR text 95%"
+  },
+  {
+   "path": "invoice_date",
+   "value": "2026-09-08",
+   "page": 1,
+   "quote": "Date of issue  8 September 2026",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "due_date",
+   "value": "2026-10-08",
+   "page": 1,
+   "quote": "Payment due  8 October 2026",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "vendor_name",
+   "value": "Saffron Print House",
+   "page": 1,
+   "quote": "Saffron Print House",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "vendor_address",
+   "value": "Plot 14, I-9/2, Islamabad 44000, Pakistan",
+   "page": 1,
+   "quote": "Plot 14, I-9/2, Islamabad 44000, Pakistan",
+   "status": "quote_not_found",
+   "detail": "quote is not in the document",
+   "confidence": 0.2,
+   "why": "quote is not in the document"
+  },
+  {
+   "path": "customer_name",
+   "value": "Ravenwood Analytics",
+   "page": 1,
+   "quote": "Billed to  Ravenwood Analytics",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "currency",
+   "value": "PKR",
+   "page": 1,
+   "quote": "Currency  PKR",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[0].description",
+   "value": "Banner, vinyl, lot 1",
+   "page": 1,
+   "quote": "Banner, vinyl, lot 1",
+   "status": "quote_not_found",
+   "detail": "quote is not in the document",
+   "confidence": 0.2,
+   "why": "quote is not in the document"
+  },
+  {
+   "path": "line_items[0].quantity",
+   "value": 2.0,
+   "page": 1,
+   "quote": "2",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[0].unit_price",
+   "value": 9050.0,
+   "page": 1,
+   "quote": "Rs. 9,050.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[0].amount",
+   "value": 18100.0,
+   "page": 1,
+   "quote": "Rs. 18,100.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[1].description",
+   "value": "Business cards, 500 pcs, lot 2",
+   "page": 1,
+   "quote": "Business cards, 500 pcs, lot 2",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[1].quantity",
+   "value": 3.0,
+   "page": 1,
+   "quote": "3",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[1].unit_price",
+   "value": 3900.0,
+   "page": 1,
+   "quote": "Rs. 3,900.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[1].amount",
+   "value": 11700.0,
+   "page": 1,
+   "quote": "Rs. 11,700.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[2].description",
+   "value": "Brochure, tri-fold, 1000 pcs, lot 3",
+   "page": 1,
+   "quote": "Brochure, tri-fold, 1000 pcs, lot 3",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[2].quantity",
+   "value": 12.0,
+   "page": 1,
+   "quote": "12",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[2].unit_price",
+   "value": 40550.0,
+   "page": 1,
+   "quote": "Rs. 40,550.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[2].amount",
+   "value": 486600.0,
+   "page": 1,
+   "quote": "Rs. 486,600.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[3].description",
+   "value": "Business cards, 500 pcs, lot 4",
+   "page": 1,
+   "quote": "Business cards, 500 pcs, lot 4",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[3].quantity",
+   "value": 11.0,
+   "page": 1,
+   "quote": "11",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[3].unit_price",
+   "value": 3500.0,
+   "page": 1,
+   "quote": "Rs. 3,500.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[3].amount",
+   "value": 38500.0,
+   "page": 1,
+   "quote": "Rs. 38,500.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[4].description",
+   "value": "Business cards, 500 pcs, lot 5",
+   "page": 2,
+   "quote": "Business cards, 500 pcs, lot 5",
+   "status": "quote_not_found",
+   "detail": "quote is not in the document",
+   "confidence": 0.2,
+   "why": "quote is not in the document"
+  },
+  {
+   "path": "line_items[4].quantity",
+   "value": 2.0,
+   "page": 2,
+   "quote": "2",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[4].unit_price",
+   "value": 4950.0,
+   "page": 2,
+   "quote": "Rs. 4,950.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[4].amount",
+   "value": 9900.0,
+   "page": 2,
+   "quote": "Rs. 9,900.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[5].description",
+   "value": "Design proof revision, lot 6",
+   "page": 2,
+   "quote": "Design proof revision, lot 6",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[5].quantity",
+   "value": 6.0,
+   "page": 2,
+   "quote": "6",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[5].unit_price",
+   "value": 2950.0,
+   "page": 2,
+   "quote": "Rs. 2,950.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[5].amount",
+   "value": 17700.0,
+   "page": 2,
+   "quote": "Rs. 17,700.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[6].description",
+   "value": "Business cards, 500 pcs, lot 7",
+   "page": 2,
+   "quote": "Business cards, 500 pcs, lot 7",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[6].quantity",
+   "value": 5.0,
+   "page": 2,
+   "quote": "5",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[6].unit_price",
+   "value": 2650.0,
+   "page": 2,
+   "quote": "Rs. 2,650.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[6].amount",
+   "value": 13250.0,
+   "page": 2,
+   "quote": "Rs. 13,250.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[7].description",
+   "value": "Brochure, tri-fold, 1000 pcs, lot 8",
+   "page": 2,
+   "quote": "Brochure, tri-fold, 1000 pcs, lot 8",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[7].quantity",
+   "value": 6.0,
+   "page": 2,
+   "quote": "6",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[7].unit_price",
+   "value": 32700.0,
+   "page": 2,
+   "quote": "Rs. 32,700.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[7].amount",
+   "value": 196200.0,
+   "page": 2,
+   "quote": "Rs. 196,200.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "subtotal",
+   "value": 791950.0,
+   "page": 2,
+   "quote": "Subtotal: Rs. 791,950.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "discount",
+   "value": 79195.0,
+   "page": 2,
+   "quote": "Discount (10%): -Rs. 79,195.00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "tax",
+   "value": 121168.35,
+   "page": 2,
+   "quote": "Tax (17%): Rs. 121,168.35",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "total",
+   "value": 833923.35,
+   "page": 2,
+   "quote": "Total payable: Rs. 833,923.35",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  }
+ ],
+ "problems": [],
+ "rules": {
+  "checked": 11,
+  "violations": []
+ },
+ "repair": {
+  "rounds": 1,
+  "accepted": false,
+  "first_data": null,
+  "issues_before": 3,
+  "issues_after": 3
+ },
+ "stats": {
+  "model": "gemini-3.5-flash-lite",
+  "calls": 2,
+  "input_tokens": 7304,
+  "output_tokens": 4326,
+  "cost_usd": 0.0130062,
+  "seconds": 25.38,
+  "pages": 2,
+  "fields_filled": 43,
+  "fields_grounded": 40,
+  "needs_review": 3
+ },
+ "review": [
+  "vendor_address",
+  "line_items[0].description",
+  "line_items[4].description"
+ ],
+ "input": {
+  "route": "vision",
+  "pages": [
+   "TAX INVOICE\nSaffron Print House\nPlot 14,1-9/2,Islamabad44000,Pakistan\nInvoicenumber T1/2026/621\nDateofissue 8September2026\nPayment due 8October2026\nBilled to Ravenwood Analytics\nCurrency PKR\nDescription  Qty  Unit price  Amount\nBanner,vinyl,lot  2  Rs.9,050.00  Rs.18,100.00\nBusinesscards,500pcs,lot2  3  Rs.3,900.00  Rs.11,700.00\nBrochure,tri-fold,1000pcs,lot3  12  Rs.40,550.00  Rs.486,600.00\nBusinesscards,500pcs,lot4  11  Rs.3,500.00  Rs.38,500.00\nContinued on page2",
+   "InvoiceT1/2026/621(continued),page2of2\nDescription  Qty  Unit price  Amount\nBusiness cards,500pcs,lot  2  Rs.4,950.00  Rs.9,900.00\nDesign proof revision, lot 6  6  Rs.2,950.00  Rs.17,700.00\nBusiness cards,500pcs,lot7  5  Rs.2,650.00  Rs.13,250.00\nBrochure,tri-fold,1000pcs,lot8  6  Rs.32,700.00  Rs.196,200.00\nSubtotal:Rs.791,950.00\nDiscount(10%):-Rs.79,195.00\nTax(17%):Rs.121,168.35\nTotal payable:Rs.833,923.35\nThank you foryourbusiness."
+  ]
+ },
+ "recording": [
+  {
+   "data": {
+    "invoice_number": {
+     "value": "TI/2026/621",
+     "page": 1,
+     "quote": "Invoice number  TI/2026/621"
+    },
+    "invoice_date": {
+     "value": "2026-09-08",
+     "page": 1,
+     "quote": "Date of issue  8 September 2026"
+    },
+    "due_date": {
+     "value": "2026-10-08",
+     "page": 1,
+     "quote": "Payment due  8 October 2026"
+    },
+    "vendor_name": {
+     "value": "Saffron Print House",
+     "page": 1,
+     "quote": "Saffron Print House"
+    },
+    "vendor_address": {
+     "value": "Plot 14, I-9/2, Islamabad 44000, Pakistan",
+     "page": 1,
+     "quote": "Plot 14, I-9/2, Islamabad 44000, Pakistan"
+    },
+    "customer_name": {
+     "value": "Ravenwood Analytics",
+     "page": 1,
+     "quote": "Billed to  Ravenwood Analytics"
+    },
+    "currency": {
+     "value": "PKR",
+     "page": 1,
+     "quote": "Currency  PKR"
+    },
+    "line_items": [
+     {
+      "description": {
+       "value": "Banner, vinyl, lot 1",
+       "page": 1,
+       "quote": "Banner, vinyl, lot 1"
+      },
+      "quantity": {
+       "value": 2,
+       "page": 1,
+       "quote": "2"
+      },
+      "unit_price": {
+       "value": 9050.0,
+       "page": 1,
+       "quote": "Rs. 9,050.00"
+      },
+      "amount": {
+       "value": 18100.0,
+       "page": 1,
+       "quote": "Rs. 18,100.00"
+      }
+     },
+     {
+      "description": {
+       "value": "Business cards, 500 pcs, lot 2",
+       "page": 1,
+       "quote": "Business cards, 500 pcs, lot 2"
+      },
+      "quantity": {
+       "value": 3,
+       "page": 1,
+       "quote": "3"
+      },
+      "unit_price": {
+       "value": 3900.0,
+       "page": 1,
+       "quote": "Rs. 3,900.00"
+      },
+      "amount": {
+       "value": 11700.0,
+       "page": 1,
+       "quote": "Rs. 11,700.00"
+      }
+     },
+     {
+      "description": {
+       "value": "Brochure, tri-fold, 1000 pcs, lot 3",
+       "page": 1,
+       "quote": "Brochure, tri-fold, 1000 pcs, lot 3"
+      },
+      "quantity": {
+       "value": 12,
+       "page": 1,
+       "quote": "12"
+      },
+      "unit_price": {
+       "value": 40550.0,
+       "page": 1,
+       "quote": "Rs. 40,550.00"
+      },
+      "amount": {
+       "value": 486600.0,
+       "page": 1,
+       "quote": "Rs. 486,600.00"
+      }
+     },
+     {
+      "description": {
+       "value": "Business cards, 500 pcs, lot 4",
+       "page": 1,
+       "quote": "Business cards, 500 pcs, lot 4"
+      },
+      "quantity": {
+       "value": 11,
+       "page": 1,
+       "quote": "11"
+      },
+      "unit_price": {
+       "value": 3500.0,
+       "page": 1,
+       "quote": "Rs. 3,500.00"
+      },
+      "amount": {
+       "value": 38500.0,
+       "page": 1,
+       "quote": "Rs. 38,500.00"
+      }
+     },
+     {
+      "description": {
+       "value": "Business cards, 500 pcs, lot 5",
+       "page": 2,
+       "quote": "Business cards, 500 pcs, lot 5"
+      },
+      "quantity": {
+       "value": 2,
+       "page": 2,
+       "quote": "2"
+      },
+      "unit_price": {
+       "value": 4950.0,
+       "page": 2,
+       "quote": "Rs. 4,950.00"
+      },
+      "amount": {
+       "value": 9900.0,
+       "page": 2,
+       "quote": "Rs. 9,900.00"
+      }
+     },
+     {
+      "description": {
+       "value": "Design proof revision, lot 6",
+       "page": 2,
+       "quote": "Design proof revision, lot 6"
+      },
+      "quantity": {
+       "value": 6,
+       "page": 2,
+       "quote": "6"
+      },
+      "unit_price": {
+       "value": 2950.0,
+       "page": 2,
+       "quote": "Rs. 2,950.00"
+      },
+      "amount": {
+       "value": 17700.0,
+       "page": 2,
+       "quote": "Rs. 17,700.00"
+      }
+     },
+     {
+      "description": {
+       "value": "Business cards, 500 pcs, lot 7",
+       "page": 2,
+       "quote": "Business cards, 500 pcs, lot 7"
+      },
+      "quantity": {
+       "value": 5,
+       "page": 2,
+       "quote": "5"
+      },
+      "unit_price": {
+       "value": 2650.0,
+       "page": 2,
+       "quote": "Rs. 2,650.00"
+      },
+      "amount": {
+       "value": 13250.0,
+       "page": 2,
+       "quote": "Rs. 13,250.00"
+      }
+     },
+     {
+      "description": {
+       "value": "Brochure, tri-fold, 1000 pcs, lot 8",
+       "page": 2,
+       "quote": "Brochure, tri-fold, 1000 pcs, lot 8"
+      },
+      "quantity": {
+       "value": 6,
+       "page": 2,
+       "quote": "6"
+      },
+      "unit_price": {
+       "value": 32700.0,
+       "page": 2,
+       "quote": "Rs. 32,700.00"
+      },
+      "amount": {
+       "value": 196200.0,
+       "page": 2,
+       "quote": "Rs. 196,200.00"
+      }
+     }
+    ],
+    "subtotal": {
+     "value": 791950.0,
+     "page": 2,
+     "quote": "Subtotal: Rs. 791,950.00"
+    },
+    "discount": {
+     "value": 79195.0,
+     "page": 2,
+     "quote": "Discount (10%): -Rs. 79,195.00"
+    },
+    "tax": {
+     "value": 121168.35,
+     "page": 2,
+     "quote": "Tax (17%): Rs. 121,168.35"
+    },
+    "total": {
+     "value": 833923.35,
+     "page": 2,
+     "quote": "Total payable: Rs. 833,923.35"
+    }
+   },
+   "text": null,
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input_tokens": 2422,
+    "output_tokens": 2165,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "seconds": 14.907
+  },
+  {
+   "data": {
+    "invoice_number": {
+     "value": "TI/2026/621",
+     "page": 1,
+     "quote": "Invoice number TI/2026/621"
+    },
+    "invoice_date": {
+     "value": "2026-09-08",
+     "page": 1,
+     "quote": "Date of issue 8 September 2026"
+    },
+    "due_date": {
+     "value": "2026-10-08",
+     "page": 1,
+     "quote": "Payment due 8 October 2026"
+    },
+    "vendor_name": {
+     "value": "Saffron Print House",
+     "page": 1,
+     "quote": "Saffron Print House"
+    },
+    "vendor_address": {
+     "value": "Plot 14, I-9/2, Islamabad 44000, Pakistan",
+     "page": 1,
+     "quote": "Plot 14, I-9/2, Islamabad 44000, Pakistan"
+    },
+    "customer_name": {
+     "value": "Ravenwood Analytics",
+     "page": 1,
+     "quote": "Billed to Ravenwood Analytics"
+    },
+    "currency": {
+     "value": "PKR",
+     "page": 1,
+     "quote": "Currency PKR"
+    },
+    "line_items": [
+     {
+      "description": {
+       "value": "Banner, vinyl, lot 1",
+       "page": 1,
+       "quote": "Banner, vinyl, lot 1"
+      },
+      "quantity": {
+       "value": 2,
+       "page": 1,
+       "quote": "2"
+      },
+      "unit_price": {
+       "value": 9050.0,
+       "page": 1,
+       "quote": "Rs. 9,050.00"
+      },
+      "amount": {
+       "value": 18100.0,
+       "page": 1,
+       "quote": "Rs. 18,100.00"
+      }
+     },
+     {
+      "description": {
+       "value": "Business cards, 500 pcs, lot 2",
+       "page": 1,
+       "quote": "Business cards, 500 pcs, lot 2"
+      },
+      "quantity": {
+       "value": 3,
+       "page": 1,
+       "quote": "3"
+      },
+      "unit_price": {
+       "value": 3900.0,
+       "page": 1,
+       "quote": "Rs. 3,900.00"
+      },
+      "amount": {
+       "value": 11700.0,
+       "page": 1,
+       "quote": "Rs. 11,700.00"
+      }
+     },
+     {
+      "description": {
+       "value": "Brochure, tri-fold, 1000 pcs, lot 3",
+       "page": 1,
+       "quote": "Brochure, tri-fold, 1000 pcs, lot 3"
+      },
+      "quantity": {
+       "value": 12,
+       "page": 1,
+       "quote": "12"
+      },
+      "unit_price": {
+       "value": 40550.0,
+       "page": 1,
+       "quote": "Rs. 40,550.00"
+      },
+      "amount": {
+       "value": 486600.0,
+       "page": 1,
+       "quote": "Rs. 486,600.00"
+      }
+     },
+     {
+      "description": {
+       "value": "Business cards, 500 pcs, lot 4",
+       "page": 1,
+       "quote": "Business cards, 500 pcs, lot 4"
+      },
+      "quantity": {
+       "value": 11,
+       "page": 1,
+       "quote": "11"
+      },
+      "unit_price": {
+       "value": 3500.0,
+       "page": 1,
+       "quote": "Rs. 3,500.00"
+      },
+      "amount": {
+       "value": 38500.0,
+       "page": 1,
+       "quote": "Rs. 38,500.00"
+      }
+     },
+     {
+      "description": {
+       "value": "Business cards, 500 pcs, lot 5",
+       "page": 2,
+       "quote": "Business cards, 500 pcs, lot 5"
+      },
+      "quantity": {
+       "value": 2,
+       "page": 2,
+       "quote": "2"
+      },
+      "unit_price": {
+       "value": 4950.0,
+       "page": 2,
+       "quote": "Rs. 4,950.00"
+      },
+      "amount": {
+       "value": 9900.0,
+       "page": 2,
+       "quote": "Rs. 9,900.00"
+      }
+     },
+     {
+      "description": {
+       "value": "Design proof revision, lot 6",
+       "page": 2,
+       "quote": "Design proof revision, lot 6"
+      },
+      "quantity": {
+       "value": 6,
+       "page": 2,
+       "quote": "6"
+      },
+      "unit_price": {
+       "value": 2950.0,
+       "page": 2,
+       "quote": "Rs. 2,950.00"
+      },
+      "amount": {
+       "value": 17700.0,
+       "page": 2,
+       "quote": "Rs. 17,700.00"
+      }
+     },
+     {
+      "description": {
+       "value": "Business cards, 500 pcs, lot 7",
+       "page": 2,
+       "quote": "Business cards, 500 pcs, lot 7"
+      },
+      "quantity": {
+       "value": 5,
+       "page": 2,
+       "quote": "5"
+      },
+      "unit_price": {
+       "value": 2650.0,
+       "page": 2,
+       "quote": "Rs. 2,650.00"
+      },
+      "amount": {
+       "value": 13250.0,
+       "page": 2,
+       "quote": "Rs. 13,250.00"
+      }
+     },
+     {
+      "description": {
+       "value": "Brochure, tri-fold, 1000 pcs, lot 8",
+       "page": 2,
+       "quote": "Brochure, tri-fold, 1000 pcs, lot 8"
+      },
+      "quantity": {
+       "value": 6,
+       "page": 2,
+       "quote": "6"
+      },
+      "unit_price": {
+       "value": 32700.0,
+       "page": 2,
+       "quote": "Rs. 32,700.00"
+      },
+      "amount": {
+       "value": 196200.0,
+       "page": 2,
+       "quote": "Rs. 196,200.00"
+      }
+     }
+    ],
+    "subtotal": {
+     "value": 791950.0,
+     "page": 2,
+     "quote": "Subtotal: Rs. 791,950.00"
+    },
+    "discount": {
+     "value": 79195.0,
+     "page": 2,
+     "quote": "Discount (10%): -Rs. 79,195.00"
+    },
+    "tax": {
+     "value": 121168.35,
+     "page": 2,
+     "quote": "Tax (17%): Rs. 121,168.35"
+    },
+    "total": {
+     "value": 833923.35,
+     "page": 2,
+     "quote": "Total payable: Rs. 833,923.35"
+    }
+   },
+   "text": null,
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input_tokens": 4882,
+    "output_tokens": 2161,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "seconds": 10.469
+  }
+ ]
+}

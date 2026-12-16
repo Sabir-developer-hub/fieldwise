@@ -1,0 +1,367 @@
+{
+ "document": "invoice-003.pdf",
+ "data": {
+  "invoice_number": "KE545358",
+  "invoice_date": "2026-06-18",
+  "due_date": "2026-08-02",
+  "vendor_name": "Kestrel Office Supply",
+  "vendor_address": "41 Larkspur Road, Leeds LS2 7HD, United Kingdom",
+  "customer_name": "Ravenwood Analytics",
+  "currency": "GBP",
+  "line_items": [
+   {
+    "description": "A4 copy paper, 5-ream box",
+    "quantity": 2.0,
+    "unit_price": 25.87,
+    "amount": 51.74
+   },
+   {
+    "description": "Toner cartridge, black",
+    "quantity": 3.0,
+    "unit_price": 77.3,
+    "amount": 231.9
+   }
+  ],
+  "subtotal": 283.64,
+  "discount": null,
+  "tax": 56.73,
+  "total": 340.37
+ },
+ "fields": [
+  {
+   "path": "invoice_number",
+   "value": "KE545358",
+   "page": 1,
+   "quote": "Reference: KE545358",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "invoice_date",
+   "value": "2026-06-18",
+   "page": 1,
+   "quote": "Billing date: June 18, 2026",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "due_date",
+   "value": "2026-08-02",
+   "page": 1,
+   "quote": "Please pay by August 2, 2026",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "vendor_name",
+   "value": "Kestrel Office Supply",
+   "page": 1,
+   "quote": "Kestrel Office Supply",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "vendor_address",
+   "value": "41 Larkspur Road, Leeds LS2 7HD, United Kingdom",
+   "page": 1,
+   "quote": "41 Larkspur Road\nLeeds LS2 7HD\nUnited Kingdom",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "customer_name",
+   "value": "Ravenwood Analytics",
+   "page": 1,
+   "quote": "Customer: Ravenwood Analytics",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "currency",
+   "value": "GBP",
+   "page": 1,
+   "quote": "Amounts in GBP",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[0].description",
+   "value": "A4 copy paper, 5-ream box",
+   "page": 1,
+   "quote": "2 x A4 copy paper, 5-ream box @ £25.87 = £51.74",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[0].quantity",
+   "value": 2.0,
+   "page": 1,
+   "quote": "2 x A4 copy paper, 5-ream box @ £25.87 = £51.74",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[0].unit_price",
+   "value": 25.87,
+   "page": 1,
+   "quote": "2 x A4 copy paper, 5-ream box @ £25.87 = £51.74",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[0].amount",
+   "value": 51.74,
+   "page": 1,
+   "quote": "2 x A4 copy paper, 5-ream box @ £25.87 = £51.74",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[1].description",
+   "value": "Toner cartridge, black",
+   "page": 1,
+   "quote": "3 x Toner cartridge, black @ £77.30 = £231.90",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[1].quantity",
+   "value": 3.0,
+   "page": 1,
+   "quote": "3 x Toner cartridge, black @ £77.30 = £231.90",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[1].unit_price",
+   "value": 77.3,
+   "page": 1,
+   "quote": "3 x Toner cartridge, black @ £77.30 = £231.90",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[1].amount",
+   "value": 231.9,
+   "page": 1,
+   "quote": "3 x Toner cartridge, black @ £77.30 = £231.90",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "subtotal",
+   "value": 283.64,
+   "page": 1,
+   "quote": "Sum of charges: £283.64",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "discount",
+   "value": null,
+   "page": null,
+   "quote": null,
+   "status": "empty",
+   "detail": "",
+   "confidence": 0.9,
+   "why": "left empty: nothing on the page can confirm a field is absent"
+  },
+  {
+   "path": "tax",
+   "value": 56.73,
+   "page": 1,
+   "quote": "Sales tax (20%): £56.73",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "total",
+   "value": 340.37,
+   "page": 1,
+   "quote": "Amount due: £340.37",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  }
+ ],
+ "problems": [],
+ "rules": {
+  "checked": 5,
+  "violations": []
+ },
+ "repair": {
+  "rounds": 0,
+  "accepted": false,
+  "first_data": null,
+  "issues_before": 0,
+  "issues_after": 0
+ },
+ "stats": {
+  "model": "gemini-3.5-flash-lite",
+  "calls": 1,
+  "input_tokens": 374,
+  "output_tokens": 1018,
+  "cost_usd": 0.0026571999999999998,
+  "seconds": 5.52,
+  "pages": 1,
+  "fields_filled": 18,
+  "fields_grounded": 18,
+  "needs_review": 0
+ },
+ "review": [],
+ "input": {
+  "route": "text",
+  "pages": null
+ },
+ "recording": [
+  {
+   "data": {
+    "invoice_number": {
+     "value": "KE545358",
+     "page": 1,
+     "quote": "Reference: KE545358"
+    },
+    "invoice_date": {
+     "value": "2026-06-18",
+     "page": 1,
+     "quote": "Billing date: June 18, 2026"
+    },
+    "due_date": {
+     "value": "2026-08-02",
+     "page": 1,
+     "quote": "Please pay by August 2, 2026"
+    },
+    "vendor_name": {
+     "value": "Kestrel Office Supply",
+     "page": 1,
+     "quote": "Kestrel Office Supply"
+    },
+    "vendor_address": {
+     "value": "41 Larkspur Road, Leeds LS2 7HD, United Kingdom",
+     "page": 1,
+     "quote": "41 Larkspur Road\nLeeds LS2 7HD\nUnited Kingdom"
+    },
+    "customer_name": {
+     "value": "Ravenwood Analytics",
+     "page": 1,
+     "quote": "Customer: Ravenwood Analytics"
+    },
+    "currency": {
+     "value": "GBP",
+     "page": 1,
+     "quote": "Amounts in GBP"
+    },
+    "line_items": [
+     {
+      "description": {
+       "value": "A4 copy paper, 5-ream box",
+       "page": 1,
+       "quote": "2 x A4 copy paper, 5-ream box @ £25.87 = £51.74"
+      },
+      "quantity": {
+       "value": 2,
+       "page": 1,
+       "quote": "2 x A4 copy paper, 5-ream box @ £25.87 = £51.74"
+      },
+      "unit_price": {
+       "value": 25.87,
+       "page": 1,
+       "quote": "2 x A4 copy paper, 5-ream box @ £25.87 = £51.74"
+      },
+      "amount": {
+       "value": 51.74,
+       "page": 1,
+       "quote": "2 x A4 copy paper, 5-ream box @ £25.87 = £51.74"
+      }
+     },
+     {
+      "description": {
+       "value": "Toner cartridge, black",
+       "page": 1,
+       "quote": "3 x Toner cartridge, black @ £77.30 = £231.90"
+      },
+      "quantity": {
+       "value": 3,
+       "page": 1,
+       "quote": "3 x Toner cartridge, black @ £77.30 = £231.90"
+      },
+      "unit_price": {
+       "value": 77.3,
+       "page": 1,
+       "quote": "3 x Toner cartridge, black @ £77.30 = £231.90"
+      },
+      "amount": {
+       "value": 231.9,
+       "page": 1,
+       "quote": "3 x Toner cartridge, black @ £77.30 = £231.90"
+      }
+     }
+    ],
+    "subtotal": {
+     "value": 283.64,
+     "page": 1,
+     "quote": "Sum of charges: £283.64"
+    },
+    "discount": {
+     "value": null,
+     "page": null,
+     "quote": null
+    },
+    "tax": {
+     "value": 56.73,
+     "page": 1,
+     "quote": "Sales tax (20%): £56.73"
+    },
+    "total": {
+     "value": 340.37,
+     "page": 1,
+     "quote": "Amount due: £340.37"
+    }
+   },
+   "text": null,
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input_tokens": 374,
+    "output_tokens": 1018,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "seconds": 5.516
+  }
+ ]
+}

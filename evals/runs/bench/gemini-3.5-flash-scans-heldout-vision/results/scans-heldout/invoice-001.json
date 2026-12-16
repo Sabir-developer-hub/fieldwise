@@ -1,0 +1,437 @@
+{
+ "document": "invoice-001.pdf",
+ "data": {
+  "invoice_number": "INV-2026-9500",
+  "invoice_date": "2026-10-17",
+  "due_date": "2026-12-01",
+  "vendor_name": "Copperleaf Catering Co.",
+  "vendor_address": "88 Wharf Street, Portland, OR 97209, USA",
+  "customer_name": "Orchid Bay Hotel",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Dessert platter",
+    "quantity": 5.0,
+    "unit_price": 87.62,
+    "amount": 438.1
+   },
+   {
+    "description": "Lunch buffet, per guest",
+    "quantity": 11.0,
+    "unit_price": 30.32,
+    "amount": 333.52
+   },
+   {
+    "description": "Equipment rental",
+    "quantity": 4.0,
+    "unit_price": 178.11,
+    "amount": 712.44
+   }
+  ],
+  "subtotal": 1484.06,
+  "discount": null,
+  "tax": 122.43,
+  "total": 1606.49
+ },
+ "fields": [
+  {
+   "path": "invoice_number",
+   "value": "INV-2026-9500",
+   "page": 1,
+   "quote": "Invoice No: INV-2026-9500",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "invoice_date",
+   "value": "2026-10-17",
+   "page": 1,
+   "quote": "Invoice Date: 17/10/2026",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "due_date",
+   "value": "2026-12-01",
+   "page": 1,
+   "quote": "Due Date: 01 Dec 2026",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "vendor_name",
+   "value": "Copperleaf Catering Co.",
+   "page": 1,
+   "quote": "Copperleaf Catering Co.",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "vendor_address",
+   "value": "88 Wharf Street, Portland, OR 97209, USA",
+   "page": 1,
+   "quote": "88 Wharf Street, Portland, OR 97209, USA",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "customer_name",
+   "value": "Orchid Bay Hotel",
+   "page": 1,
+   "quote": "Orchid Bay Hotel",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "currency",
+   "value": "USD",
+   "page": 1,
+   "quote": "Currency: USD",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[0].description",
+   "value": "Dessert platter",
+   "page": 1,
+   "quote": "Dessert platter",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[0].quantity",
+   "value": 5.0,
+   "page": 1,
+   "quote": "5",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[0].unit_price",
+   "value": 87.62,
+   "page": 1,
+   "quote": "$87.62",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[0].amount",
+   "value": 438.1,
+   "page": 1,
+   "quote": "$438.10",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[1].description",
+   "value": "Lunch buffet, per guest",
+   "page": 1,
+   "quote": "Lunch buffet, per guest",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[1].quantity",
+   "value": 11.0,
+   "page": 1,
+   "quote": "11",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[1].unit_price",
+   "value": 30.32,
+   "page": 1,
+   "quote": "$30.32",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[1].amount",
+   "value": 333.52,
+   "page": 1,
+   "quote": "$333.52",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[2].description",
+   "value": "Equipment rental",
+   "page": 1,
+   "quote": "Equipment rental",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[2].quantity",
+   "value": 4.0,
+   "page": 1,
+   "quote": "4",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[2].unit_price",
+   "value": 178.11,
+   "page": 1,
+   "quote": "$178.11",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[2].amount",
+   "value": 712.44,
+   "page": 1,
+   "quote": "$712.44",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "subtotal",
+   "value": 1484.06,
+   "page": 1,
+   "quote": "Subtotal: $1,484.06",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "discount",
+   "value": null,
+   "page": null,
+   "quote": null,
+   "status": "empty",
+   "detail": "",
+   "confidence": 0.9,
+   "why": "left empty: nothing on the page can confirm a field is absent"
+  },
+  {
+   "path": "tax",
+   "value": 122.43,
+   "page": 1,
+   "quote": "Tax (8.25%): $122.43",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "total",
+   "value": 1606.49,
+   "page": 1,
+   "quote": "Total Due: $1,606.49",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  }
+ ],
+ "problems": [],
+ "rules": {
+  "checked": 6,
+  "violations": []
+ },
+ "repair": {
+  "rounds": 0,
+  "accepted": false,
+  "first_data": null,
+  "issues_before": 0,
+  "issues_after": 0
+ },
+ "stats": {
+  "model": "gemini-3.6-flash",
+  "calls": 1,
+  "input_tokens": 1330,
+  "output_tokens": 3772,
+  "cost_usd": null,
+  "seconds": 22.55,
+  "pages": 1,
+  "fields_filled": 22,
+  "fields_grounded": 22,
+  "needs_review": 0
+ },
+ "review": [],
+ "input": {
+  "route": "vision",
+  "pages": [
+   "INVOICE\nCopperleaf Catering Co.\n88WharfStreet\nPortland,OR97209\nUSA\nInvoice No:INV-2026-9500\nInvoiceDate:17/10/2026\nDueDate:01Dec2026\nCurrency:USD\nBill To:\nOrchidBayHotel\nDescription  Qty  Unit price  Amount\nDessertplatter  5  $87.62  $438.10\nLunchbuffet,perguest  11  $30.32  $333.52\nEquipment rental  4  $178.11  $712.44\nSubtotal:$1,484.06\nTax(8.25%):$122.43\nTotal Due:$1,606.49\nThankyou foryourbusiness."
+  ]
+ },
+ "recording": [
+  {
+   "data": {
+    "invoice_number": {
+     "value": "INV-2026-9500",
+     "page": 1,
+     "quote": "Invoice No: INV-2026-9500"
+    },
+    "invoice_date": {
+     "value": "2026-10-17",
+     "page": 1,
+     "quote": "Invoice Date: 17/10/2026"
+    },
+    "due_date": {
+     "value": "2026-12-01",
+     "page": 1,
+     "quote": "Due Date: 01 Dec 2026"
+    },
+    "vendor_name": {
+     "value": "Copperleaf Catering Co.",
+     "page": 1,
+     "quote": "Copperleaf Catering Co."
+    },
+    "vendor_address": {
+     "value": "88 Wharf Street, Portland, OR 97209, USA",
+     "page": 1,
+     "quote": "88 Wharf Street, Portland, OR 97209, USA"
+    },
+    "customer_name": {
+     "value": "Orchid Bay Hotel",
+     "page": 1,
+     "quote": "Orchid Bay Hotel"
+    },
+    "currency": {
+     "value": "USD",
+     "page": 1,
+     "quote": "Currency: USD"
+    },
+    "line_items": [
+     {
+      "description": {
+       "value": "Dessert platter",
+       "page": 1,
+       "quote": "Dessert platter"
+      },
+      "quantity": {
+       "value": 5,
+       "page": 1,
+       "quote": "5"
+      },
+      "unit_price": {
+       "value": 87.62,
+       "page": 1,
+       "quote": "$87.62"
+      },
+      "amount": {
+       "value": 438.1,
+       "page": 1,
+       "quote": "$438.10"
+      }
+     },
+     {
+      "description": {
+       "value": "Lunch buffet, per guest",
+       "page": 1,
+       "quote": "Lunch buffet, per guest"
+      },
+      "quantity": {
+       "value": 11,
+       "page": 1,
+       "quote": "11"
+      },
+      "unit_price": {
+       "value": 30.32,
+       "page": 1,
+       "quote": "$30.32"
+      },
+      "amount": {
+       "value": 333.52,
+       "page": 1,
+       "quote": "$333.52"
+      }
+     },
+     {
+      "description": {
+       "value": "Equipment rental",
+       "page": 1,
+       "quote": "Equipment rental"
+      },
+      "quantity": {
+       "value": 4,
+       "page": 1,
+       "quote": "4"
+      },
+      "unit_price": {
+       "value": 178.11,
+       "page": 1,
+       "quote": "$178.11"
+      },
+      "amount": {
+       "value": 712.44,
+       "page": 1,
+       "quote": "$712.44"
+      }
+     }
+    ],
+    "subtotal": {
+     "value": 1484.06,
+     "page": 1,
+     "quote": "Subtotal: $1,484.06"
+    },
+    "discount": {
+     "value": null,
+     "page": null,
+     "quote": null
+    },
+    "tax": {
+     "value": 122.43,
+     "page": 1,
+     "quote": "Tax (8.25%): $122.43"
+    },
+    "total": {
+     "value": 1606.49,
+     "page": 1,
+     "quote": "Total Due: $1,606.49"
+    }
+   },
+   "text": null,
+   "model": "gemini-3.6-flash",
+   "usage": {
+    "input_tokens": 1330,
+    "output_tokens": 3772,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "seconds": 22.547
+  }
+ ]
+}

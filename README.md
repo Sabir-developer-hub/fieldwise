@@ -4,7 +4,7 @@
 
 [![CI](https://github.com/Sabir-developer-hub/fieldwise/actions/workflows/ci.yml/badge.svg)](https://github.com/Sabir-developer-hub/fieldwise/actions/workflows/ci.yml)
 
-> Status: early development (milestone 6 of 7). See the roadmap below.
+> Status: all 7 milestones done. See the roadmap below, and [the benchmarks](evals/BENCHMARKS.md).
 
 Give fieldwise a PDF, a scan or a photo and a schema (or use the built-in invoice schema), and it returns clean JSON. Every value comes with the **page and exact text it was read from**, and fieldwise checks that text against the document before you see the result. It also checks that the numbers agree with each other (line items add up to the subtotal, and so on). Values it cannot verify are flagged for review instead of silently passing as correct.
 
@@ -307,6 +307,16 @@ docker run -p 8000:8000 --env-file .env -v fieldwise-data:/data fieldwise
 
 The image includes the local OCR, runs as a non-root user and has a health check. CI builds it on every push, starts it, and checks that it answers.
 
+## Benchmarks
+
+`python scripts/benchmark.py` builds [evals/BENCHMARKS.md](evals/BENCHMARKS.md) from the saved eval runs. It compares models, routes, and runs with and without the repair round. The no-repair rows cost nothing to produce: replaying a run with `--repairs 0` feeds the recorded first answers through the current code. What the benchmarks show:
+
+- **On images, the route matters more than the model.** Vision scores 100% on the held-out scans and photos with both models that finished a vision run, the cheapest included. OCR scores about 80% with both models tried, because once the OCR has dropped a space or misread a digit, no model can recover it from the text.
+- **The cheapest model is enough here.** Gemini 3.1 Flash-Lite with vision matched the larger model at about $0.002–0.003 a page and 6–10 s a document. The larger model took 29–61 s.
+- **The repair round rarely changes the result on these sets.** It made one OCR field right on the photos (80.3% to 80.7%) and raised the review queue's AUROC from 0.79 to 0.84, for about twice the cost. On clean documents it changes nothing and costs about 50% more. Even on the invoices with printed mistakes, all 8 were caught with repair off. Leaving it on by default is worth revisiting.
+- **Model names drift.** Requests for `gemini-3.5-flash` were answered by a model reporting itself as `gemini-3.6-flash`. The table shows both names. Cost is shown as n/a, because that name has no published price in `pricing.py` and fieldwise doesn't guess.
+- **Some runs didn't finish.** Four Gemini 3.5 Flash-Lite runs stopped on repeated 503 "high demand" errors from Gemini over several hours. Each call is already retried three times. They're listed as unfinished, with how far each got, and resume where they stopped.
+
 ## Synthetic invoices with an answer key
 
 `fieldwise generate` writes realistic invoices as PDFs, each with a JSON answer key that matches the `invoice` schema exactly. The invoices are random but reproducible (`--seed`), and all companies are invented. They vary the way real invoices do:
@@ -361,7 +371,7 @@ Behind the scenes every value in the schema is wrapped as `{value, page, quote}`
 - [x] **M4 Scans and photos**: OCR, vision and hybrid routes compared on synthetic scans and photos, local OCR, approximate grounding against OCR text, image input for all three providers
 - [x] **M5 Confidence and review**: per-field confidence from evidence signals, calibration in every eval (bands, AUROC, review curve) with a held-out check, a local review page where corrections become answer keys
 - [x] **M6 Service**: HTTP API with background batch jobs saved to disk, CSV/Excel export, optional API token, upload page, Docker image checked in CI
-- [ ] **M7 Benchmarks**: models × routes × prompts on accuracy, cost and speed
+- [x] **M7 Benchmarks**: models × routes × repair on accuracy, review quality, cost and speed (`scripts/benchmark.py`, [evals/BENCHMARKS.md](evals/BENCHMARKS.md))
 
 ## Development
 

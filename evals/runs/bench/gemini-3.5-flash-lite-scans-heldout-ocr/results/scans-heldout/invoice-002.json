@@ -1,0 +1,374 @@
+{
+ "document": "invoice-002.pdf",
+ "data": {
+  "invoice_number": "83/26-7495",
+  "invoice_date": "2026-05-21",
+  "due_date": "2026-06-20",
+  "vendor_name": "QUARTZLINESOFTWAREINC.",
+  "vendor_address": "2200CedarAvenue,Suite400, Austin,TX78701, USA",
+  "customer_name": "AuroraMobileLtd",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "API platform subscription,monthly",
+    "quantity": 11.0,
+    "unit_price": 601.0,
+    "amount": 6611.0
+   },
+   {
+    "description": "Data migration service",
+    "quantity": 1.0,
+    "unit_price": 1719.5,
+    "amount": 1719.5
+   }
+  ],
+  "subtotal": 8330.5,
+  "discount": null,
+  "tax": 687.27,
+  "total": 9017.77
+ },
+ "fields": [
+  {
+   "path": "invoice_number",
+   "value": "83/26-7495",
+   "page": 1,
+   "quote": "Rechnung/Invoice83/26-7495",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "invoice_date",
+   "value": "2026-05-21",
+   "page": 1,
+   "quote": "Issued2026-05-21Payableby2026-06-20",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "due_date",
+   "value": "2026-06-20",
+   "page": 1,
+   "quote": "Issued2026-05-21Payableby2026-06-20",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "vendor_name",
+   "value": "QUARTZLINESOFTWAREINC.",
+   "page": 1,
+   "quote": "QUARTZLINESOFTWAREINC.",
+   "status": "ok",
+   "detail": "",
+   "confidence": 0.5,
+   "why": "looks like OCR damage: a long run of capitals with no spaces"
+  },
+  {
+   "path": "vendor_address",
+   "value": "2200CedarAvenue,Suite400, Austin,TX78701, USA",
+   "page": 1,
+   "quote": "2200CedarAvenue,Suite400|Austin,TX78701|USA",
+   "status": "ok",
+   "detail": "",
+   "confidence": 0.5,
+   "why": "looks like OCR damage: words run together"
+  },
+  {
+   "path": "customer_name",
+   "value": "AuroraMobileLtd",
+   "page": 1,
+   "quote": "Client:AuroraMobileLtd",
+   "status": "ok",
+   "detail": "",
+   "confidence": 0.5,
+   "why": "looks like OCR damage: words run together"
+  },
+  {
+   "path": "currency",
+   "value": "USD",
+   "page": 1,
+   "quote": "All amounts in USD",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[0].description",
+   "value": "API platform subscription,monthly",
+   "page": 1,
+   "quote": "API platform subscription,monthly  11  $601,00  $6.611,00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 0.5,
+   "why": "looks like OCR damage: no space after a comma"
+  },
+  {
+   "path": "line_items[0].quantity",
+   "value": 11.0,
+   "page": 1,
+   "quote": "API platform subscription,monthly  11  $601,00  $6.611,00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[0].unit_price",
+   "value": 601.0,
+   "page": 1,
+   "quote": "API platform subscription,monthly  11  $601,00  $6.611,00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[0].amount",
+   "value": 6611.0,
+   "page": 1,
+   "quote": "API platform subscription,monthly  11  $601,00  $6.611,00",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[1].description",
+   "value": "Data migration service",
+   "page": 1,
+   "quote": "Data migration service  1  $1.719,50  $1.719,50",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[1].quantity",
+   "value": 1.0,
+   "page": 1,
+   "quote": "Data migration service  1  $1.719,50  $1.719,50",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[1].unit_price",
+   "value": 1719.5,
+   "page": 1,
+   "quote": "Data migration service  1  $1.719,50  $1.719,50",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "line_items[1].amount",
+   "value": 1719.5,
+   "page": 1,
+   "quote": "Data migration service  1  $1.719,50  $1.719,50",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "subtotal",
+   "value": 8330.5,
+   "page": 1,
+   "quote": "Net:$8.330,50",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "discount",
+   "value": null,
+   "page": null,
+   "quote": null,
+   "status": "empty",
+   "detail": "",
+   "confidence": 0.9,
+   "why": "left empty: nothing on the page can confirm a field is absent"
+  },
+  {
+   "path": "tax",
+   "value": 687.27,
+   "page": 1,
+   "quote": "VAT(8.25%):$687,27",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  },
+  {
+   "path": "total",
+   "value": 9017.77,
+   "page": 1,
+   "quote": "Grosstotal:$9.017,77",
+   "status": "ok",
+   "detail": "",
+   "confidence": 1.0,
+   "why": ""
+  }
+ ],
+ "problems": [],
+ "rules": {
+  "checked": 5,
+  "violations": []
+ },
+ "repair": {
+  "rounds": 0,
+  "accepted": false,
+  "first_data": null,
+  "issues_before": 0,
+  "issues_after": 0
+ },
+ "stats": {
+  "model": "gemini-3.5-flash-lite",
+  "calls": 1,
+  "input_tokens": 402,
+  "output_tokens": 1090,
+  "cost_usd": 0.0028455999999999998,
+  "seconds": 3.61,
+  "pages": 1,
+  "fields_filled": 18,
+  "fields_grounded": 18,
+  "needs_review": 4
+ },
+ "review": [
+  "vendor_name",
+  "vendor_address",
+  "customer_name",
+  "line_items[0].description"
+ ],
+ "input": {
+  "route": "ocr",
+  "pages": [
+   "QUARTZLINESOFTWAREINC.\n2200CedarAvenue,Suite400|Austin,TX78701|USA\nRechnung/Invoice83/26-7495\nIssued2026-05-21Payableby2026-06-20\nClient:AuroraMobileLtd\nAll amounts in USD\nItem  Qty  Rate  Line total\nAPI platform subscription,monthly  11  $601,00  $6.611,00\nData migration service  1  $1.719,50  $1.719,50\nNet:$8.330,50\nVAT(8.25%):$687,27\nGrosstotal:$9.017,77\nThankyou foryourbusiness."
+  ]
+ },
+ "recording": [
+  {
+   "data": {
+    "invoice_number": {
+     "value": "83/26-7495",
+     "page": 1,
+     "quote": "Rechnung/Invoice83/26-7495"
+    },
+    "invoice_date": {
+     "value": "2026-05-21",
+     "page": 1,
+     "quote": "Issued2026-05-21Payableby2026-06-20"
+    },
+    "due_date": {
+     "value": "2026-06-20",
+     "page": 1,
+     "quote": "Issued2026-05-21Payableby2026-06-20"
+    },
+    "vendor_name": {
+     "value": "QUARTZLINESOFTWAREINC.",
+     "page": 1,
+     "quote": "QUARTZLINESOFTWAREINC."
+    },
+    "vendor_address": {
+     "value": "2200CedarAvenue,Suite400, Austin,TX78701, USA",
+     "page": 1,
+     "quote": "2200CedarAvenue,Suite400|Austin,TX78701|USA"
+    },
+    "customer_name": {
+     "value": "AuroraMobileLtd",
+     "page": 1,
+     "quote": "Client:AuroraMobileLtd"
+    },
+    "currency": {
+     "value": "USD",
+     "page": 1,
+     "quote": "All amounts in USD"
+    },
+    "line_items": [
+     {
+      "description": {
+       "value": "API platform subscription,monthly",
+       "page": 1,
+       "quote": "API platform subscription,monthly  11  $601,00  $6.611,00"
+      },
+      "quantity": {
+       "value": 11,
+       "page": 1,
+       "quote": "API platform subscription,monthly  11  $601,00  $6.611,00"
+      },
+      "unit_price": {
+       "value": 601.0,
+       "page": 1,
+       "quote": "API platform subscription,monthly  11  $601,00  $6.611,00"
+      },
+      "amount": {
+       "value": 6611.0,
+       "page": 1,
+       "quote": "API platform subscription,monthly  11  $601,00  $6.611,00"
+      }
+     },
+     {
+      "description": {
+       "value": "Data migration service",
+       "page": 1,
+       "quote": "Data migration service  1  $1.719,50  $1.719,50"
+      },
+      "quantity": {
+       "value": 1,
+       "page": 1,
+       "quote": "Data migration service  1  $1.719,50  $1.719,50"
+      },
+      "unit_price": {
+       "value": 1719.5,
+       "page": 1,
+       "quote": "Data migration service  1  $1.719,50  $1.719,50"
+      },
+      "amount": {
+       "value": 1719.5,
+       "page": 1,
+       "quote": "Data migration service  1  $1.719,50  $1.719,50"
+      }
+     }
+    ],
+    "subtotal": {
+     "value": 8330.5,
+     "page": 1,
+     "quote": "Net:$8.330,50"
+    },
+    "discount": {
+     "value": null,
+     "page": null,
+     "quote": null
+    },
+    "tax": {
+     "value": 687.27,
+     "page": 1,
+     "quote": "VAT(8.25%):$687,27"
+    },
+    "total": {
+     "value": 9017.77,
+     "page": 1,
+     "quote": "Grosstotal:$9.017,77"
+    }
+   },
+   "text": null,
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input_tokens": 402,
+    "output_tokens": 1090,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "seconds": 3.61
+  }
+ ]
+}

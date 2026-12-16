@@ -4,6 +4,8 @@
 
 [![CI](https://github.com/Sabir-developer-hub/fieldwise/actions/workflows/ci.yml/badge.svg)](https://github.com/Sabir-developer-hub/fieldwise/actions/workflows/ci.yml)
 
+![A phone photo of an invoice and the fields fieldwise extracted from it, each with the text it was read from and a confidence](docs/card.png)
+
 > Status: all 7 milestones done. See the roadmap below, and [the benchmarks](evals/BENCHMARKS.md).
 
 Give fieldwise a PDF, a scan or a photo and a schema (or use the built-in invoice schema), and it returns clean JSON. Every value comes with the **page and exact text it was read from**, and fieldwise checks that text against the document before you see the result. It also checks that the numbers agree with each other (line items add up to the subtotal, and so on). Values it cannot verify are flagged for review instead of silently passing as correct.
